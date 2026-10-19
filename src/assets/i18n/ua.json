@@ -246,6 +246,7 @@
     "explosionProtection": "Захист від вибуху",
     "strikeProtection": "Захист від розриву",
     "shooting-resource": "Ресурс стрільби",
+    "ammo-price-in-shot": "Враховувати ціну набою в пострілі",
     "dispersion": "Дисперсія",
     "dispersion-max": "Максимальна дисперсія",
     "bullet-speed": "Стартова швидкість кулі",

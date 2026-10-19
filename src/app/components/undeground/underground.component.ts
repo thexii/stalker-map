@@ -364,7 +364,7 @@ export class UndergroundComponent {
     }
 
     private addLocation() {
-        let locationImage = `/assets/images/maps/${this.gamedata.uniqueName}/${this.selectedLevel}.png`;
+        let locationImage = `https://thexii.github.io/stalker-map-tiles-storage/trilogy/${this.gamedata.uniqueName}/${this.selectedLevel}.webp`;
 
         const locationBounds = pixelBounds(this.location.heightInMeters, this.location.widthInMeters);
 

@@ -7,8 +7,8 @@
     </div>
     @if (items && items.length > 0) {
         <div class="inventory inventory-columns" [style.--inventory-columns]="7">
-            @for (stuffItem of items; track stuffItem) {
-                <app-hoc-inventory-item [stuffItem]="stuffItem"></app-hoc-inventory-item>
+            @for (item of items; track item.item.uniqueName) {
+                <app-hoc-random-item [item]="item.item" [chance]="item.chance" [min]="item.min" [max]="item.max"></app-hoc-random-item>
             }
         </div>
     }

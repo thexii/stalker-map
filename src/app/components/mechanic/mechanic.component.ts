@@ -78,6 +78,11 @@ export class MechanicComponent {
     public itemTooltipComponent: any = ItemTooltipComponent;
 
     public repairPriceFactor: number = 0.6;
+    public weaponAmmo: Item[] = [];
+    public selectedAmmo: Item | null = null;
+    public selectedBaseAmmo: Item | null = null;
+    public includeAmmoPriceInShot: boolean = false;
+    private readonly ammoPriceSettingKey = 'mechanic-include-ammo-price-in-shot';
 
     public recoilTimeChart: any;
     public weaponDynamicChart: any;
@@ -121,6 +126,9 @@ export class MechanicComponent {
         private shareLinks: ShareLinkService) { }
 
     private async ngOnInit(): Promise<void> {
+        const storedAmmoPriceSetting = localStorage.getItem(this.ammoPriceSettingKey);
+        this.includeAmmoPriceInShot = storedAmmoPriceSetting === 'true';
+
         this.shareUrl = this.shareLinks.forMarker(
             this.game.uniqueName,
             this.mechanic.z,
@@ -235,7 +243,42 @@ export class MechanicComponent {
         }
     }
 
+    public selectAmmo(ammo: Item): void {
+        this.selectedAmmo = ammo;
+
+        if (this.sameAmmoClass(this.selectedWeapon, this.selectedWeaponForUpgrades)) {
+            this.selectedBaseAmmo = ammo;
+        }
+    }
+
+    public ammoRoundPrice(ammo: Item | null): number {
+        if (!ammo?.boxSize) {
+            return 0;
+        }
+
+        return ammo.price / ammo.boxSize;
+    }
+
+    public roundPrice(value: number): number {
+        return Math.ceil(value * 100) / 100;
+    }
+
+    public shotPrice(conditionShotDec: number, ammo: Item | null): number {
+        const wear = conditionShotDec * this.selectedWeapon.price * this.repairPriceFactor * this.selectedDiscount.value;
+        const ammoPrice = this.includeAmmoPriceInShot ? this.ammoRoundPrice(ammo) : 0;
+
+        return this.roundPrice(wear + ammoPrice);
+    }
+
+    public setIncludeAmmoPriceInShot(value: boolean): void {
+        this.includeAmmoPriceInShot = value;
+        localStorage.setItem(this.ammoPriceSettingKey, String(value));
+    }
+
     public selectItem(item: Item): void {
+        this.weaponAmmo = [];
+        this.selectedAmmo = null;
+        this.selectedBaseAmmo = null;
         this.selectedItem = JSON.parse(JSON.stringify(item));
         this.selectedItemForUpgrades = JSON.parse(JSON.stringify(this.selectedItem));
         let selectedItemUpgrade = this.upgrades.find(x => x.item == item.uniqueName) as ItemUpgrade;
@@ -350,6 +393,8 @@ export class MechanicComponent {
         }
 
         if (isWeapon(item)) {
+            this.loadWeaponAmmo(this.selectedWeapon, this.selectedWeaponForUpgrades);
+
             const uniqueDamage: number[] = [...new Set(this.selectedWeapon.hitPower)];
 
             if (uniqueDamage.length == 1) {
@@ -408,6 +453,7 @@ export class MechanicComponent {
         }
 
         if (this.selectedItem.$type == "weapon") {
+            this.loadWeaponAmmo(this.selectedWeapon, this.selectedWeaponForUpgrades);
             this.resetWeaponStats();
         }
 
@@ -431,6 +477,39 @@ export class MechanicComponent {
         //this.recalculateSection();
     }
 
+    private loadWeaponAmmo(base: Weapon, upgraded: Weapon): void {
+        const baseAmmo = this.resolveAmmo(base.ammoClass);
+        const upgradedAmmo = this.sameAmmoClass(base, upgraded) ? baseAmmo : this.resolveAmmo(upgraded.ammoClass);
+
+        if (!this.selectedBaseAmmo || !baseAmmo.some(ammo => ammo.uniqueName == this.selectedBaseAmmo?.uniqueName)) {
+            this.selectedBaseAmmo = baseAmmo[0] ?? null;
+        }
+
+        this.weaponAmmo = upgradedAmmo;
+
+        if (upgradedAmmo == baseAmmo) {
+            this.selectedAmmo = this.selectedBaseAmmo;
+            return;
+        }
+
+        if (!this.selectedAmmo || !upgradedAmmo.some(ammo => ammo.uniqueName == this.selectedAmmo?.uniqueName)) {
+            this.selectedAmmo = upgradedAmmo[0] ?? null;
+        }
+    }
+
+    private resolveAmmo(names: string[] | null | undefined): Item[] {
+        return (names ?? [])
+            .map(name => this.allItems?.find(item => item.uniqueName == name))
+            .filter((item): item is Item => !!item);
+    }
+
+    private sameAmmoClass(base: Weapon, upgraded: Weapon): boolean {
+        const left = base.ammoClass ?? [];
+        const right = upgraded.ammoClass ?? [];
+
+        return left.length == right.length && left.every((name, index) => name == right[index]);
+    }
+
     private resetWeaponStats(): void {
         const weapon = this.selectedWeapon;
         const upgradedWeapon = this.selectedWeaponForUpgrades;
@@ -441,17 +520,21 @@ export class MechanicComponent {
         let shotsUp: BubbleDataPoint[] = [];
         let shotsUpZoom: BubbleDataPoint[] = [];
 
-        shots = this.calculateWeaponShots(weapon, 'camDispersion', 'camDispersionInc', 'camDispertionFrac', 'camMaxAngle');
+        let shoptsProps: string[] = ['camDispersion', 'camDispersionInc', 'camDispertionFrac', 'camMaxAngle', 'rpm', "ammoMagazineSize"];
+        let shoptsZoomProps: string[] = ['zoomCamDispersion', 'zoomCamDispersionInc', 'zoomCamDispertionFrac', 'zoomCamMaxAngle', 'rpm', "ammoMagazineSize"];
+
+        shots = this.calculateWeaponShots(weapon, shoptsProps[0], shoptsProps[1], shoptsProps[2], shoptsProps[3]);
 
         if (weapon.zoomCamDispersion > 0) {
-            shotsZoom = this.calculateWeaponShots(weapon, 'zoomCamDispersion', 'zoomCamDispersionInc', 'zoomCamDispertionFrac', 'zoomCamMaxAngle');
+            shotsZoom = this.calculateWeaponShots(weapon, shoptsZoomProps[0], shoptsZoomProps[1], shoptsZoomProps[2], shoptsZoomProps[3]);
+
+            if (!this.hasSameProps(weapon, upgradedWeapon, shoptsZoomProps)) {
+                shotsUpZoom = this.calculateWeaponShots(upgradedWeapon, shoptsZoomProps[0], shoptsZoomProps[1], shoptsZoomProps[2], shoptsZoomProps[3]);
+            }
         }
 
-        if (!this.hasSameUps(weapon, upgradedWeapon)) {
-            shotsUp = this.calculateWeaponShots(upgradedWeapon, 'camDispersion', 'camDispersionInc', 'camDispertionFrac', 'camMaxAngle');
-            if (upgradedWeapon.zoomCamDispersion > 0) {
-                shotsUpZoom = this.calculateWeaponShots(upgradedWeapon, 'zoomCamDispersion', 'zoomCamDispersionInc', 'zoomCamDispertionFrac', 'zoomCamMaxAngle');
-            }
+        if (!this.hasSameProps(weapon, upgradedWeapon, shoptsProps)) {
+            shotsUp = this.calculateWeaponShots(upgradedWeapon, shoptsProps[0], shoptsProps[1], shoptsProps[2], shoptsProps[3]);
         }
 
         let n = 20;
@@ -470,9 +553,11 @@ export class MechanicComponent {
             let d = this.bulletDinamic(weapon.bulletSpeed, 0, 0, time)
             dynamic.push({ x: d[0], y: d[1] });
 
-            let timeUp = x / upgradedWeapon.bulletSpeed;
-            let dUp = this.bulletDinamic(upgradedWeapon.bulletSpeed, 0, 0, timeUp)
-            dynamicUp.push({ x: dUp[0], y: dUp[1] });
+            if (weapon.bulletSpeed != upgradedWeapon.bulletSpeed) {
+                let timeUp = x / upgradedWeapon.bulletSpeed;
+                let dUp = this.bulletDinamic(upgradedWeapon.bulletSpeed, 0, 0, timeUp)
+                dynamicUp.push({ x: dUp[0], y: dUp[1] });
+            }
         }
 
         if (this.recoilTimeChart) {
@@ -546,24 +631,29 @@ export class MechanicComponent {
             this.weaponDynamicChart.destroy();
         }
 
+        const datasets: any[] = [
+            {
+                data: dynamic,
+                label: this.translate.instant('recoil-base'),
+                backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                borderColor: 'rgb(54, 162, 235)',
+                pointRadius: 5
+            }
+        ];
+
+        if (dynamicUp && dynamicUp.length > 0) {
+            datasets.push({
+                data: dynamicUp,
+                label: this.translate.instant('recoil-up'),
+                backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                borderColor: 'rgb(255, 99, 132)',
+            });
+        }
+
         this.weaponDynamicChart = new Chart("dynamic-chart-canvas", {
             type: 'line',
             data: {
-                datasets: [
-                    {
-                        data: dynamicUp,
-                        label: this.translate.instant('recoil-up'),
-                        backgroundColor: 'rgba(255, 99, 132, 0.2)',
-                        borderColor: 'rgb(255, 99, 132)',
-                    },
-                    {
-                        data: dynamic,
-                        label: this.translate.instant('recoil-base'),
-                        backgroundColor: 'rgba(54, 162, 235, 0.2)',
-                        borderColor: 'rgb(54, 162, 235)',
-                        pointRadius: 5
-                    },
-                ]
+                datasets: datasets
             },
             options: {
                 scales: {
@@ -754,6 +844,26 @@ export class MechanicComponent {
                 if (!another.installedUpgrades?.includes(up)) {
                     return false;
                 }
+            }
+        }
+
+        return true;
+    }
+
+    private hasSameProps(item: UpgradableItem, another: UpgradableItem, properties: string[]): boolean {
+        if (item.uniqueName != another.uniqueName) {
+            return false;
+        }
+
+        let itemAsAny = item as any;
+        let anotherAsAny = another as any;
+
+        for (let i = 0; i < properties.length; i++) {
+            let currentProp = properties[i];
+
+            if (itemAsAny[currentProp] != anotherAsAny[currentProp])
+            {
+                return false;
             }
         }
 

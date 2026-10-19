@@ -97,8 +97,11 @@
                                         [value]="selectedWeaponForUpgrades.rpm" [iconStyle]="'cop ui_wp_prop_skorostrelnost'"
                                         [name]="'ui_inv_rate_of_fire' | translate"></app-item-property-number>
 
-                                    <app-item-property-number [defaultValue]="Math.ceil(1 / selectedWeapon.conditionShotDec)"
-                                        [value]="Math.ceil(1 / selectedWeaponForUpgrades.conditionShotDec)"
+                                    @let shootingResource = Math.ceil(1 / selectedWeapon.conditionShotDec);
+                                    @let shootingResourceUp = Math.ceil(1 / selectedWeaponForUpgrades.conditionShotDec);
+
+                                    <app-item-property-number [defaultValue]="shootingResource"
+                                        [value]="shootingResourceUp"
                                         [iconStyle]="'cop ui_wp_prop_nadezhnost'"
                                         [name]="'shooting-resource' | translate"></app-item-property-number>
 
@@ -133,8 +136,19 @@
                                         [value]="selectedItemForUpgrades.weight" [iconStyle]="'cop ui_wp_prop_weight'"
                                         [unit]="'st_kg' | translate" [name]="'st_prop_weight' | translate"
                                         [isPositive]="false"></app-item-property-number>
+
+                                    <app-item-property-number [defaultValue]="shotPrice(selectedWeapon.conditionShotDec, selectedBaseAmmo)"
+                                        [value]="shotPrice(selectedWeaponForUpgrades.conditionShotDec, selectedAmmo)" [iconStyle]="'cop ui_wp_prop_skorostrelnost'"
+                                        [unit]="'money' | translate" [name]="'shot_price' | translate"
+                                        [isPositive]="false"></app-item-property-number>
                                 </tbody>
                             </table>
+                            <label class="ammo-price-toggle">
+                                <input type="checkbox" [checked]="includeAmmoPriceInShot"
+                                    (change)="setIncludeAmmoPriceInShot($any($event.target).checked)" />
+                                <span>{{ 'ammo-price-in-shot' | translate }}</span>
+                            </label>
+                            <ng-container *ngTemplateOutlet="ammoInventory"></ng-container>
                         </div>
                     }
                     
@@ -331,30 +345,30 @@
                                     <app-item-property-number [defaultValue]="Math.ceil(1 / selectedWeapon.conditionShotDec)"
                                         [value]="Math.ceil(1 / selectedWeaponForUpgrades.conditionShotDec)"
                                         [iconStyle]="'cop ui_wp_prop_nadezhnost'"
-                                        [name]="'Ресурс ствола' | translate"></app-item-property-number>
+                                        [name]="'shooting-resource' | translate"></app-item-property-number>
 
                                     <app-item-property-number [defaultValue]="selectedWeapon.fireDispersionBase"
                                         [value]="selectedWeaponForUpgrades.fireDispersionBase"
                                         [iconStyle]="'cop ui_wp_prop_tochnost'"
-                                        [name]="'Дисперсія' | translate"
+                                        [name]="'dispersion' | translate"
                                         [unit]="'°'" [hasSpaceBeforeUnit]="false"
                                         [isPositive]="false"></app-item-property-number>
 
                                     <app-item-property-number [defaultValue]="selectedWeapon.fireDispersionConditionFactor"
                                         [value]="selectedWeaponForUpgrades.fireDispersionConditionFactor"
                                         [iconStyle]="'cop ui_wp_prop_tochnost'" [unit]="'%'" [hasSpaceBeforeUnit]="false"
-                                        [name]="'Максимальна дисперсія' | translate"
+                                        [name]="'dispersion-max' | translate"
                                         [isPositive]="false"></app-item-property-number>
 
                                     <app-item-property-number [defaultValue]="selectedWeapon.bulletSpeed"
                                         [value]="selectedWeaponForUpgrades.bulletSpeed" [unit]="'м/с'"
                                         [iconStyle]="'cop ui_wp_prop_nastilnost'"
-                                        [name]="'Стартова швидкість кулі' | translate"></app-item-property-number>
+                                        [name]="'bullet-speed' | translate"></app-item-property-number>
 
                                     <app-item-property-number [defaultValue]="selectedWeapon.fireDistance"
                                         [value]="selectedWeaponForUpgrades.fireDistance" [unit]="'м'"
                                         [iconStyle]="'cop ui_wp_prop_nastilnost'"
-                                        [name]="'Дистанція стрільби' | translate"></app-item-property-number>
+                                        [name]="'fire-distance' | translate"></app-item-property-number>
 
                                     <app-item-property-number [defaultValue]="selectedWeapon.ammoMagazineSize"
                                         [value]="selectedWeaponForUpgrades.ammoMagazineSize"
@@ -365,6 +379,11 @@
                                         [value]="selectedItemForUpgrades.weight"
                                         [iconStyle]="'cop ui_wp_prop_weight'"
                                         [name]="'st_prop_weight' | translate"
+                                        [isPositive]="false"></app-item-property-number>
+
+                                    <app-item-property-number [defaultValue]="shotPrice(selectedWeapon.conditionShotDec, selectedBaseAmmo)"
+                                        [value]="shotPrice(selectedWeaponForUpgrades.conditionShotDec, selectedAmmo)" [iconStyle]="'cop ui_wp_prop_skorostrelnost'"
+                                        [unit]="'RU' | translate" [name]="'shot_price' | translate"
                                         [isPositive]="false"></app-item-property-number>
                                 </tbody>
                             </table>
@@ -383,6 +402,12 @@
                                     <span class="upgraded-param">({{selectedItemForUpgrades.weight}})</span>
                                 }
                             </div>
+                            <label class="ammo-price-toggle">
+                                <input type="checkbox" [checked]="includeAmmoPriceInShot"
+                                    (change)="setIncludeAmmoPriceInShot($any($event.target).checked)" />
+                                <span>{{ 'ammo-price-in-shot' | translate }}</span>
+                            </label>
+                            <ng-container *ngTemplateOutlet="ammoInventory"></ng-container>
                         </div>
                     }
 
@@ -548,6 +573,30 @@
     </div>
 </div>
 
+
+<ng-template #ammoInventory>
+    @if (weaponAmmo.length > 1) {
+        <div class="weapon-ammo inventory">
+            @for (ammo of weaponAmmo; track ammo.uniqueName) {
+                <div tooltip [component]="itemTooltipComponent" [componentData]="{item: ammo}"
+                    class="inventory-item"
+                    [class.selected]="selectedAmmo?.uniqueName == ammo.uniqueName"
+                    [style.--item-w]="ammo.width"
+                    [style.--item-h]="ammo.height"
+                    [style.--grid-x]="ammo.gridX"
+                    [style.--grid-y]="ammo.gridY"
+                    (click)="selectAmmo(ammo)">
+                    <div class="item-additional-info">
+                        <div class="inventory-item-count">
+                            {{ roundPrice(ammoRoundPrice(ammo)) }}
+                        </div>
+                    </div>
+                    <div class="inventory-item-image {{game.gameStyle}}"></div>
+                </div>
+            }
+        </div>
+    }
+</ng-template>
 
 <ng-template #dispersion>
     <div class="dispersion-chart">

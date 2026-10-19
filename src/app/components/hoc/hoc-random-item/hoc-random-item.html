@@ -1,0 +1,20 @@
+<div tooltip [component]="itemTooltipComponent" [componentData]="{item: item}" class="inventory-item hoc"
+    [style.--item-w]="item.width"
+    [style.--item-h]="item.height"
+    [style.--grid-x]="item.gridX"
+    [style.--grid-y]="item.gridY">
+
+    @if (min == max) {
+        @if (min > 1) {
+            <div class="inventory-item-count-hoc">{{min}}</div>
+        }
+    } @else {
+        <div class="inventory-item-count-hoc">{{min}} - {{max}}</div>
+    }
+
+    @if (chance < 100) {
+        <div class="inventory-item-count-hoc chance">{{chance}}%</div>
+    }
+
+    <div class="inventory-item-image hoc"></div>
+</div>

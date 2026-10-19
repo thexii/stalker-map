@@ -1,5 +1,6 @@
 [
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_b44_barge_pda",
     "localeName": "zat_b44_barge_pda_name",
@@ -85,6 +86,10 @@
       "up_gr_firstab_ak74"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.45x39_fmj",
+      "ammo_5.45x39_ap"
+    ],
     "upgr_icon_x": 304,
     "upgr_icon_y": 627,
     "upgr_icon_width": 295,
@@ -137,6 +142,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_5.45x39_fmj",
     "localeName": "ammo-5.45x39-fmj",
@@ -176,6 +182,10 @@
       "up_gr_firstab_fort"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x18_fmj",
+      "ammo_9x18_pmm"
+    ],
     "upgr_icon_x": 855,
     "upgr_icon_y": 129,
     "upgr_icon_width": 161,
@@ -228,6 +238,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x18_fmj",
     "localeName": "ammo-9x18-fmj",
@@ -247,6 +258,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "grenade_rgd5",
     "localeName": "st_grenade_rgd5",
@@ -285,6 +297,10 @@
       "up_gr_firstab_ak74u"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.45x39_fmj",
+      "ammo_5.45x39_ap"
+    ],
     "upgr_icon_x": 300,
     "upgr_icon_y": 129,
     "upgr_icon_width": 258,
@@ -357,6 +373,10 @@
       "up_gr_firstab_pm"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x18_fmj",
+      "ammo_9x18_pmm"
+    ],
     "upgr_icon_x": 830,
     "upgr_icon_y": 8,
     "upgr_icon_width": 133,
@@ -409,6 +429,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_electra_sparkler",
     "localeName": "st_af_electra_sparkler_name",
@@ -428,6 +449,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_electra_flash",
     "localeName": "st_af_electra_flash_name",
@@ -447,6 +469,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_electra_moonlight",
     "localeName": "st_af_electra_moonlight_name",
@@ -466,6 +489,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_dummy_battery",
     "localeName": "st_af_dummy_battery_name",
@@ -485,6 +509,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_dummy_dummy",
     "localeName": "st_af_dummy_dummy_name",
@@ -504,6 +529,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_ice",
     "localeName": "st_af_ice_name",
@@ -523,6 +549,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_blood",
     "localeName": "st_af_blood_name",
@@ -542,6 +569,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_mincer_meat",
     "localeName": "st_af_mincer_meat_name",
@@ -561,6 +589,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_soul",
     "localeName": "st_af_soul_name",
@@ -580,6 +609,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_fuzz_kolobok",
     "localeName": "st_af_fuzz_kolobok_name",
@@ -599,6 +629,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_baloon",
     "localeName": "st_af_baloon_name",
@@ -618,6 +649,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_glass",
     "localeName": "st_af_glass_name",
@@ -637,6 +669,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_medusa",
     "localeName": "st_af_medusa_name",
@@ -656,6 +689,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_cristall_flower",
     "localeName": "st_af_cristall_flower_name",
@@ -675,6 +709,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_night_star",
     "localeName": "st_af_night_star_name",
@@ -694,6 +729,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_vyvert",
     "localeName": "st_af_vyvert_name",
@@ -713,6 +749,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_gravi",
     "localeName": "st_af_gravi_name",
@@ -732,6 +769,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_gold_fish",
     "localeName": "st_af_gold_fish_name",
@@ -751,6 +789,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_cristall",
     "localeName": "st_af_cristall_name",
@@ -770,6 +809,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_fireball",
     "localeName": "st_af_fireball_name",
@@ -789,6 +829,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_dummy_glassbeads",
     "localeName": "st_af_dummy_glassbeads_name",
@@ -808,6 +849,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_eye",
     "localeName": "st_af_eye_name",
@@ -827,6 +869,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_fire",
     "localeName": "st_af_fire_name",
@@ -846,6 +889,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "bread",
     "localeName": "st_bread",
@@ -865,6 +909,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "kolbasa",
     "localeName": "st_kolbasa",
@@ -884,6 +929,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "conserva",
     "localeName": "st_conserva",
@@ -903,6 +949,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "vodka",
     "localeName": "st_vodka",
@@ -922,6 +969,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "energy_drink",
     "localeName": "st_energy_drink",
@@ -941,6 +989,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "bandage",
     "localeName": "st_bandage",
@@ -960,6 +1009,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "medkit",
     "localeName": "st_medkit",
@@ -979,6 +1029,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "medkit_scientic",
     "localeName": "st_medkit_science",
@@ -998,6 +1049,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "medkit_army",
     "localeName": "st_medkit_army",
@@ -1017,6 +1069,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "antirad",
     "localeName": "st_antirad",
@@ -1036,6 +1089,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_booster",
     "localeName": "st_drug_booster",
@@ -1055,6 +1109,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_coagulant",
     "localeName": "st_drug_coagulant",
@@ -1074,6 +1129,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_psy_blockade",
     "localeName": "st_drug_psy_blockade",
@@ -1093,6 +1149,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_antidot",
     "localeName": "st_drug_antidot",
@@ -1112,6 +1169,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_radioprotector",
     "localeName": "st_drug_radioprotector",
@@ -1131,6 +1189,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "drug_anabiotic",
     "localeName": "st_drug_anabiotic",
@@ -1150,6 +1209,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x18_pmm",
     "localeName": "ammo-9x18-pmm",
@@ -1169,6 +1229,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x19_pbp",
     "localeName": "ammo-9x19-pbp",
@@ -1188,6 +1249,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x19_fmj",
     "localeName": "ammo-9x19-fmj",
@@ -1207,6 +1269,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_11.43x23_hydro",
     "localeName": "ammo-11.43x23-hydro",
@@ -1226,6 +1289,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_11.43x23_fmj",
     "localeName": "ammo-11.43x23-fmj",
@@ -1245,6 +1309,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_12x70_buck",
     "localeName": "ammo-12x70-buck",
@@ -1264,6 +1329,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_12x76_zhekan",
     "localeName": "ammo-12x76-zhekan",
@@ -1283,6 +1349,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_5.45x39_ap",
     "localeName": "ammo-5.45x39-ap",
@@ -1302,6 +1369,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x39_ap",
     "localeName": "ammo-9x39-ap",
@@ -1321,6 +1389,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_9x39_pab9",
     "localeName": "ammo-9x39-pab9",
@@ -1340,6 +1409,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_5.56x45_ss190",
     "localeName": "ammo-5.56x45-ss190",
@@ -1359,6 +1429,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_5.56x45_ap",
     "localeName": "ammo-5.56x45-ap",
@@ -1378,6 +1449,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_7.62x54_7h1",
     "localeName": "ammo-7.62x54-7h14",
@@ -1397,6 +1469,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_og-7b",
     "localeName": "ammo-og-7b",
@@ -1416,6 +1489,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_vog-25",
     "localeName": "ammo-vog-25",
@@ -1435,6 +1509,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "grenade_f1",
     "localeName": "st_grenade_f1",
@@ -1454,6 +1529,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_m209",
     "localeName": "ammo-m209",
@@ -1473,6 +1549,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_pkm_100",
     "localeName": "ammo-7.62x54-ap_s",
@@ -1511,6 +1588,10 @@
       "up_gr_firstab_pb"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x18_fmj",
+      "ammo_9x18_pmm"
+    ],
     "upgr_icon_x": 462,
     "upgr_icon_y": 270,
     "upgr_icon_width": 255,
@@ -1583,6 +1664,10 @@
       "up_gr_firstab_hpsa"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x19_fmj",
+      "ammo_9x19_pbp"
+    ],
     "upgr_icon_x": 600,
     "upgr_icon_y": 614,
     "upgr_icon_width": 192,
@@ -1655,6 +1740,10 @@
       "up_gr_firstab_beretta"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x19_fmj",
+      "ammo_9x19_pbp"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 8,
     "upgr_icon_width": 265,
@@ -1726,6 +1815,10 @@
       "up_gr_firstab_walther"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x19_fmj",
+      "ammo_9x19_pbp"
+    ],
     "upgr_icon_x": 569,
     "upgr_icon_y": 8,
     "upgr_icon_width": 249,
@@ -1797,6 +1890,10 @@
       "up_gr_firstab_sig220"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 270,
     "upgr_icon_width": 257,
@@ -1868,6 +1965,10 @@
       "up_gr_firstab_colt1911"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 268,
     "upgr_icon_y": 270,
     "upgr_icon_width": 192,
@@ -1939,6 +2040,10 @@
       "up_gr_firstab_usp"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 720,
     "upgr_icon_y": 270,
     "upgr_icon_width": 255,
@@ -2010,6 +2115,10 @@
       "up_gr_firstab_desert_eagle"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 794,
     "upgr_icon_y": 614,
     "upgr_icon_width": 203,
@@ -2079,6 +2188,9 @@
       "up_gr_firstab_bm16"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck"
+    ],
     "upgr_icon_x": 599,
     "upgr_icon_y": 559,
     "upgr_icon_width": 272,
@@ -2148,6 +2260,10 @@
       "up_gr_firstab_toz34"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 9,
     "upgr_icon_y": 815,
     "upgr_icon_width": 286,
@@ -2218,6 +2334,10 @@
       "up_gr_firstab_wincheaster1300"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 533,
     "upgr_icon_width": 293,
@@ -2288,6 +2408,10 @@
       "up_gr_firstab_spas12"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 475,
     "upgr_icon_width": 290,
@@ -2360,6 +2484,10 @@
       "up_gr_firstab_mp5"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x19_fmj",
+      "ammo_9x19_pbp"
+    ],
     "upgr_icon_x": 561,
     "upgr_icon_y": 129,
     "upgr_icon_width": 292,
@@ -2431,6 +2559,10 @@
       "up_gr_firstab_abakan"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.45x39_fmj",
+      "ammo_5.45x39_ap"
+    ],
     "upgr_icon_x": 591,
     "upgr_icon_y": 748,
     "upgr_icon_width": 291,
@@ -2505,6 +2637,10 @@
       "up_gr_firstab_l85"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 303,
     "upgr_icon_y": 515,
     "upgr_icon_width": 294,
@@ -2576,6 +2712,10 @@
       "up_gr_firstab_lr300"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 297,
     "upgr_icon_y": 840,
     "upgr_icon_width": 292,
@@ -2646,6 +2786,10 @@
       "up_gr_firstab_protecta"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 0,
     "upgr_icon_y": 909,
     "upgr_icon_width": 297,
@@ -2717,6 +2861,10 @@
       "up_gr_firstab_sig550"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 598,
     "upgr_icon_y": 476,
     "upgr_icon_width": 296,
@@ -2788,6 +2936,10 @@
       "up_gr_firstab_groza"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x39_pab9",
+      "ammo_9x39_ap"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 128,
     "upgr_icon_width": 291,
@@ -2859,6 +3011,10 @@
       "up_gr_firstab_val"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x39_pab9",
+      "ammo_9x39_ap"
+    ],
     "upgr_icon_x": 297,
     "upgr_icon_y": 739,
     "upgr_icon_width": 292,
@@ -2931,6 +3087,10 @@
       "up_gr_firstab_vintorez"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x39_pab9",
+      "ammo_9x39_ap"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 395,
     "upgr_icon_width": 290,
@@ -3004,6 +3164,9 @@
       "up_gr_firstab_svu"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_7.62x54_7h1"
+    ],
     "upgr_icon_x": 594,
     "upgr_icon_y": 395,
     "upgr_icon_width": 294,
@@ -3076,6 +3239,9 @@
       "up_gr_firstab_svd"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_7.62x54_7h1"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 677,
     "upgr_icon_width": 287,
@@ -3141,6 +3307,9 @@
     "grenadeLauncherY": 0,
     "upgrades": null,
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_vog-25"
+    ],
     "upgr_icon_x": 596,
     "upgr_icon_y": 864,
     "upgr_icon_width": 290,
@@ -3206,6 +3375,9 @@
     "grenadeLauncherY": 0,
     "upgrades": null,
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_og-7b"
+    ],
     "upgr_icon_x": 29,
     "upgr_icon_y": 811,
     "upgr_icon_width": 290,
@@ -3275,6 +3447,10 @@
       "up_gr_firstab_g36"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 275,
     "upgr_icon_y": 8,
     "upgr_icon_width": 292,
@@ -3347,6 +3523,10 @@
       "up_gr_firstab_fn2000"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 300,
     "upgr_icon_y": 395,
     "upgr_icon_width": 292,
@@ -3418,6 +3598,9 @@
       "up_gr_firstab_pkm"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_pkm_100"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 593,
     "upgr_icon_width": 294,
@@ -3470,6 +3653,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope",
     "localeName": "st_addon_scope",
@@ -3489,6 +3673,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_x2.7",
     "localeName": "st_addon_scope_x2.7",
@@ -3508,6 +3693,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_detector",
     "localeName": "st_addon_scope_detector",
@@ -3527,6 +3713,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_night",
     "localeName": "st_addon_scope_night_vision",
@@ -3546,6 +3733,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_susat",
     "localeName": "st_addon_scope_susat",
@@ -3565,6 +3753,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_susat_x1.6",
     "localeName": "st_addon_scope_susat_x1.6",
@@ -3584,6 +3773,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_susat_custom",
     "localeName": "st_addon_scope_susat_custom",
@@ -3603,6 +3793,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_susat_dusk",
     "localeName": "st_addon_scope_susat_dusk",
@@ -3622,6 +3813,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_scope_susat_night",
     "localeName": "st_addon_scope_susat_night_vision",
@@ -3641,6 +3833,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_silencer",
     "localeName": "st_addon_silencer",
@@ -3660,6 +3853,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_grenade_launcher",
     "localeName": "st_grenade_launcher",
@@ -3679,6 +3873,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "wpn_addon_grenade_launcher_m203",
     "localeName": "st_grenade_launcher_m203",
@@ -4371,6 +4566,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "detector_simple",
     "localeName": "st_detector1",
@@ -4390,6 +4586,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "detector_advanced",
     "localeName": "st_detector2",
@@ -4409,6 +4606,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "detector_elite",
     "localeName": "st_detector3",
@@ -4448,6 +4646,10 @@
       "up_gr_firstab_pm"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x18_fmj",
+      "ammo_9x18_pmm"
+    ],
     "upgr_icon_x": 830,
     "upgr_icon_y": 8,
     "upgr_icon_width": 133,
@@ -4519,6 +4721,10 @@
       "up_gr_firstab_sig550"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 598,
     "upgr_icon_y": 476,
     "upgr_icon_width": 296,
@@ -4590,6 +4796,9 @@
       "up_gr_firstab_pkm"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_pkm_100"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 593,
     "upgr_icon_width": 294,
@@ -4660,6 +4869,10 @@
       "up_gr_firstab_wincheaster1300"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 533,
     "upgr_icon_width": 293,
@@ -4731,6 +4944,10 @@
       "up_gr_firstab_desert_eagle"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 794,
     "upgr_icon_y": 614,
     "upgr_icon_width": 203,
@@ -4802,6 +5019,10 @@
       "up_gr_firstab_groza"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.45x39_fmj",
+      "ammo_5.45x39_ap"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 128,
     "upgr_icon_width": 291,
@@ -4873,6 +5094,10 @@
       "up_gr_firstab_mp5"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 561,
     "upgr_icon_y": 129,
     "upgr_icon_width": 292,
@@ -4944,6 +5169,10 @@
       "up_gr_firstab_sig220"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 270,
     "upgr_icon_width": 257,
@@ -5014,6 +5243,10 @@
       "up_gr_firstab_spas12"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 475,
     "upgr_icon_width": 290,
@@ -5086,6 +5319,9 @@
       "up_gr_firstab_svd"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_7.62x54_7h1"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 677,
     "upgr_icon_width": 287,
@@ -5159,6 +5395,9 @@
       "up_gr_firstab_svu"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_7.62x54_7h1"
+    ],
     "upgr_icon_x": 594,
     "upgr_icon_y": 395,
     "upgr_icon_width": 294,
@@ -5230,6 +5469,10 @@
       "up_gr_firstab_usp"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_11.43x23_fmj",
+      "ammo_11.43x23_hydro"
+    ],
     "upgr_icon_x": 720,
     "upgr_icon_y": 270,
     "upgr_icon_width": 255,
@@ -5302,6 +5545,10 @@
       "up_gr_firstab_vintorez"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_9x39_pab9",
+      "ammo_9x39_ap"
+    ],
     "upgr_icon_x": 8,
     "upgr_icon_y": 395,
     "upgr_icon_width": 290,
@@ -5374,6 +5621,10 @@
       "up_gr_firstab_g36"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 275,
     "upgr_icon_y": 8,
     "upgr_icon_width": 292,
@@ -5446,6 +5697,10 @@
       "up_gr_firstab_fn2000"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_5.56x45_ss190",
+      "ammo_5.56x45_ap"
+    ],
     "upgr_icon_x": 300,
     "upgr_icon_y": 395,
     "upgr_icon_width": 292,
@@ -5516,6 +5771,10 @@
       "up_gr_firstab_protecta"
     ],
     "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_12x70_buck",
+      "ammo_12x76_zhekan"
+    ],
     "upgr_icon_x": 0,
     "upgr_icon_y": 909,
     "upgr_icon_width": 297,
@@ -5675,6 +5934,10 @@
     "installedUpgrades": [
       "up_fiftha_ak74u"
     ],
+    "ammoClass": [
+      "ammo_5.45x39_fmj",
+      "ammo_5.45x39_ap"
+    ],
     "upgr_icon_x": 300,
     "upgr_icon_y": 129,
     "upgr_icon_width": 258,
@@ -5750,6 +6013,10 @@
       "up_firsta_fort",
       "up_thirda_fort"
     ],
+    "ammoClass": [
+      "ammo_9x18_fmj",
+      "ammo_9x18_pmm"
+    ],
     "upgr_icon_x": 855,
     "upgr_icon_y": 129,
     "upgr_icon_width": 161,
@@ -5802,6 +6069,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_compass",
     "localeName": "st_compass",
@@ -5821,6 +6089,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_b20_noah_pda",
     "localeName": "st_zat_b20_noah_pda_name",
@@ -5840,6 +6109,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_quest_b14_twisted",
     "localeName": "st_af_quest_b14_twisted",
@@ -5859,6 +6129,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "toolkit_1",
     "localeName": "st_toolkit_1_name",
@@ -5878,6 +6149,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_b12_documents_2",
     "localeName": "st_zat_b12_documents_2",
@@ -5897,6 +6169,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_b40_notebook",
     "localeName": "st_zat_b40_notebook_name",
@@ -5916,6 +6189,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_b39_joker_pda",
     "localeName": "zat_b39_joker_pda_name",
@@ -5935,6 +6209,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "toolkit_2",
     "localeName": "st_toolkit_2_name",
@@ -5954,6 +6229,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "zat_a23_gauss_rifle_docs",
     "localeName": "st_zat_a23_gauss_rifle_docs",
@@ -5973,6 +6249,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "ammo_gauss",
     "localeName": "ammo-gauss",
@@ -5992,6 +6269,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "detector_scientific",
     "localeName": "st_detector4",
@@ -6011,6 +6289,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "af_oasis_heart",
     "localeName": "st_oasis_heart",
@@ -6030,6 +6309,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_conservation_info",
     "localeName": "jup_a9_conservation_info",
@@ -6049,6 +6329,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_delivery_info",
     "localeName": "jup_a9_delivery_info",
@@ -6068,6 +6349,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_evacuation_info",
     "localeName": "jup_a9_evacuation_info",
@@ -6087,6 +6369,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_losses_info",
     "localeName": "jup_a9_losses_info",
@@ -6106,6 +6389,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_meeting_info",
     "localeName": "jup_a9_meeting_info",
@@ -6125,6 +6409,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_power_info",
     "localeName": "jup_a9_power_info",
@@ -6144,6 +6429,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_a9_way_info",
     "localeName": "jup_a9_way_info",
@@ -6163,6 +6449,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b200_tech_materials_acetone",
     "localeName": "jup_b200_tech_materials_acetone",
@@ -6182,6 +6469,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b200_tech_materials_textolite",
     "localeName": "jup_b200_tech_materials_textolite",
@@ -6201,6 +6489,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b200_tech_materials_wire",
     "localeName": "jup_b200_tech_materials_wire",
@@ -6220,6 +6509,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b200_tech_materials_capacitor",
     "localeName": "jup_b200_tech_materials_capacitor",
@@ -6239,6 +6529,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b200_tech_materials_transistor",
     "localeName": "jup_b200_tech_materials_transistor",
@@ -6258,6 +6549,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "jup_b205_sokolov_note",
     "localeName": "st_jup_b205_sokolov_note_name",
@@ -6277,6 +6569,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "toolkit_3",
     "localeName": "st_toolkit_3_name",
@@ -6296,6 +6589,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "pri_a19_lab_x18_info",
     "localeName": "st_pri_a19_lab_x18_info_name",
@@ -6315,6 +6609,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "lx8_service_instruction",
     "localeName": "st_lx8_service_instruction_name",
@@ -6334,6 +6629,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "pri_a19_lab_x16_info",
     "localeName": "st_pri_a19_lab_x16_info_name",
@@ -6353,6 +6649,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "pri_a19_lab_x10_info",
     "localeName": "st_pri_a19_lab_x10_info_name",
@@ -6372,6 +6669,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "pri_a19_lab_x7_info",
     "localeName": "st_pri_a19_lab_x7_info_name",
@@ -6391,6 +6689,7 @@
     "destroyOnPickup": false
   },
   {
+    "$type": "item",
     "id": 0,
     "uniqueName": "pri_a19_american_experiment_info",
     "localeName": "st_pri_a19_american_experiment_info_name",
@@ -6406,6 +6705,95 @@
     "weight": 0.02,
     "area": 2,
     "isQuest": true,
+    "invisibleInPlayerInventory": false,
+    "destroyOnPickup": false
+  },
+  {
+    "$type": "weapon",
+    "upgradeScheme": null,
+    "hasScope": false,
+    "hasSilencer": false,
+    "hasGrenadeLauncher": false,
+    "scopeX": 0,
+    "scopeY": 0,
+    "silencerX": 0,
+    "silencerY": 0,
+    "grenadeLauncherX": 0,
+    "grenadeLauncherY": 0,
+    "upgrades": null,
+    "installedUpgrades": null,
+    "ammoClass": [
+      "ammo_gauss",
+      "ammo_gauss_cardan"
+    ],
+    "upgr_icon_x": 298,
+    "upgr_icon_y": 939,
+    "upgr_icon_width": 297,
+    "upgr_icon_height": 81,
+    "camRelaxSpeed": 3,
+    "camDispersion": 0.01,
+    "camDispersionInc": 0.01,
+    "camDispertionFrac": 1,
+    "camMaxAngle": 0.01,
+    "camMaxAngleHorz": 0.01,
+    "camStepAngleHorz": 0.01,
+    "zoomCamRelaxSpeed": 3,
+    "zoomCamDispersion": 0.01,
+    "zoomCamDispersionInc": 0.01,
+    "zoomCamDispertionFrac": 1,
+    "zoomCamMaxAngle": 0.01,
+    "zoomCamMaxAngleHorz": 0.01,
+    "zoomCamStepAngleHorz": 0.01,
+    "fireDistance": 1000,
+    "bulletSpeed": 15000,
+    "rpm": 30,
+    "ammoMagazineSize": 10,
+    "conditionShotDec": 0.0012,
+    "fireDispersionBase": 0.001,
+    "fireDispersionConditionFactor": 5,
+    "misfireProbability": 0.005,
+    "misfireConditionK": 0,
+    "hitPower": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "id": 0,
+    "uniqueName": "wpn_gauss",
+    "localeName": "st_wpn_gauss",
+    "description": "st_wpn_gauss_descr",
+    "category": "WP_SVD",
+    "sort": 0,
+    "width": 5,
+    "height": 2,
+    "price": 25000,
+    "boxSize": 1,
+    "gridX": 10,
+    "gridY": 6,
+    "weight": 5.5,
+    "area": 10,
+    "isQuest": false,
+    "invisibleInPlayerInventory": false,
+    "destroyOnPickup": false
+  },
+  {
+    "$type": "item",
+    "id": 0,
+    "uniqueName": "ammo_gauss_cardan",
+    "localeName": "ammo-gauss_cardan",
+    "description": "ammo-gauss_cardan_descr",
+    "category": "AMMO_S",
+    "sort": 0,
+    "width": 1,
+    "height": 1,
+    "price": 2000,
+    "boxSize": 6,
+    "gridX": 4,
+    "gridY": 9,
+    "weight": 0.5,
+    "area": 1,
+    "isQuest": false,
     "invisibleInPlayerInventory": false,
     "destroyOnPickup": false
   }

@@ -229,6 +229,7 @@
     "explosionProtection": "Ochrona przed wybuchem",
     "strikeProtection": "Ochrona przed zadrapaniem",
     "shooting-resource": "Wytrzymałość broni",
+    "ammo-price-in-shot": "Uwzględnij koszt amunicji w pojedynczym strzale",
     "dispersion": "Rozrzut pocisków",
     "dispersion-max": "Maksymalny rozrzut pocisków",
     "bullet-speed": "Prędkość początkowa pocisku",

@@ -6,11 +6,19 @@ import { StuffItem } from '../../../models/stuff/stuff-item.model';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { HocInventoryItem } from "../hoc-inventory-item/hoc-inventory-item";
 import { HiddenMarker } from '../../../models/hidden-marker.model';
+import { HocInventoryRandomItem } from '../hoc-random-item/hoc-random-item';
+
+type ItemSpawnInfo = {
+    chance: number;
+    min: number;
+    max: number;
+    item: Item;
+};
 
 @Component({
     selector: 'app-hoc-stash',
     standalone: true,
-    imports: [TranslatePipe, HocInventoryItem],
+    imports: [TranslatePipe, HocInventoryItem, HocInventoryRandomItem],
     templateUrl: './hoc-stash.component.html',
     styleUrl: './hoc-stash.component.scss',
     changeDetection: ChangeDetectionStrategy.OnPush
@@ -24,85 +32,130 @@ export class HocStashComponent {
     @Input() public stashType: string = 'stash';
     public hiddenMarker: HiddenMarker;
 
-    public items: StuffItem[];
+    public items: ItemSpawnInfo[];
     public itemTooltipComponent: any = ItemTooltipComponent;
+    public difficulty: string = "Hard";
 
-    private async ngOnInit(): Promise<void> {
+    public ngOnInit(): void {
+        if (!this.stash || !this.allItems || !this.stashGenerators) {
+            return;
+        }
+
         this.hiddenMarker = new HiddenMarker();
         this.hiddenMarker.game = 'hoc';
         this.hiddenMarker.layerName = this.stashType;
         this.hiddenMarker.lat = this.stash.z;
         this.hiddenMarker.lng = this.stash.x;
 
-        this.items = [];
+        this.items = this.buildItems();
+        console.log(this.stash);
+    }
 
-        if (this.stash.itemGeneratorSettings?.length > 0) {
-            for (let diff of this.stash.itemGeneratorSettings) {
-                if (diff.itemGenerators?.length > 0) {
-                    for (let generatorName of diff.itemGenerators) {
-                        let generator = this.stashGenerators.find(
-                            (x) => x.name == generatorName
-                        );
+    private buildItems(): ItemSpawnInfo[] {
+    const itemsByName = new Map(this.allItems.map(i => [i.uniqueName, i]));
+    const generatorsByName = new Map(this.stashGenerators.map(g => [g.name, g]));
 
-                        if (generator) {
-                            for (let itemGen of generator.itemGenerators) {
-                                if (itemGen.possibleItems) {
-                                    for (let possible of itemGen.possibleItems) {
-                                        if (possible.chance == 1 && possible.name) {
-                                            let item = this.allItems.find(
-                                                (x) => x.uniqueName == possible.name
-                                            );
+    const perSetting: Map<string, ItemSpawnInfo>[] = [];
 
-                                            if (item) {
-                                                let si = new StuffItem();
+    for (const setting of this.stash.itemGeneratorSettings ?? []) {
+        const result = this.buildForSetting(setting.itemGenerators ?? [], itemsByName, generatorsByName);
+        if (result.size > 0) {
+            perSetting.push(result);
+        }
+    }
 
-                                                si.item = item;
-                                                si.count = possible.minCount;
-                                                this.items.push(si)
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
+    if (perSetting.length === 0) {
+        return [];
+    }
+
+    // Записи settings вважаємо рівноймовірними варіантами: усереднюємо шанс
+    const merged = new Map<string, { item: Item; sum: number; min: number; max: number }>();
+
+    for (const result of perSetting) {
+        for (const [name, info] of result) {
+            const cur = merged.get(name);
+            if (cur) {
+                cur.sum += info.chance;
+                cur.min = Math.min(cur.min, info.min);
+                cur.max = Math.max(cur.max, info.max);
+            } else {
+                merged.set(name, { item: info.item, sum: info.chance, min: info.min, max: info.max });
             }
         }
+    }
 
-        if (this.stash.items?.length > 0) {
-            for (let itemIn of this.stash.items) {
-                let item = this.allItems.find(
-                    (x) => x.uniqueName == itemIn.uniqueName
-                );
+    return Array.from(merged.values())
+        .map(m => ({
+            item: m.item,
+            chance: Math.round((m.sum / perSetting.length) * 10_000) / 100,
+            min: m.min,
+            max: m.max,
+        }))
+        .sort((a, b) => b.chance - a.chance);
+}
 
-                if (item) {
-                    let si = new StuffItem();
+// Шанси в межах одного запису settings: генератори незалежні, 1 − Π(1 − p)
+private buildForSetting(
+    generatorNames: string[],
+    itemsByName: Map<string, Item>,
+    generatorsByName: Map<string, StashGenerator>
+): Map<string, ItemSpawnInfo> {
+    const spawns = new Map<string, ItemSpawnInfo[]>();
+    const processed = new Set<string>();
 
-                    si.item = item;
-                    si.count = itemIn.count;
+    for (const generatorName of generatorNames) {
+        if (processed.has(generatorName)) continue;
+        processed.add(generatorName);
 
-                    this.items.push(si);
+        const generator = generatorsByName.get(generatorName);
+        if (!generator) continue;
+
+        for (const itemGen of generator.itemGenerators) {
+            if (!itemGen.possibleItems) continue;
+            if (!this.matchesDifficulty(itemGen.difficulty)) continue;
+
+            const totalWeight = itemGen.possibleItems
+                .reduce((s, p) => s + (p.weight > 0 ? p.weight : 0), 0);
+
+            for (const p of itemGen.possibleItems) {
+                if (p.minCount + p.maxCount === 0) continue;
+
+                let chance = 0;
+                if (p.weight > 0 && totalWeight > 0) {
+                    chance = p.weight / totalWeight;
+                } else if (p.chance > 0) {
+                    chance = p.chance;
                 }
+                if (chance <= 0) continue;
+
+                const item = itemsByName.get(p.name);
+                if (!item) continue;
+
+                const list = spawns.get(p.name) ?? [];
+                list.push({ item, chance, min: p.minCount, max: p.maxCount });
+                spawns.set(p.name, list);
             }
         }
+    }
 
-        if (this.items.length > 0) {
-            for (let item of this.items) {
-                item.preinstalled = [];
+    const result = new Map<string, ItemSpawnInfo>();
+    for (const [name, list] of spawns) {
+        const none = list.reduce((acc, s) => acc * (1 - s.chance), 1);
+        result.set(name, {
+            item: list[0].item,
+            chance: 1 - none,
+            min: Math.min(...list.map(s => s.min)),
+            max: Math.max(...list.map(s => s.max)),
+        });
+    }
+    return result;
+}
 
-                if (item.item && isHocWeapon(item.item) && item.item.preinstalledAttachments != null) {
-                    if (item.item.compatibleAttachments != null) {
-                        for (let attName of item.item.preinstalledAttachments) {
-                            let attachment = item.item.compatibleAttachments.find(x => x.uniqueName == attName);
-
-                            if (attachment) {
-                                item.preinstalled.push(attachment);
-                            }
-                        }
-                    }
-                }
-            }
-        }
+    private matchesDifficulty(value: string | null | undefined): boolean {
+        if (value == null) return true; // null = будь-яка складність
+        return value
+            .split(',')
+            .map(s => s.trim().replace(/^EGameDifficulty::/, ''))
+            .includes(this.difficulty);
     }
 }

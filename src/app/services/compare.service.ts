@@ -89,6 +89,7 @@ export class CompareService {
         copy.game = game;
         copy.installedUpgrades = [];
         copy.hitPowers = undefined as unknown as number[][];
+        copy.ammoClasses = undefined as unknown as string[][];
 
         this.weaponBases.set(copy.guid, JSON.parse(JSON.stringify(copy)));
         this.weaponsToCompare.push(copy);
@@ -409,6 +410,24 @@ export class CompareService {
         let value = parseFloat(effectsValues);
 
         switch (propName) {
+            case "ammoClass": {
+                if (weapon.ammoClasses == null) {
+                    weapon.ammoClasses = [];
+                }
+
+                if (koeff > 0) {
+                    weapon.ammoClasses.push([...(weapon.ammoClass ?? [])]);
+                    weapon.ammoClass = effectsValues.split(',').map(name => name.trim()).filter(name => name.length > 0);
+                }
+                else {
+                    const previous = weapon.ammoClasses.pop();
+
+                    if (previous) {
+                        weapon.ammoClass = previous;
+                    }
+                }
+                break;
+            }
             case "ammoMagSize": {
                 weapon.ammoMagazineSize += koeff * value;
                 break;

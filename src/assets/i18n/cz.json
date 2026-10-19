@@ -222,6 +222,7 @@
     "explosionProtection": "Expl. prot.",
     "strikeProtection": "Wound prot.",
     "shooting-resource": "Shooting resource",
+    "ammo-price-in-shot": "Include ammo cost in shot price",
     "dispersion": "Dispersion",
     "dispersion-max": "Max dispersion",
     "bullet-speed": "Bullet speed",

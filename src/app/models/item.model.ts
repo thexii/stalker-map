@@ -85,6 +85,9 @@ export class Weapon extends UpgradableItem {
 
     // client-side: stack of hitPower configs while toggling upgrades
     public hitPowers: number[][];
+    public ammoClass: string[];
+    // client-side: previous ammoClass values while toggling caliber upgrades
+    public ammoClasses: string[][];
 }
 
 /** Trilogy outfit/helmet ($type: "outfit"). */
