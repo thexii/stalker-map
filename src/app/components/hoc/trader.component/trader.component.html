@@ -1,14 +1,6 @@
 @if (trader) {
     <div class="header">
         <div class="name">{{ trader.name | translate }}</div>
-        <div class="player">
-            <select class="select-relation" #relation (change)="setPlayerRank(relation.value)">
-                <option class="language-selector-option" [value]="0" selected>{{ 'PlayerRankNovice' | translate }}</option>
-                <option class="language-selector-option" [value]="1">{{ 'PlayerRankExperienced' | translate }}</option>
-                <option class="language-selector-option" [value]="2">{{ 'PlayerRankVeteran' | translate }}</option>
-                <option class="language-selector-option" [value]="3">{{ 'PlayerRankMaster' | translate }}</option>
-            </select>
-        </div>
     </div>
     <div class="trader">
         <div class="trader-sell">

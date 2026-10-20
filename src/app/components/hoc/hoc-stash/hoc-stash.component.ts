@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
+import { ChangeDetectionStrategy, ChangeDetectorRef, Component, DestroyRef, inject, Input } from '@angular/core';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Stash, StashGenerator, StashPrototype } from '../../../models/hoc/map-hoc';
 import { isHocWeapon, Item } from '../../../models/item.model';
@@ -7,6 +7,7 @@ import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.c
 import { HocInventoryItem } from "../hoc-inventory-item/hoc-inventory-item";
 import { HiddenMarker } from '../../../models/hidden-marker.model';
 import { HocInventoryRandomItem } from '../hoc-random-item/hoc-random-item';
+import { GameSettingsService } from '../../../services/game-settings.service';
 
 type ItemSpawnInfo = {
     chance: number;
@@ -34,7 +35,10 @@ export class HocStashComponent {
 
     public items: ItemSpawnInfo[];
     public itemTooltipComponent: any = ItemTooltipComponent;
-    public difficulty: string = "Hard";
+
+    private readonly gameSettings = inject(GameSettingsService);
+    private readonly cdr = inject(ChangeDetectorRef);
+    private readonly destroyRef = inject(DestroyRef);
 
     public ngOnInit(): void {
         if (!this.stash || !this.allItems || !this.stashGenerators) {
@@ -47,8 +51,18 @@ export class HocStashComponent {
         this.hiddenMarker.lat = this.stash.z;
         this.hiddenMarker.lng = this.stash.x;
 
-        this.items = this.buildItems();
+        this.refreshItems();
+        this.destroyRef.onDestroy(this.gameSettings.onChange(() => this.refreshItems()));
         console.log(this.stash);
+    }
+
+    private refreshItems(): void {
+        if (!this.stash || !this.allItems || !this.stashGenerators) {
+            return;
+        }
+
+        this.items = this.buildItems();
+        this.cdr.markForCheck();
     }
 
     private buildItems(): ItemSpawnInfo[] {
@@ -58,6 +72,8 @@ export class HocStashComponent {
     const perSetting: Map<string, ItemSpawnInfo>[] = [];
 
     for (const setting of this.stash.itemGeneratorSettings ?? []) {
+        if (!this.gameSettings.matchesRank(setting.playerRank)) continue;
+
         const result = this.buildForSetting(setting.itemGenerators ?? [], itemsByName, generatorsByName);
         if (result.size > 0) {
             perSetting.push(result);
@@ -112,7 +128,7 @@ private buildForSetting(
 
         for (const itemGen of generator.itemGenerators) {
             if (!itemGen.possibleItems) continue;
-            if (!this.matchesDifficulty(itemGen.difficulty)) continue;
+            if (!this.gameSettings.matchesDifficulty(itemGen.difficulty)) continue;
 
             const totalWeight = itemGen.possibleItems
                 .reduce((s, p) => s + (p.weight > 0 ? p.weight : 0), 0);
@@ -151,11 +167,4 @@ private buildForSetting(
     return result;
 }
 
-    private matchesDifficulty(value: string | null | undefined): boolean {
-        if (value == null) return true; // null = будь-яка складність
-        return value
-            .split(',')
-            .map(s => s.trim().replace(/^EGameDifficulty::/, ''))
-            .includes(this.difficulty);
-    }
 }

@@ -1,0 +1,18 @@
+<div class="game-settings-control" [attr.title]="'gameSettings' | translate">
+    <label class="game-settings-field">
+        <span>{{ 'gameDifficulty' | translate }}</span>
+        <select (change)="onDifficulty($event)">
+            @for (option of settings.difficulties; track option) {
+                <option [value]="option" [selected]="settings.difficulty() === option">{{ 'difficulty.' + option | translate }}</option>
+            }
+        </select>
+    </label>
+    <label class="game-settings-field">
+        <span>{{ 'playerRank' | translate }}</span>
+        <select (change)="onRank($event)">
+            @for (option of settings.ranks; track option) {
+                <option [value]="option" [selected]="settings.rank() === option">{{ 'rank.' + option | translate }}</option>
+            }
+        </select>
+    </label>
+</div>

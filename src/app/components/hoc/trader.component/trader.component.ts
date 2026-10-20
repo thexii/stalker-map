@@ -1,10 +1,12 @@
-import { Component, Input } from '@angular/core';
+import { Component, DestroyRef, inject, Input } from '@angular/core';
 import { TradeGenerator, TradeItem, TradeItemGenerator, TraderHoc, TraderPossibleItem } from '../../../models/hoc/map-hoc';
 import { isHocWeapon, Item } from '../../../models/item.model';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { TooltipDirective } from '../../tooltips/tooltip.directive';
 import { TranslatePipe } from '@ngx-translate/core';
 import { NgStyle, NgTemplateOutlet } from '@angular/common';
+import { PlayerRank } from '../../../models/game-settings.model';
+import { GameSettingsService } from '../../../services/game-settings.service';
 
 @Component({
   selector: 'app-trader.component',
@@ -23,14 +25,22 @@ export class TraderComponent {
     public items: TradeItem[];
     public buyitems: TradeItem[];
 
-    private ranks: string[] = ['PlayerRankNovice', 'PlayerRankExperienced', 'PlayerRankVeteran', 'PlayerRankMaster'];
-    private currentRank: string = 'PlayerRankNovice';
+    private readonly gameSettings = inject(GameSettingsService);
+    private readonly destroyRef = inject(DestroyRef);
+    private readonly rankConditions: Record<PlayerRank, string> = {
+        [PlayerRank.Newbie]: 'PlayerRankNovice',
+        [PlayerRank.Experienced]: 'PlayerRankExperienced',
+        [PlayerRank.Veteran]: 'PlayerRankVeteran',
+        [PlayerRank.Master]: 'PlayerRankMaster',
+    };
     private currentGenerator: TradeGenerator;
-    //PlayerRankMaster
-    //PlayerRankVeteran
-    //PlayerRankExperienced
 
     private async ngOnInit(): Promise<void> {
+        this.rebuild();
+        this.destroyRef.onDestroy(this.gameSettings.onChange(() => this.rebuild()));
+    }
+
+    private rebuild(): void {
         let items: TradeItem[] = [];
         let buyLimitations: string[] = [];
         let buyModifier: number = 1;
@@ -138,17 +148,11 @@ export class TraderComponent {
             }
 
             this.items = items;
+        } else {
+            this.items = [];
         }
-    }
 
-    public setPlayerRank(id: string): void {
-        let selectedRank: string = this.ranks[parseInt(id)];
-
-        if (selectedRank == this.currentRank) {
-            return;
-        }
-        
-        this.recalculate(this.findBuyModifier(selectedRank), this.findSellModifier(selectedRank));
+        this.applyRankModifiers();
     }
 
     private unpackGenerators(name: string): TradeItem[] {
@@ -158,6 +162,10 @@ export class TraderComponent {
 
         if (baseGeneratorConfig) {
             for (let generator of baseGeneratorConfig.itemGenerators) {
+                if (!this.gameSettings.matchesRank(generator.playerRanks)) {
+                    continue;
+                }
+
                 for (let possibleItem of generator.possibleItems) {
                     if (possibleItem.isArray) {
                         result.push(...this.unpackGenerators(possibleItem.uniqueName));
@@ -182,13 +190,26 @@ export class TraderComponent {
         return result;
     }
 
-    private recalculate(buyModifier: number, sellModifier: number): void {
-        for (let item of this.items) {
-            item.price = Math.floor(item.item.price * sellModifier * this.currentGenerator.sellModifier);
+    private applyRankModifiers(): void {
+        if (!this.currentGenerator) {
+            return;
         }
 
-        for (let item of this.buyitems) {
-            item.price = Math.floor(item.item.price * buyModifier * this.currentGenerator.buyModifier);
+        const condition = this.rankConditions[this.gameSettings.rank()];
+        this.recalculate(this.findBuyModifier(condition), this.findSellModifier(condition));
+    }
+
+    private recalculate(buyModifier: number, sellModifier: number): void {
+        if (this.items) {
+            for (let item of this.items) {
+                item.price = Math.floor(item.item.price * sellModifier * this.currentGenerator.sellModifier);
+            }
+        }
+
+        if (this.buyitems) {
+            for (let item of this.buyitems) {
+                item.price = Math.floor(item.item.price * buyModifier * this.currentGenerator.buyModifier);
+            }
         }
     }
 
@@ -199,8 +220,6 @@ export class TraderComponent {
             if (current) {
                 return current.modifier;
             }
-
-            console.error(this.trader.buyDiscounts);
         }
 
         return 1;
@@ -213,8 +232,6 @@ export class TraderComponent {
             if (current) {
                 return current.modifier;
             }
-
-            console.error(this.trader.sellDiscounts);
         }
 
         return 1;

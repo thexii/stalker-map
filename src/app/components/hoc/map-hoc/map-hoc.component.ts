@@ -39,6 +39,7 @@ import {
     pickPresentRichSubFilters,
     RichLootSubFilterConfig,
 } from '../../../models/hoc/rich-loot-tags';
+import { GameSettingsControlComponent } from '../game-settings-control/game-settings-control.component';
 import { HocRegion } from '../../../models/hoc/region.model';
 import { HOC_LAYER_CONTROL_ICONS } from '../../../models/hoc/layer-control-icons';
 import { refreshCanvasMarkerSize } from '../../../leaflet/canvas-markers';
@@ -77,6 +78,8 @@ export class MapHocComponent {
     private allLayers: StalkerLayerGroup[] = [];
     private searchControl?: L.Control;
     private searchComponentRef?: ComponentRef<MapSearchComponent>;
+    private gameSettingsControl?: L.Control;
+    private gameSettingsComponentRef?: ComponentRef<GameSettingsControlComponent>;
     protected overlaysListTop: string = 'layers-control';
     private layerContoller?: StalkerCustomLayersControl;
 
@@ -543,6 +546,7 @@ export class MapHocComponent {
             }
 
             this.createSearchController();
+            this.createGameSettingsControl();
         });
 
         let layersToControl = layersToLayerController.map((x: any) => [
@@ -575,6 +579,7 @@ export class MapHocComponent {
         dlcFilterControl?.addTo(this.map);
         ruler?.addTo(this.map);
         this.createSearchController();
+        this.createGameSettingsControl();
 
         this.mapService.createCarousel(this.overlaysListTop);
 
@@ -640,6 +645,42 @@ export class MapHocComponent {
         this.searchControl.addTo(this.map);
         this.configureSeo();
         this.bindDeepLinks();
+    }
+
+    private createGameSettingsControl(): void {
+        if (!NgZone.isInAngularZone()) {
+            this.ngZone.run(() => this.createGameSettingsControl());
+            return;
+        }
+
+        this.gameSettingsControl?.remove();
+        this.gameSettingsControl = undefined;
+
+        const mapComponent = this;
+        const SettingsControl = L.Control.extend({
+            options: {
+                position: 'topright',
+            },
+
+            onAdd: function () {
+                const container = L.DomUtil.create('div', 'leaflet-control stalker-game-settings-control');
+                L.DomEvent.disableClickPropagation(container);
+                L.DomEvent.disableScrollPropagation(container);
+
+                const componentRef = mapComponent.container.createComponent(GameSettingsControlComponent);
+                mapComponent.gameSettingsComponentRef = componentRef;
+                container.appendChild(componentRef.location.nativeElement);
+                return container;
+            },
+
+            onRemove: function () {
+                mapComponent.gameSettingsComponentRef?.destroy();
+                mapComponent.gameSettingsComponentRef = undefined;
+            },
+        });
+
+        this.gameSettingsControl = new SettingsControl();
+        this.gameSettingsControl.addTo(this.map);
     }
 
     private stampShareMeta(marker: any, data: { x: number; z: number }, type: string): void {

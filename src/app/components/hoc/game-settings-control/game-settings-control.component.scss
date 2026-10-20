@@ -1,0 +1,36 @@
+:host {
+    display: block;
+}
+
+.game-settings-control {
+    border: 2px solid #fff;
+    background: rgba(9, 10, 10, 0.95);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.4rem 0.55rem 0.5rem;
+    color: #fff;
+    min-width: 9.75rem;
+}
+
+.game-settings-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.12rem;
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.game-settings-field select {
+    width: 100%;
+    color: #fff;
+    background: #161818;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 3px;
+    font: inherit;
+    font-size: 13px;
+    padding: 0.12rem 0.2rem;
+    cursor: pointer;
+    color-scheme: dark;
+}
