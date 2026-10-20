@@ -13,7 +13,7 @@ export class MapHoc {
   public artefactSpawners: ArtefactSpawner[];
   public artefactSpawnerConfigs: ArtefactSpawnerType[];
   public stashes: Stash[];
-  public stashGenerators: StashGenerator[];
+  public itemGenerators: StashGenerator[];
   public stashPrototypes: StashPrototype[];
   public traders: TraderHoc[];
   public tradeItemGenerators: TradeItemGenerator[];
@@ -131,6 +131,7 @@ export class Artefact {
 export class Stash extends ObjectAtLocationHoc {
   public clueVariablePrototypeSID: string;
   public itemGeneratorSettings: StashItemGenerator[];
+  public stashPrototypes: string[] | null;
   public items: InventoryItem[];
 }
 
@@ -143,6 +144,7 @@ export class ItemGenerator {
   public allowSameCategoryGeneration: boolean;
   public category: string;
   public difficulty: string;
+  public playerRanks: string[] | null;
   public possibleItems: PossibleItem[];
 }
 
@@ -153,6 +155,10 @@ export class StashItemGenerator {
 
 export class PossibleItem {
   public name: string;
+  /** Item id in item generators. `name` is still used by stash prototypes. */
+  public uniqueName: string;
+  /** When true, `uniqueName` is another generator, not an item. */
+  public isArray: boolean;
   public chance: number;
   public minCount: number;
   public maxCount: number;

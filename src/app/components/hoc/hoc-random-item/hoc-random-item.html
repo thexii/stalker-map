@@ -2,7 +2,8 @@
     [style.--item-w]="item.width"
     [style.--item-h]="item.height"
     [style.--grid-x]="item.gridX"
-    [style.--grid-y]="item.gridY">
+    [style.--grid-y]="item.gridY"
+    [style.background]="backgroundColor">
 
     @if (min == max) {
         @if (min > 1) {
@@ -10,10 +11,6 @@
         }
     } @else {
         <div class="inventory-item-count-hoc">{{min}} - {{max}}</div>
-    }
-
-    @if (chance < 100) {
-        <div class="inventory-item-count-hoc chance">{{chance}}%</div>
     }
 
     <div class="inventory-item-image hoc"></div>

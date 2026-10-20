@@ -14,7 +14,7 @@ import { SeoService } from '../../../services/seo.service';
 import { ActivatedRoute } from '@angular/router';
 import { getAnalytics, logEvent } from 'firebase/analytics';
 import { HocStashComponent } from '../hoc-stash/hoc-stash.component';
-import { Lair, LairCluster, MapHoc } from '../../../models/hoc/map-hoc';
+import { Lair, LairCluster, MapHoc, StashGenerator } from '../../../models/hoc/map-hoc';
 import { MapConfig } from '../../../models/gamedata/map-config';
 import { Item } from '../../../models/item.model';
 import { HeaderComponent } from '../../header/header.component';
@@ -2244,6 +2244,10 @@ export class MapHocComponent {
         let richMarkers = [];
         let randomMarkers = [];
         let radius: number = 4;
+        const generatorsByName = new Map(
+            (this.gamedata.itemGenerators ?? []).map((generator) => [generator.name, generator])
+        );
+        const itemsByName = new Map((this.items ?? []).map((item) => [item.uniqueName, item]));
 
         for (let data of this.gamedata.stashes) {
             let isRandom = true;
@@ -2251,37 +2255,22 @@ export class MapHocComponent {
             let richItems: { item: Item; count?: number }[] = [];
 
             if (data.itemGeneratorSettings?.length > 0) {
-                for (let diff of data.itemGeneratorSettings) {
-                    if (diff.itemGenerators?.length > 0) {
-                        for (let generatorName of diff.itemGenerators) {
-                            let generator = this.gamedata.stashGenerators.find(
-                                (x) => x.name == generatorName
-                            );
+                const guaranteed: { item: Item; count?: number }[] = [];
 
-                            if (generator) {
-                                for (let itemGen of generator.itemGenerators) {
-                                    if (itemGen.possibleItems) {
-                                        for (let possible of itemGen.possibleItems) {
-                                            if (possible.chance == 1 && possible.name) {
-                                                let item = this.items.find(
-                                                    (x) => x.uniqueName == possible.name
-                                                );
+                for (const setting of data.itemGeneratorSettings) {
+                    this.collectGuaranteedGeneratorItems(
+                        setting.itemGenerators,
+                        generatorsByName,
+                        itemsByName,
+                        new Set<string>(),
+                        guaranteed
+                    );
+                }
 
-                                                if (item) {
-                                                    localesToFind.push(...getItemSearchKeys(item));
-                                                    isRandom = false;
-                                                    richItems.push({
-                                                        item,
-                                                        count: 1,
-                                                    });
-                                                }
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
+                for (const entry of guaranteed) {
+                    localesToFind.push(...getItemSearchKeys(entry.item));
+                    isRandom = false;
+                    richItems.push(entry);
                 }
             }
 
@@ -2405,6 +2394,74 @@ export class MapHocComponent {
 
         if (randomMarkers.length > 0) {
             this.addLayerToMap(L.layerGroup(randomMarkers), 'random-stash', true);
+        }
+    }
+
+    /** Share of a weighted pool, otherwise the explicit chance. 1 means the item always spawns. */
+    private rollChance(possible: { chance?: number; weight?: number }, totalWeight: number): number {
+        const weight = possible.weight ?? 0;
+        if (weight > 0 && totalWeight > 0) {
+            return weight / totalWeight;
+        }
+
+        const chance = possible.chance ?? 0;
+        return chance > 0 ? chance : 0;
+    }
+
+    /** Items that always spawn. `isArray` entries point at another generator. */
+    private collectGuaranteedGeneratorItems(
+        generatorNames: string[] | null | undefined,
+        generatorsByName: Map<string, StashGenerator>,
+        itemsByName: Map<string, Item>,
+        seen: Set<string>,
+        into: { item: Item; count?: number }[]
+    ): void {
+        for (const generatorName of generatorNames ?? []) {
+            if (!generatorName || seen.has(generatorName)) {
+                continue;
+            }
+
+            seen.add(generatorName);
+            const generator = generatorsByName.get(generatorName);
+            if (!generator?.itemGenerators) {
+                continue;
+            }
+
+            for (const itemGen of generator.itemGenerators) {
+                const possibleItems = itemGen.possibleItems ?? [];
+                const totalWeight = possibleItems.reduce((sum, entry) => {
+                    const weight = entry.weight ?? 0;
+                    return sum + (weight > 0 ? weight : 0);
+                }, 0);
+
+                for (const possible of possibleItems) {
+                    const id = possible.uniqueName || possible.name;
+                    if (!id || this.rollChance(possible, totalWeight) !== 1) {
+                        continue;
+                    }
+
+                    if (possible.isArray) {
+                        this.collectGuaranteedGeneratorItems(
+                            [id],
+                            generatorsByName,
+                            itemsByName,
+                            seen,
+                            into
+                        );
+                        continue;
+                    }
+
+                    const item = itemsByName.get(id);
+                    if (!item) {
+                        continue;
+                    }
+
+                    into.push({
+                        item,
+                        count: possible.minCount > 0 ? possible.minCount : 1,
+                    });
+                }
+            }
         }
     }
 
@@ -2746,7 +2803,7 @@ export class MapHocComponent {
         componentRef.instance.stash = marker.data;
         componentRef.instance.stashType = marker.properties?.typeUniqueName || 'stash';
         componentRef.instance.allItems = this.items;
-        componentRef.instance.stashGenerators = this.gamedata.stashGenerators;
+        componentRef.instance.stashGenerators = this.gamedata.itemGenerators;
         componentRef.instance.stashPrototypes = this.gamedata.stashPrototypes;
         componentRef.instance.shareUrl = this.shareLinks.forMarker(
             this.game,

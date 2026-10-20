@@ -1,7 +1,9 @@
 .chance {
     position: absolute;
-    top: 5px;
-    left: 5px;
+    top: 2px;
+    left: 2px;
+    right: unset;
+    bottom: unset;
 }
 
 :host {
