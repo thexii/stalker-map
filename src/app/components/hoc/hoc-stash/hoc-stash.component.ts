@@ -88,8 +88,9 @@ export class HocStashComponent {
 
         const fromGenerators = this.averageSettings(perSetting);
         const fromPrototypes = this.buildPrototypeItems(itemsByName, prototypesByName);
+        const fromItems = this.buildDirectItems(itemsByName);
 
-        return this.mergeIndependent([fromGenerators, fromPrototypes]);
+        return this.mergeIndependent([fromGenerators, fromPrototypes, fromItems]);
     }
 
     /** Settings for the same rank are alternative rolls, so their chances are averaged. */
@@ -190,6 +191,30 @@ private buildForSetting(
     }
     return result;
 }
+
+    /** Fixed stash contents. `probability: 0` in the data means a guaranteed item, not a failed roll. */
+    private buildDirectItems(itemsByName: Map<string, Item>): ItemSpawnInfo[] {
+        const merged = new Map<string, ItemSpawnInfo>();
+
+        for (const entry of this.stash.items ?? []) {
+            const item = this.findItem(itemsByName, entry.uniqueName);
+            if (!item) continue;
+
+            const count = entry.count > 0 ? entry.count : 1;
+            const chance = entry.probability > 0 ? entry.probability * 100 : 100;
+            const current = merged.get(item.uniqueName);
+
+            if (current) {
+                current.min += count;
+                current.max += count;
+                current.chance = Math.max(current.chance, chance);
+            } else {
+                merged.set(item.uniqueName, { item, chance, min: count, max: count });
+            }
+        }
+
+        return Array.from(merged.values());
+    }
 
     private buildPrototypeItems(
         itemsByName: Map<string, Item>,

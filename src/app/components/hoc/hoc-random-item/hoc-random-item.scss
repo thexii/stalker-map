@@ -9,3 +9,21 @@
 :host {
     display: contents;
 }
+
+.inventory-item.hoc {
+  background-color: hsla(var(--item-hue), 60%, 50%, 0.10);
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: hsla(var(--item-hue), 60%, 50%, 0.25);
+  }
+}
+
+.inventory-item-chance {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    right: unset;
+    bottom: unset;
+    color: white;
+}

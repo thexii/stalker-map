@@ -15,13 +15,9 @@ type StoredGameSettings = {
     rank?: unknown;
 };
 
-/**
- * Поточні складність і ранг гравця.
- * Генератори луту інжектять сервіс і читають значення для розрахунків.
- */
 @Injectable({ providedIn: 'root' })
 export class GameSettingsService {
-    private readonly difficultyState = signal<GameDifficulty>(GameDifficulty.Stalker);
+    private readonly difficultyState = signal<GameDifficulty>(GameDifficulty.Easy);
     private readonly rankState = signal<PlayerRank>(PlayerRank.Newbie);
     private readonly listeners = new Set<() => void>();
 
@@ -50,12 +46,10 @@ export class GameSettingsService {
         this.commit(() => this.rankState.set(value));
     }
 
-    /** null або порожнє значення означає «будь-яка складність». */
     matchesDifficulty(value: string | null | undefined): boolean {
         return this.matchesToken(value, /^EGameDifficulty::/, this.difficultyState());
     }
 
-    /** null, порожній рядок або порожній масив означають «будь-який ранг». */
     matchesRank(value: string | readonly string[] | null | undefined): boolean {
         if (value == null) {
             return true;
@@ -72,7 +66,6 @@ export class GameSettingsService {
         return this.matchesToken(value, /^ERank::/, this.rankState());
     }
 
-    /** Синхронно після зміни складності або рангу, ще до change detection. */
     onChange(listener: () => void): () => void {
         this.listeners.add(listener);
         return () => this.listeners.delete(listener);
@@ -131,7 +124,7 @@ export class GameSettingsService {
                 rank: this.rankState(),
             }));
         } catch {
-            // Приватний режим може заборонити запис. Вибір лишається на поточну сесію.
+            
         }
     }
 

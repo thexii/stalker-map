@@ -60,6 +60,7 @@ export class ObjectAtLocationHoc {
   public z: number;
   public dlc: string;
   public locationId: number;
+  public sid: string;
 }
 
 export class Marker extends ObjectAtLocationHoc {

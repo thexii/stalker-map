@@ -3,7 +3,9 @@
     [style.--item-h]="item.height"
     [style.--grid-x]="item.gridX"
     [style.--grid-y]="item.gridY"
-    [style.background]="backgroundColor">
+    [style.--item-hue]="itemHue">
+
+    <div class="inventory-item-chance">{{chance}}%</div>
 
     @if (min == max) {
         @if (min > 1) {

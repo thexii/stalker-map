@@ -19,10 +19,8 @@ export class HocInventoryRandomItem {
 
     protected readonly asUpgradable = asUpgradable;
 
-    get backgroundColor(): string {
+    get itemHue(): number {
         const val = Math.max(0, Math.min(100, this.chance));
-        
-        const hue = (val / 100) * 120;
-        return `hsla(${hue}, 60%, 50%, 0.15)`;
+        return (val / 100) * 120;
     }
 }

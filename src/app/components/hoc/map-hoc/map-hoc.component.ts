@@ -59,6 +59,7 @@ export class MapHocComponent {
     private static readonly inGameMapLayerName = 'in-game-map-label';
     private static readonly diegeticMapLayerName = 'diegetic-map-label';
     private static readonly topoMapLayerName = 'topo-map-label';
+    private static readonly undergroundOverlayLayerName = 'underground-overlay-label';
     private static readonly joricTileMapAttribution = '<a href="https://github.com/joric/stalker2_tileset">Tile maps by joric</a>';
     private static readonly commandobyTileMapAttribution = '<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3564815639">Topographic by commandoby</a>';
 
@@ -360,6 +361,18 @@ export class MapHocComponent {
             this.map.on('baselayerchange', (event: any) => {
                 syncBaseLayerAttribution(event.layer);
             });
+
+            const undergroundLayer = L.tileLayer('https://joric.github.io/stalker2_extras/tiles/dlc_ug_overlay/{z}/{y}/{x}.webp',
+                {
+                    tileSize: tileSize,
+                    zoomOffset: zoomOffset,
+                    minZoom: gameConfig.minZoom,
+                    maxZoom: maxZoom,
+                    maxNativeZoom: 3,
+                    noWrap: true
+                });
+
+            this.addLayerToMap(undergroundLayer, MapHocComponent.undergroundOverlayLayerName);
         }
 
         this.canvasRenderer = this.mapService.getCanvasRenderer();
@@ -494,6 +507,13 @@ export class MapHocComponent {
             }
 
             layersToLayerController = newLayers;
+        }
+
+        const undergroundOverlay = this.allLayers.find(
+            (layer) => layer.name === MapHocComponent.undergroundOverlayLayerName
+        );
+        if (undergroundOverlay) {
+            layersToLayerController.push(undergroundOverlay);
         }
 
         this.translate.onLangChange.subscribe((i) => {

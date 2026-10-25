@@ -15,8 +15,8 @@ export enum PlayerRank {
 export const GAME_DIFFICULTIES: readonly GameDifficulty[] = [
     GameDifficulty.Easy,
     GameDifficulty.Medium,
-    GameDifficulty.Stalker,
     GameDifficulty.Hard,
+    GameDifficulty.Stalker,
 ];
 
 export const PLAYER_RANKS: readonly PlayerRank[] = [
