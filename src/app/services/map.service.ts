@@ -1,6 +1,6 @@
 import { MapComponent } from './../components/map/map.component';
 import { ApplicationRef, ComponentRef, createComponent, EnvironmentInjector, Injectable, isDevMode, NgZone, ViewContainerRef } from "@angular/core";
-import { Subscription } from 'rxjs';
+import { debounceTime, Subscription } from 'rxjs';
 import { HiddenMarker } from "../models/hidden-marker.model";
 import { StuffComponent } from '../components/stuff/stuff.component';
 import { Item } from '../models/item.model';
@@ -46,6 +46,11 @@ export class MapService {
     private activePopups: any[] = [];
     private compareComponentRef: ComponentRef<CompareComponent> | null = null;
     private compareSubscriptions = new Subscription();
+    private readonly searchTextByOwner: {
+        owner: object;
+        entries: { target: { search: string }; keys: string[]; raw: string[] }[];
+        refresh?: () => void;
+    }[] = [];
 
     constructor(
         private translate: TranslateService,
@@ -53,11 +58,112 @@ export class MapService {
         private appRef: ApplicationRef,
         private compare: CompareService,
         private ngZone: NgZone) {
-
+        this.translate.onTranslationRefresh
+            .pipe(debounceTime(50))
+            .subscribe(() => this.runInAngular(() => this.refreshSearchText()));
     }
 
     private runInAngular<T>(fn: () => T): T {
         return NgZone.isInAngularZone() ? fn() : this.ngZone.run(fn);
+    }
+
+    /**
+     * `keys` are translated in the current language.
+     * `raw` is matched as written (unique names and other non-translatable ids).
+     */
+    public setSearchText(
+        owner: object,
+        target: { search: string },
+        keys: Array<string | null | undefined>,
+        raw: Array<string | null | undefined> = []
+    ): void {
+        let record = this.searchTextByOwner.find((item) => item.owner === owner);
+        if (!record) {
+            record = { owner, entries: [] };
+            this.searchTextByOwner.push(record);
+        }
+
+        const normalizedKeys = keys.filter((key): key is string => !!key);
+        const normalizedRaw = raw.filter((value): value is string => !!value);
+        record.entries.push({ target, keys: normalizedKeys, raw: normalizedRaw });
+        target.search = this.resolveSearchText(normalizedKeys, normalizedRaw);
+    }
+
+    public watchSearchText(owner: object, refresh: () => void): void {
+        let record = this.searchTextByOwner.find((item) => item.owner === owner);
+        if (!record) {
+            record = { owner, entries: [], refresh };
+            this.searchTextByOwner.push(record);
+            return;
+        }
+
+        record.refresh = refresh;
+    }
+
+    public releaseSearchText(owner: object): void {
+        const index = this.searchTextByOwner.findIndex((item) => item.owner === owner);
+        if (index >= 0) {
+            this.searchTextByOwner.splice(index, 1);
+        }
+    }
+
+    private refreshSearchText(): void {
+        let updated = false;
+
+        for (const record of this.searchTextByOwner) {
+            if (record.entries.length === 0) {
+                continue;
+            }
+
+            updated = true;
+            for (const entry of record.entries) {
+                entry.target.search = this.resolveSearchText(entry.keys, entry.raw);
+            }
+        }
+
+        if (!updated) {
+            return;
+        }
+
+        for (const record of this.searchTextByOwner) {
+            record.refresh?.();
+        }
+    }
+
+    private resolveSearchText(keys: string[], raw: string[]): string {
+        const parts: string[] = [];
+
+        for (const key of keys) {
+            this.appendSearchValue(parts, this.translate.instant(key));
+        }
+
+        for (const value of raw) {
+            parts.push(value);
+        }
+
+        return parts.join(', ');
+    }
+
+    private appendSearchValue(parts: string[], value: unknown): void {
+        if (typeof value === 'string') {
+            if (value) {
+                parts.push(value);
+            }
+            return;
+        }
+
+        if (Array.isArray(value)) {
+            for (const item of value) {
+                this.appendSearchValue(parts, item);
+            }
+            return;
+        }
+
+        if (value && typeof value === 'object') {
+            for (const item of Object.values(value as Record<string, unknown>)) {
+                this.appendSearchValue(parts, item);
+            }
+        }
     }
 
     public setMapComponent(mapComponent: MapComponent): void {

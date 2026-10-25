@@ -32,6 +32,7 @@ import { L, createStalkerMap, pixelCenter, StalkerCustomLayersControl, StalkerLa
 import {
     collectRichLootInfo,
     configureRichLootTags,
+    getItemRawSearchNames,
     getItemSearchKeys,
     getRichStashSubFilters,
     getRichStuffSubFilters,
@@ -102,6 +103,10 @@ export class MapHocComponent {
         private ngZone: NgZone
     ) { }
     
+    private ngOnDestroy(): void {
+        this.mapService.releaseSearchText(this);
+    }
+
     showHideAll($event: any = null) {
         this.layerContoller?.setLayersVisible(this.allLayers, $event.target.checked);
     }
@@ -117,6 +122,9 @@ export class MapHocComponent {
 
         this.translate.onLangChange.subscribe((i) => {
             this.loadLocales(i.lang);
+        });
+        this.mapService.watchSearchText(this, () => {
+            this.searchComponentRef?.instance.refreshResults();
         });
 
         fetch(hocAssetUrl(`/assets/data/${this.game}/map.json`)).then((response) => {
@@ -1328,12 +1336,7 @@ export class MapHocComponent {
             }
 
             if (dataToSearch.length > 0 && !(icon.isMutantLair || icon.isLair || icon.isShalter)) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    dataToSearch,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
             } else {
                 marker.feature.properties.search = '';
             }
@@ -1495,11 +1498,10 @@ export class MapHocComponent {
                 locationUniqueName: region.region_title,
             };
 
-            this.createTranslatableProperty(
+            this.mapService.setSearchText(
+                this,
                 polygon.feature.properties,
-                'search',
-                [region.region_title, region.region_description].filter(Boolean),
-                this.translate
+                [region.region_title, region.region_description].filter(Boolean)
             );
 
             polygon.bindTooltip(
@@ -1862,12 +1864,7 @@ export class MapHocComponent {
                 marker.feature.properties.model = data.lairs[0];
 
                 if (dataToSearch.length > 0 && isMutant) {
-                    this.createTranslatableProperty(
-                        marker.feature.properties,
-                        'search',
-                        dataToSearch,
-                        this.translate
-                    );
+                    this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
                 } else {
                     marker.feature.properties.search = '';
                 }
@@ -2054,12 +2051,7 @@ export class MapHocComponent {
         marker.feature.properties.model = markerData.model;
 
         if (dataToSearch.length > 0 && isMutant) {
-            this.createTranslatableProperty(
-                marker.feature.properties,
-                'search',
-                dataToSearch,
-                this.translate
-            );
+            this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
         } else {
             marker.feature.properties.search = '';
         }
@@ -2138,6 +2130,7 @@ export class MapHocComponent {
 
         for (let data of this.gamedata.stuffs) {
             let localesToFind: string[] = [markers.length.toString()];
+            let rawToFind: string[] = [];
             let richItems: { item: Item; count?: number }[] = [];
 
             if (data.items && data.items.length > 0) {
@@ -2146,6 +2139,7 @@ export class MapHocComponent {
 
                     if (item) {
                         localesToFind.push(...getItemSearchKeys(item));
+                        rawToFind.push(...getItemRawSearchNames(item));
                         richItems.push({ item, count: element.count });
                     }
                 });
@@ -2175,13 +2169,8 @@ export class MapHocComponent {
             marker.properties.locationUniqueName = data.locationId > 0 ? this.gamedata.locations[data.locationId] : null;
             this.stampShareMeta(marker, data, isRich ? 'rich-stuff' : 'stuff');
 
-            if (localesToFind.length > 0) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    localesToFind,
-                    this.translate
-                );
+            if (localesToFind.length > 0 || rawToFind.length > 0) {
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind, rawToFind);
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2272,6 +2261,7 @@ export class MapHocComponent {
         for (let data of this.gamedata.stashes) {
             let isRandom = true;
             let localesToFind: string[] = [];
+            let rawToFind: string[] = [];
             let richItems: { item: Item; count?: number }[] = [];
 
             if (data.itemGeneratorSettings?.length > 0) {
@@ -2289,6 +2279,7 @@ export class MapHocComponent {
 
                 for (const entry of guaranteed) {
                     localesToFind.push(...getItemSearchKeys(entry.item));
+                    rawToFind.push(...getItemRawSearchNames(entry.item));
                     isRandom = false;
                     richItems.push(entry);
                 }
@@ -2302,6 +2293,7 @@ export class MapHocComponent {
 
                     if (item) {
                         localesToFind.push(...getItemSearchKeys(item));
+                        rawToFind.push(...getItemRawSearchNames(item));
                         isRandom = false;
                         richItems.push({ item, count: itemIn.count });
                     }
@@ -2358,13 +2350,8 @@ export class MapHocComponent {
                 ...getRichTagSearchKeys(richInfo.tags)
             );
 
-            if (localesToFind.length > 0) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    localesToFind,
-                    this.translate
-                );
+            if (localesToFind.length > 0 || rawToFind.length > 0) {
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind, rawToFind);
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2544,12 +2531,7 @@ export class MapHocComponent {
             localesToFind.push(data.name);
 
             if (localesToFind.length > 0) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    localesToFind,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind);
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2613,12 +2595,7 @@ export class MapHocComponent {
             localesToFind.push(data.name);
 
             if (localesToFind.length > 0) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    localesToFind,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind);
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2672,7 +2649,8 @@ export class MapHocComponent {
             marker.feature.properties = {};
             this.stampShareMeta(marker, data, 'anomaly-zone');
 
-            let dataToSearch: string[] = [data.spawner, markers.length.toString()];
+            let dataToSearch: string[] = [markers.length.toString()];
+            let rawToFind: string[] = data.spawner ? [data.spawner] : [];
             let config = this.gamedata.artefactSpawnerConfigs.find(
                 (x) => x.name == data.spawner
             );
@@ -2685,6 +2663,7 @@ export class MapHocComponent {
 
                             if (item) {
                                 dataToSearch.push(item.localeName);
+                                rawToFind.push(...getItemRawSearchNames(item));
                             }
                         }
                     }
@@ -2712,13 +2691,8 @@ export class MapHocComponent {
                 }
             }
 
-            if (dataToSearch.length > 0) {
-                this.createTranslatableProperty(
-                    marker.feature.properties,
-                    'search',
-                    dataToSearch,
-                    this.translate
-                );
+            if (dataToSearch.length > 0 || rawToFind.length > 0) {
+                this.mapService.setSearchText(this, marker.feature.properties, dataToSearch, rawToFind);
             }
 
             marker.bindTooltip((p: any) => this.createTooltip(p), {
@@ -2875,32 +2849,6 @@ export class MapHocComponent {
 
     private addPropety(title: string, value: string): string {
         return `<p><span>${title}:</span>&#9;&#9;<span>${value}</span></p>`
-    }
-
-    private createTranslatableProperty(
-        object: any,
-        propertyName: string,
-        array: string[],
-        translate: TranslateService
-    ): void {
-        Object.defineProperty(object, propertyName, {
-            get: function () {
-                try {
-                    return this.array
-                        .filter((x: any) => x != null)
-                        .map((x: string) => translate.instant(x))
-                        .join(', ');
-                } catch (ex) {
-                    console.error(this.array);
-                    throw ex;
-                }
-            },
-            set: function (array) {
-                this.array = array;
-            },
-        });
-
-        object[propertyName] = array;
     }
 
     private async loadItems(): Promise<void> {

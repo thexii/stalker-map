@@ -137,7 +137,7 @@ export function pickPresentRichSubFilters(
     return filters.filter((filter) => presentTags.has(filter.id));
 }
 
-/** Locale / synonym / uniqueName keys used by map search. */
+/** Locale and synonym keys. Unique names are returned separately and are not translated. */
 export function getItemSearchKeys(item: Item | null | undefined): string[] {
     if (!item) {
         return [];
@@ -150,12 +150,19 @@ export function getItemSearchKeys(item: Item | null | undefined): string[] {
     }
 
     if (item.uniqueName) {
-        // Keep uniqueName searchable (e.g. "artifact" → CArtifactLiquidStone).
-        keys.push(item.uniqueName);
         keys.push(`synonyms.${item.uniqueName}`);
     }
 
     return keys;
+}
+
+/** Technical ids such as `wpn_ak74` or `CArtifactLiquidStone`. */
+export function getItemRawSearchNames(item: Item | null | undefined): string[] {
+    if (!item?.uniqueName) {
+        return [];
+    }
+
+    return [item.uniqueName];
 }
 
 /** Tag id + translated subcategory label keys for map search. */

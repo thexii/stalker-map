@@ -216,6 +216,9 @@ export class MapComponent {
         this.translate.onLangChange.subscribe((i) => {
             this.loadLocales(i.lang);
         });
+        this.mapService.watchSearchText(this, () => {
+            this.searchComponentRef?.instance.refreshResults();
+        });
 
         fetch(`/assets/data/${this.game.uniqueName}/map.json`)
             .then((response) => {
@@ -394,6 +397,7 @@ export class MapComponent {
     }
 
     private async ngOnDestroy(): Promise<void> {
+        this.mapService.releaseSearchText(this);
         this.mapService.destroyComparePanel();
         this.map?.remove();
     }
@@ -1163,6 +1167,7 @@ export class MapComponent {
                             stuff.properties.itemTypes = [];
 
                             let localesToFind = [];
+                            let rawToFind: string[] = [];
 
                             if (stuff.properties.stuff.name && !ignoredNames.includes(stuff.properties.stuff.name)) {
                                 localesToFind.push(stuff.properties.stuff.name);
@@ -1181,6 +1186,9 @@ export class MapComponent {
                                     if (item) {
                                         itemsToFind.push(item?.localeName);
                                         itemsToFind.push(`synonyms.${item?.uniqueName}`);
+                                        if (item.uniqueName) {
+                                            rawToFind.push(item.uniqueName);
+                                        }
 
                                         if (item.category) {
                                             if (!itemsTypes.includes(item.category)) {
@@ -1207,12 +1215,7 @@ export class MapComponent {
 
                             localesToFind.push()
 
-                            this.createTranslatableProperty(
-                                stuff.feature.properties,
-                                'search',
-                                localesToFind,
-                                this.translate
-                            );
+                            this.mapService.setSearchText(this, stuff.feature.properties, localesToFind, rawToFind);
 
                             stuff.properties.locationUniqueName = location.uniqueName;
                             stuff.properties.locationName = location.uniqueName;
@@ -1240,6 +1243,7 @@ export class MapComponent {
 
                     if (stuff.properties.ableToSearch) {
                         let localesToFind = [];
+                        let rawToFind: string[] = [];
 
                         if (stuff.properties.stuff.name && !ignoredNames.includes(stuff.properties.stuff.name)) {
                             localesToFind.push(stuff.properties.stuff.name);
@@ -1254,6 +1258,10 @@ export class MapComponent {
                                 let item = this.items.find(y => y.uniqueName == x.uniqueName);
 
                                 if (item) {
+                                    if (item.uniqueName) {
+                                        rawToFind.push(item.uniqueName);
+                                    }
+
                                     if (item.category) {
                                         if (!itemsTypes.includes(item.category)) {
                                             itemsTypes.push(item.category);
@@ -1279,12 +1287,7 @@ export class MapComponent {
 
                         localesToFind.push()
 
-                        this.createTranslatableProperty(
-                            stuff.feature.properties,
-                            'search',
-                            localesToFind,
-                            this.translate
-                        );
+                        this.mapService.setSearchText(this, stuff.feature.properties, localesToFind, rawToFind);
 
                         stuff.properties.locationUniqueName = location.uniqueName;
                         stuff.properties.locationName = location.uniqueName;
@@ -1335,20 +1338,24 @@ export class MapComponent {
                 lootBoxMarker.properties.ableToSearch = lootBoxType.ableToSearch;
 
                 let localesToFind: string[] = [];
+                let rawToFind: string[] = [];
 
                 if (lootBox.lootBoxes?.length > 0) {
                     for (let box of lootBox.lootBoxes) {
-                        let names = box.items?.map((x: { uniqueName: string; }) => {
-                            return this.items.find(y => y.uniqueName == x.uniqueName)?.localeName;
-                        });
+                        for (let boxItem of box.items ?? []) {
+                            if (boxItem.uniqueName) {
+                                rawToFind.push(boxItem.uniqueName);
+                            }
 
-                        if (names.length > 0) {
-                            localesToFind.push(...(names as string[]));
+                            let localeName = this.items.find(y => y.uniqueName == boxItem.uniqueName)?.localeName;
+                            if (localeName) {
+                                localesToFind.push(localeName);
+                            }
                         }
                     }
                 }
 
-                if (localesToFind.length == 0) {
+                if (localesToFind.length == 0 && rawToFind.length == 0) {
                     continue;
                 }
 
@@ -1360,12 +1367,7 @@ export class MapComponent {
                 localesToFind.push(index.toString());
                 index++;
 
-                this.createTranslatableProperty(
-                    lootBoxMarker.feature.properties,
-                    'search',
-                    localesToFind,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, lootBoxMarker.feature.properties, localesToFind, rawToFind);
 
                 lootBoxMarker.properties.locationUniqueName = location.uniqueName;
                 lootBoxMarker.properties.locationName = location.uniqueName;
@@ -1391,15 +1393,13 @@ export class MapComponent {
 
             if (lootBoxMarker.properties.ableToSearch) {
                 let p = [];
+                let rawToFind: string[] = lootBoxMarker.properties.lootBox.items
+                    .map((y: { uniqueName: string }) => y.uniqueName)
+                    .filter((name: string) => !!name);
                 p.push(lootBoxMarker.properties.name);
                 lootBoxMarker.properties.description && lootBoxMarker.properties.description !=
                     this.translate.instant('default-desription') &&
                     p.push(lootBoxMarker.properties.description);
-                p.push(
-                    ...lootBoxMarker.properties.lootBox.items.map(
-                        (y: { uniqueName: string }) => y.uniqueName
-                    )
-                );
 
                 p.push(index.toString());
                 index++;
@@ -1410,12 +1410,7 @@ export class MapComponent {
                     },
                 };
 
-                this.createTranslatableProperty(
-                    lootBoxMarker.feature.properties,
-                    'search',
-                    p,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, lootBoxMarker.feature.properties, p, rawToFind);
 
                 lootBoxMarker.properties.locationUniqueName = location.uniqueName;
             }
@@ -1504,12 +1499,7 @@ export class MapComponent {
                             },
                         };
 
-                        this.createTranslatableProperty(
-                            marker.feature.properties,
-                            'search',
-                            p,
-                            this.translate
-                        );
+                        this.mapService.setSearchText(this, marker.feature.properties, p);
 
                         marker.properties.locationUniqueName = location.uniqueName;
                         marker.properties.locationName = location.uniqueName;
@@ -1627,6 +1617,7 @@ export class MapComponent {
                 canvasMarker.properties.name = zone.name ? zone.name : defaultType;
 
                 let searchFields = [anomalies.length.toString()];
+                let rawToFind: string[] = [];
 
                 if (canvasMarker.properties.name != defaultType) {
                     searchFields.push(canvasMarker.properties.name);
@@ -1651,6 +1642,9 @@ export class MapComponent {
 
                         if (item) {
                             searchFields.push(item.localeName);
+                            if (item.uniqueName) {
+                                rawToFind.push(item.uniqueName);
+                            }
                         }
                     }
                 }
@@ -1661,12 +1655,7 @@ export class MapComponent {
 
                 canvasMarker.feature = {};
                 canvasMarker.feature.properties = {};
-                this.createTranslatableProperty(
-                    canvasMarker.feature.properties,
-                    'search',
-                    searchFields,
-                    this.translate
-                );
+                this.mapService.setSearchText(this, canvasMarker.feature.properties, searchFields, rawToFind);
 
                 if (zone.artefactWays && zone.artefactWays.length > 0) {
                     for (let way of zone.artefactWays) {
@@ -1763,29 +1752,6 @@ export class MapComponent {
         object[propertyName] = value;
     }
 
-    private createTranslatableProperty(
-        object: any,
-        propertyName: string,
-        array: string[],
-        translate: TranslateService
-    ): void {
-        Object.defineProperty(object, propertyName, {
-            get: function () {
-                try {
-                    return this.array.filter((x: any) => x != null).map((x: string) => translate.instant(x)).join(', ');
-                } catch (ex) {
-                    console.error(this.array);
-                    throw ex;
-                }
-            },
-            set: function (array) {
-                this.array = array;
-            },
-        });
-
-        object[propertyName] = array;
-    }
-
     private addTraders() {
         let traderIcon = {
             name: this.translate.instant('traders'),
@@ -1840,11 +1806,10 @@ export class MapComponent {
             canvasMarker.properties.ableToSearch = false;
             canvasMarker.feature = {};
             canvasMarker.feature.properties = {};
-            this.createTranslatableProperty(
+            this.mapService.setSearchText(
+                this,
                 canvasMarker.feature.properties,
-                'search',
-                [trader.profile.name, trader.isMedic ? medicIcon.uniqueName : traderIcon.uniqueName],
-                this.translate
+                [trader.profile.name, trader.isMedic ? medicIcon.uniqueName : traderIcon.uniqueName]
             );
 
             canvasMarker.properties.locationUniqueName = location.uniqueName;
@@ -1888,23 +1853,22 @@ export class MapComponent {
                     canvasMarker.properties.ableToSearch = stalkerIcon.ableToSearch;
 
                     let propertiesToSearch: string[] = [stalker.profile.name, stalker.profile.faction];
+                    let rawToFind: string[] = [];
 
                     if (stalker.hasUniqueItem) {
                         for (let inv of stalker.inventoryItems) {
                             let item = this.items.find(y => y.uniqueName == inv.uniqueName) as Item;
                             propertiesToSearch.push(item.localeName);
+                            if (item?.uniqueName) {
+                                rawToFind.push(item.uniqueName);
+                            }
                         }
                     }
 
                     canvasMarker.feature = {};
                     canvasMarker.feature.properties = {};
 
-                    this.createTranslatableProperty(
-                        canvasMarker.feature.properties,
-                        'search',
-                        propertiesToSearch,
-                        this.translate
-                    );
+                    this.mapService.setSearchText(this, canvasMarker.feature.properties, propertiesToSearch, rawToFind);
 
                     canvasMarker.doNotRender = true;
                     canvasMarker.undergroundLocation = location;
@@ -1939,20 +1903,19 @@ export class MapComponent {
             canvasMarker.feature.properties = {};
 
             let propertiesToSearch: string[] = [stalker.profile.name, stalker.profile.faction];
+            let rawToFind: string[] = [];
 
             if (stalker.hasUniqueItem) {
                 for (let inv of stalker.inventoryItems) {
                     let item = this.items.find(y => y.uniqueName == inv.uniqueName) as Item;
                     propertiesToSearch.push(item.localeName);
+                    if (item?.uniqueName) {
+                        rawToFind.push(item.uniqueName);
+                    }
                 }
             }
 
-            this.createTranslatableProperty(
-                canvasMarker.feature.properties,
-                'search',
-                propertiesToSearch,
-                this.translate
-            );
+            this.mapService.setSearchText(this, canvasMarker.feature.properties, propertiesToSearch, rawToFind);
 
             canvasMarker.properties.locationUniqueName = location.uniqueName;
 
@@ -2015,12 +1978,7 @@ export class MapComponent {
 
             let propertiesToSearch: string[] = [mechanic.profile.name, mechanicIcon.uniqueName];
 
-            this.createTranslatableProperty(
-                canvasMarker.feature.properties,
-                'search',
-                propertiesToSearch,
-                this.translate
-            );
+            this.mapService.setSearchText(this, canvasMarker.feature.properties, propertiesToSearch);
 
             canvasMarker.properties.locationUniqueName = location.uniqueName;
 
@@ -2268,12 +2226,7 @@ export class MapComponent {
 
             let propertiesToSearch: string[] = [smart.localeName];
 
-            this.createTranslatableProperty(
-                canvasMarker.feature.properties,
-                'search',
-                propertiesToSearch,
-                this.translate
-            );
+            this.mapService.setSearchText(this, canvasMarker.feature.properties, propertiesToSearch);
 
             if (smart.targets && smart.targets.length > 0) {
                 for (let target of smart.targets) {
