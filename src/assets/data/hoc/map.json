@@ -108128,7 +108128,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108162,7 +108166,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108196,7 +108204,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108230,7 +108242,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108264,7 +108280,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108386,7 +108406,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -108660,7 +108682,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108694,7 +108720,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108728,7 +108758,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108762,7 +108796,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108796,7 +108834,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108830,7 +108872,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108864,7 +108910,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108898,7 +108948,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108932,7 +108986,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -108966,7 +109024,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109016,7 +109078,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -109116,7 +109180,14 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::Ammo",
+            "EItemType::Grenade",
+            "EItemType::Attach",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -109216,7 +109287,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -109266,7 +109339,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -109300,7 +109375,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109334,7 +109413,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109368,7 +109451,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109418,7 +109505,14 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::Ammo",
+            "EItemType::Grenade",
+            "EItemType::Attach",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -109502,7 +109596,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109536,7 +109634,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109570,7 +109672,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109604,7 +109710,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109638,7 +109748,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109672,7 +109786,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109706,7 +109824,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109740,7 +109862,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109774,7 +109900,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109808,7 +109938,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109842,7 +109976,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109876,7 +110014,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109910,7 +110052,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109944,7 +110090,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -109978,7 +110128,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110012,7 +110166,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110046,7 +110204,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110080,7 +110242,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110114,7 +110280,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110148,7 +110318,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110182,7 +110356,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110216,7 +110394,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110250,7 +110432,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110284,7 +110470,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110318,7 +110508,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110352,7 +110546,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110386,7 +110584,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110420,7 +110622,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110454,7 +110660,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110488,7 +110698,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110522,7 +110736,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110556,7 +110774,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110590,7 +110812,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110624,7 +110850,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110658,7 +110888,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110692,7 +110926,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110726,7 +110964,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110760,7 +111002,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110794,7 +111040,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110828,7 +111078,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110862,7 +111116,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110896,7 +111154,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110930,7 +111192,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110964,7 +111230,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -110998,7 +111268,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111032,7 +111306,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111066,7 +111344,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111100,7 +111382,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111134,7 +111420,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111168,7 +111458,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111202,7 +111496,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111236,7 +111534,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111270,7 +111572,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111304,7 +111610,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111338,7 +111648,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111372,7 +111686,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111406,7 +111724,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111440,7 +111762,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111474,7 +111800,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111508,7 +111838,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111542,7 +111876,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111576,7 +111914,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111610,7 +111952,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111644,7 +111990,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111678,7 +112028,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111712,7 +112066,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111746,7 +112104,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111780,7 +112142,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111814,7 +112180,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111848,7 +112218,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111882,7 +112256,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111916,7 +112294,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111950,7 +112332,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -111984,7 +112370,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112018,7 +112408,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112052,7 +112446,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112086,7 +112484,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112120,7 +112522,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112154,7 +112560,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112188,7 +112598,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112222,7 +112636,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112256,7 +112674,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112290,7 +112712,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112324,7 +112750,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112358,7 +112788,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112392,7 +112826,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112426,7 +112864,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112460,7 +112902,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112494,7 +112940,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112528,7 +112978,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112562,7 +113016,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112596,7 +113054,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112630,7 +113092,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112664,7 +113130,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112698,7 +113168,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112732,7 +113206,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112766,7 +113244,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112800,7 +113282,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112834,7 +113320,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112868,7 +113358,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112902,7 +113396,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112936,7 +113434,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -112970,7 +113472,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113004,7 +113510,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113038,7 +113548,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113072,7 +113586,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113106,7 +113624,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113140,7 +113662,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113174,7 +113700,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113208,7 +113738,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113242,7 +113776,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113276,7 +113814,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113310,7 +113852,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113344,7 +113890,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113378,7 +113928,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113412,7 +113966,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113446,7 +114004,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113480,7 +114042,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113514,7 +114080,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113548,7 +114118,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113582,7 +114156,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113616,7 +114194,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113650,7 +114232,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113684,7 +114270,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113718,7 +114308,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113752,7 +114346,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113786,7 +114384,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113820,7 +114422,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113854,7 +114460,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113888,7 +114498,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113922,7 +114536,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113956,7 +114574,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -113990,7 +114612,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114024,7 +114650,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114058,7 +114688,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114092,7 +114726,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114126,7 +114764,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114160,7 +114802,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114194,7 +114840,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114228,7 +114878,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114262,7 +114916,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114296,7 +114954,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114330,7 +114992,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114364,7 +115030,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114398,7 +115068,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114432,7 +115106,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114466,7 +115144,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114500,7 +115182,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114534,7 +115220,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114568,7 +115258,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114602,7 +115296,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114636,7 +115334,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114670,7 +115372,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114704,7 +115410,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114738,7 +115448,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114772,7 +115486,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114806,7 +115524,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114840,7 +115562,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114874,7 +115600,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114908,7 +115638,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114942,7 +115676,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -114976,7 +115714,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115010,7 +115752,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115044,7 +115790,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115078,7 +115828,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115112,7 +115866,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115146,7 +115904,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115180,7 +115942,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115214,7 +115980,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115248,7 +116018,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115426,7 +116200,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115508,7 +116286,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115542,7 +116324,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115648,7 +116434,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115682,7 +116472,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115716,7 +116510,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115750,7 +116548,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115784,7 +116586,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115818,7 +116624,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115852,7 +116662,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115886,7 +116700,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115920,7 +116738,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115954,7 +116776,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -115988,7 +116814,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116022,7 +116852,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116056,7 +116890,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116090,7 +116928,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116124,7 +116966,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116158,7 +117004,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116192,7 +117042,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116226,7 +117080,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116260,7 +117118,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116294,7 +117156,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116328,7 +117194,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116362,7 +117232,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116396,7 +117270,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116430,7 +117308,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116514,7 +117396,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116548,7 +117434,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116582,7 +117472,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116616,7 +117510,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116650,7 +117548,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116684,7 +117586,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116718,7 +117624,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116752,7 +117662,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116786,7 +117700,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116820,7 +117738,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116854,7 +117776,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116888,7 +117814,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116922,7 +117852,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -116956,7 +117890,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117056,7 +117994,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -117090,7 +118030,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117124,7 +118068,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117158,7 +118106,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117192,7 +118144,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117226,7 +118182,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117260,7 +118220,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117294,7 +118258,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117328,7 +118296,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117362,7 +118334,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117396,7 +118372,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117430,7 +118410,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117464,7 +118448,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117498,7 +118486,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117532,7 +118524,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117566,7 +118562,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117600,7 +118600,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117634,7 +118638,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117668,7 +118676,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117702,7 +118714,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117736,7 +118752,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117770,7 +118790,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117804,7 +118828,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117838,7 +118866,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117872,7 +118904,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117906,7 +118942,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117940,7 +118980,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -117974,7 +119018,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118008,7 +119056,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118042,7 +119094,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118076,7 +119132,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118110,7 +119170,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118144,7 +119208,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118178,7 +119246,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118212,7 +119284,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118246,7 +119322,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -118346,7 +119426,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -118496,7 +119578,14 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::Ammo",
+            "EItemType::Grenade",
+            "EItemType::Attach",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -118546,7 +119635,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -118846,7 +119937,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -118980,7 +120073,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119014,7 +120111,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119048,7 +120149,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119082,7 +120187,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119116,7 +120225,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119150,7 +120263,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119184,7 +120301,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119218,7 +120339,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119252,7 +120377,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119286,7 +120415,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119336,7 +120469,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -119470,7 +120605,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119504,7 +120643,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119538,7 +120681,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119572,7 +120719,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119606,7 +120757,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119640,7 +120795,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119690,7 +120849,9 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0.4,
           "armorSellMinDurability": 0.4,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": true,
@@ -119724,7 +120885,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119758,7 +120923,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119792,7 +120961,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119826,7 +120999,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119860,7 +121037,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119894,7 +121075,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119928,7 +121113,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119962,7 +121151,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -119996,7 +121189,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120030,7 +121227,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120064,7 +121265,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120098,7 +121303,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120132,7 +121341,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120166,7 +121379,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120200,7 +121417,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120235,7 +121456,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120270,7 +121495,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120305,7 +121534,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120340,7 +121573,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120375,7 +121612,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120410,7 +121651,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120445,7 +121690,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120480,7 +121729,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120515,7 +121768,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120550,7 +121807,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120585,7 +121846,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120620,7 +121885,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120655,7 +121924,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120690,7 +121963,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120725,7 +122002,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120760,7 +122041,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120795,7 +122080,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120830,7 +122119,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120865,7 +122158,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120900,7 +122197,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120935,7 +122236,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -120970,7 +122275,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121005,7 +122314,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121040,7 +122353,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121075,7 +122392,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121110,7 +122431,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121145,7 +122470,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121180,7 +122509,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121215,7 +122548,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121250,7 +122587,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121285,7 +122626,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121320,7 +122665,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121355,7 +122704,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121390,7 +122743,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121425,7 +122782,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121460,7 +122821,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121495,7 +122860,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121530,7 +122899,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121565,7 +122938,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121600,7 +122977,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121635,7 +123016,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121670,7 +123055,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121705,7 +123094,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121740,7 +123133,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121775,7 +123172,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121810,7 +123211,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121845,7 +123250,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121880,7 +123289,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121915,7 +123328,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121950,7 +123367,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -121985,7 +123406,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122020,7 +123445,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122055,7 +123484,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122090,7 +123523,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122125,7 +123562,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122160,7 +123601,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122195,7 +123640,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122230,7 +123679,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122265,7 +123718,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122300,7 +123757,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122335,7 +123796,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122370,7 +123835,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122405,7 +123874,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122440,7 +123913,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122475,7 +123952,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122510,7 +123991,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122545,7 +124030,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122580,7 +124069,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122615,7 +124108,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122650,7 +124147,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122685,7 +124186,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122720,7 +124225,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122755,7 +124264,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122790,7 +124303,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122825,7 +124342,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122860,7 +124381,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122895,7 +124420,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122930,7 +124459,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -122965,7 +124498,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123000,7 +124537,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123035,7 +124576,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123070,7 +124615,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123105,7 +124654,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123140,7 +124693,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123175,7 +124732,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123210,7 +124771,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123245,7 +124810,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123280,7 +124849,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123315,7 +124888,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123350,7 +124927,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123385,7 +124966,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123420,7 +125005,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123455,7 +125044,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123490,7 +125083,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123525,7 +125122,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123560,7 +125161,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123595,7 +125200,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123630,7 +125239,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123665,7 +125278,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123700,7 +125317,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123735,7 +125356,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123770,7 +125395,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123805,7 +125434,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123840,7 +125473,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123875,7 +125512,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123910,7 +125551,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123945,7 +125590,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -123980,7 +125629,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124015,7 +125668,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124050,7 +125707,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124085,7 +125746,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124120,7 +125785,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124155,7 +125824,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124190,7 +125863,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124225,7 +125902,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124260,7 +125941,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124295,7 +125980,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124330,7 +126019,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124365,7 +126058,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124400,7 +126097,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124435,7 +126136,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124470,7 +126175,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124505,7 +126214,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124540,7 +126253,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124575,7 +126292,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124610,7 +126331,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124645,7 +126370,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124680,7 +126409,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124715,7 +126448,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124750,7 +126487,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124785,7 +126526,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124820,7 +126565,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124855,7 +126604,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124890,7 +126643,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124925,7 +126682,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124960,7 +126721,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -124995,7 +126760,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125030,7 +126799,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125065,7 +126838,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125100,7 +126877,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125135,7 +126916,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125170,7 +126955,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125205,7 +126994,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125240,7 +127033,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125275,7 +127072,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125310,7 +127111,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125345,7 +127150,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125380,7 +127189,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125415,7 +127228,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125450,7 +127267,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125485,7 +127306,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125520,7 +127345,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125555,7 +127384,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125590,7 +127423,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125625,7 +127462,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125660,7 +127501,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125695,7 +127540,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
@@ -125730,7 +127579,11 @@
           "sellModifier": 1,
           "weaponSellMinDurability": 0,
           "armorSellMinDurability": 0,
-          "buyLimitations": []
+          "buyLimitations": [
+            "EItemType::Weapon",
+            "EItemType::Armor",
+            "EItemType::MutantLoot"
+          ]
         }
       ],
       "infiniteMoney": false,
