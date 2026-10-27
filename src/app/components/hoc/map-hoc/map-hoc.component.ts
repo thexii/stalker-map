@@ -711,6 +711,10 @@ export class MapHocComponent {
         this.gameSettingsControl.addTo(this.map);
     }
 
+    private sidValues(entity: { sid?: string } | null | undefined): string[] {
+        return entity?.sid ? [entity.sid] : [];
+    }
+
     private stampShareMeta(marker: any, data: { x: number; z: number }, type: string): void {
         if (!marker.properties) {
             marker.properties = {};
@@ -1336,7 +1340,7 @@ export class MapHocComponent {
             }
 
             if (dataToSearch.length > 0 && !(icon.isMutantLair || icon.isLair || icon.isShalter)) {
-                this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
+                this.mapService.setSearchText(this, marker.feature.properties, dataToSearch, this.sidValues(data));
             } else {
                 marker.feature.properties.search = '';
             }
@@ -1864,7 +1868,7 @@ export class MapHocComponent {
                 marker.feature.properties.model = data.lairs[0];
 
                 if (dataToSearch.length > 0 && isMutant) {
-                    this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
+                    this.mapService.setSearchText(this, marker.feature.properties, dataToSearch, this.sidValues(data));
                 } else {
                     marker.feature.properties.search = '';
                 }
@@ -2028,7 +2032,7 @@ export class MapHocComponent {
         }
     }
 
-    private createMarker(x: number, y: number, markerData: any, isMutant: boolean, index: number, locationData: { dlc?: string | null }): any {
+    private createMarker(x: number, y: number, markerData: any, isMutant: boolean, index: number, locationData: { dlc?: string | null; sid?: string }): any {
         let dataToSearch: string[] = [];
 
         if (isMutant) {
@@ -2051,7 +2055,7 @@ export class MapHocComponent {
         marker.feature.properties.model = markerData.model;
 
         if (dataToSearch.length > 0 && isMutant) {
-            this.mapService.setSearchText(this, marker.feature.properties, dataToSearch);
+            this.mapService.setSearchText(this, marker.feature.properties, dataToSearch, this.sidValues(locationData));
         } else {
             marker.feature.properties.search = '';
         }
@@ -2130,7 +2134,7 @@ export class MapHocComponent {
 
         for (let data of this.gamedata.stuffs) {
             let localesToFind: string[] = [markers.length.toString()];
-            let rawToFind: string[] = [];
+            let rawToFind: string[] = this.sidValues(data);
             let richItems: { item: Item; count?: number }[] = [];
 
             if (data.items && data.items.length > 0) {
@@ -2261,7 +2265,7 @@ export class MapHocComponent {
         for (let data of this.gamedata.stashes) {
             let isRandom = true;
             let localesToFind: string[] = [];
-            let rawToFind: string[] = [];
+            let rawToFind: string[] = this.sidValues(data);
             let richItems: { item: Item; count?: number }[] = [];
 
             if (data.itemGeneratorSettings?.length > 0) {
@@ -2530,8 +2534,8 @@ export class MapHocComponent {
             let localesToFind: string[] = [];
             localesToFind.push(data.name);
 
-            if (localesToFind.length > 0) {
-                this.mapService.setSearchText(this, marker.feature.properties, localesToFind);
+            if (localesToFind.length > 0 || data.sid) {
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind, this.sidValues(data));
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2594,8 +2598,8 @@ export class MapHocComponent {
             let localesToFind: string[] = [];
             localesToFind.push(data.name);
 
-            if (localesToFind.length > 0) {
-                this.mapService.setSearchText(this, marker.feature.properties, localesToFind);
+            if (localesToFind.length > 0 || data.sid) {
+                this.mapService.setSearchText(this, marker.feature.properties, localesToFind, this.sidValues(data));
             } else {
                 marker.feature.properties.search = '';
             }
@@ -2650,7 +2654,7 @@ export class MapHocComponent {
             this.stampShareMeta(marker, data, 'anomaly-zone');
 
             let dataToSearch: string[] = [markers.length.toString()];
-            let rawToFind: string[] = data.spawner ? [data.spawner] : [];
+            let rawToFind: string[] = [...this.sidValues(data), ...(data.spawner ? [data.spawner] : [])];
             let config = this.gamedata.artefactSpawnerConfigs.find(
                 (x) => x.name == data.spawner
             );

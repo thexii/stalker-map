@@ -47,6 +47,7 @@
     "anomalyZoneArtMaxCount": "Маскимум артефактов на зону: {{count}}",
     "markLink": "Ссылка на метку",
     "shareLinkCopied": "Ссылка скопирована в буфер обмена.",
+    "sidCopied": "SID скопирован в буфер обмена.",
     "st_name_wrenched": "«Выверт»",
     "st_name_fault": "«Разлом»",
     "st_name_burnt_farmstead": "Сгоревший хутор",

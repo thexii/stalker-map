@@ -48,6 +48,7 @@
     "hideAll": "Сховати все",
     "markLink": "Посилання на мітку",
     "shareLinkCopied": "Посилання скопійовано в буфер обміну.",
+    "sidCopied": "SID скопійовано в буфер обміну.",
     "search": "Пошук",
     "default_description": "Детальна інформація відсутня.",
     "anomaliesCount": "Кількість аномалій: {{count}}",

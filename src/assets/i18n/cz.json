@@ -48,6 +48,7 @@
     "hideAll": "Hide all",
     "markLink": "Mark link",
     "shareLinkCopied": "Odkaz byl zkopírován do schránky.",
+    "sidCopied": "SID zkopírován do schránky.",
     "search": "Search",
     "default_description": "No data.",
     "anomaliesCount": "Number of anomalies: {{count}}",

@@ -1,4 +1,6 @@
 import { ChangeDetectorRef, Component, EventEmitter, HostListener, inject, Output, ViewChild, ViewContainerRef } from "@angular/core";
+import { TranslateService } from "@ngx-translate/core";
+import { ToastService } from "../../services/toast.service";
 
 @Component({
     selector: 'app-bottom-sheet-wrapper',
@@ -12,7 +14,10 @@ export class BottomSheetWrapperComponent {
     @Output() close = new EventEmitter<void>();
     @ViewChild('dynamicContent', { read: ViewContainerRef }) contentContainer!: ViewContainerRef;
     private cdr = inject(ChangeDetectorRef);
+    private translate = inject(TranslateService);
+    private toast = inject(ToastService);
     public isVisible: boolean = false;
+    public sid = '';
 
     private parentStyles: CSSStyleDeclaration;
     public parentHeight: number;
@@ -111,8 +116,22 @@ export class BottomSheetWrapperComponent {
         }
     }
 
+    public async copySid(): Promise<void> {
+        if (!this.sid) {
+            return;
+        }
+
+        try {
+            await navigator.clipboard.writeText(this.sid);
+            this.toast.show(this.translate.instant('sidCopied'));
+        } catch {
+            // Clipboard may be unavailable (non-secure context, permissions).
+        }
+    }
+
     public closeSheet(): void {
         this.isVisible = false;
+        this.sid = '';
         this.close.emit();
         this.contentContainer.clear();
         this.cdr.detectChanges();

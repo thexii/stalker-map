@@ -342,6 +342,17 @@ export class MapService {
         return window.innerWidth;
     }
 
+    private readEntitySid(instance: any): string | undefined {
+        const sid = instance?.sid
+            ?? instance?.stash?.sid
+            ?? instance?.stuff?.sid
+            ?? instance?.trader?.sid
+            ?? instance?.guide?.sid
+            ?? instance?.artefactSpawner?.sid;
+
+        return typeof sid === 'string' && sid ? sid : undefined;
+    }
+
     private preparePopup(innerContentRef: ComponentRef<any>): { popupComponentRef: ComponentRef<PopupComponent>, calculatedWidth: number } {
         const popupComponentRef = createComponent(PopupComponent, {
             environmentInjector: this.environmentInjector,
@@ -352,6 +363,11 @@ export class MapService {
         // щоб там відпрацював ngOnInit і з'явився hiddenMarker
         innerContentRef.changeDetectorRef.detectChanges();
 
+        const sid = this.readEntitySid(innerContentRef.instance);
+        if (sid) {
+            popupComponentRef.setInput('sid', sid);
+        }
+        
         // 2. Тепер передаємо дані через setInput (це надійніше в Angular 21)
         if (innerContentRef.instance.hiddenMarker) {
             popupComponentRef.setInput('marker', innerContentRef.instance.hiddenMarker);
@@ -436,7 +452,8 @@ export class MapService {
 
         if (!wantsPopup) {
             bottomSheetContainer.contentContainer.clear();
-            contentMaker(bottomSheetContainer.contentContainer, false);
+            const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
+            bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
             bottomSheetContainer.show();
             return;
         }
@@ -455,7 +472,8 @@ export class MapService {
             container.clear();
 
             bottomSheetContainer.contentContainer.clear();
-            contentMaker(bottomSheetContainer.contentContainer, false);
+            const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
+            bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
             bottomSheetContainer.show();
             return;
         }

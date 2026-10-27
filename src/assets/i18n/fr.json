@@ -55,6 +55,7 @@
     "hideAll": "Cacher tout",
     "markLink": "Marquer le lien",
     "shareLinkCopied": "Lien copié dans le presse-papiers.",
+    "sidCopied": "SID copié dans le presse-papiers.",
     "search": "Chercher",
     "default_description": "Pas d'infos.",
     "anomaliesCount": "Nombre d'anomalies: {{count}}",

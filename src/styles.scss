@@ -1106,6 +1106,19 @@ app-compare {
             background-image: url(/assets/images/svg/interface/icons/share.svg);
         }
 
+        .sid {
+            width: auto;
+            min-width: var(--size);
+            padding-inline: 2px;
+            background-image: none;
+            color: white;
+            font-size: 11px;
+            line-height: var(--size);
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-align: center;
+        }
+
         .hide {
             background-image: url(/assets/images/svg/interface/icons/hide.svg);
             background-position-y: 50%;

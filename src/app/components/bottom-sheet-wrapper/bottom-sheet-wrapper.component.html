@@ -12,6 +12,9 @@
     </div>
 
     <div class="popup-buttons">
+        @if (sid) {
+            <div class="button" (click)="copySid()"><div class="sid">SID</div></div>
+        }
         <div class="button"><div class="hide"></div></div>
         <div class="button"><div class="share"></div></div>
         <div class="button" (click)="closeSheet()"><div class="close"></div></div>

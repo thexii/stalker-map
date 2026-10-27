@@ -16,6 +16,7 @@ export class PopupComponent {
     @Input() public title: string;
     @Input() public marker: HiddenMarker;
     @Input() public shareUrl: string;
+    @Input() public sid: string;
 
     public popup: any;
 
@@ -50,6 +51,19 @@ export class PopupComponent {
     public unHideMarker(): void {
         this.mapService.unhideMark(this.marker);
         this.isMarkerHidden = false;
+    }
+
+    public async copySid(): Promise<void> {
+        if (!this.sid) {
+            return;
+        }
+
+        try {
+            await navigator.clipboard.writeText(this.sid);
+            this.toast.show(this.translate.instant('sidCopied'));
+        } catch {
+            // Clipboard may be unavailable (non-secure context, permissions).
+        }
     }
 
     public async share(): Promise<void> {
