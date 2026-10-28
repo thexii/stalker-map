@@ -1,0 +1,809 @@
+import { Item } from '../models/item.model';
+import {
+    HocAmmo,
+    HocAtlas,
+    HocBonusView,
+    HocEffect,
+    HocEffectTone,
+    HocEffectView,
+    HocResolvedAmmo,
+    HocSprite,
+    HocUpgrade,
+    HocUpgradeColumnView,
+    HocUpgradeLine,
+    HocUpgradeNodeView,
+    HocUpgradePartView,
+    HocUpgradeSlot,
+    HocUpgradesFile,
+    HocWeaponNumbers,
+    HocWeaponStats,
+} from '../models/hoc/upgrades';
+
+/**
+ * A full repair costs the gun's price divided by this.
+ * 30 shots from an AKM-74U (1650 HP, 0.92 per shot, price 6000) come out to 59 coupons.
+ */
+const REPAIR_PRICE_DIVISOR = 1.7;
+
+/**
+ * Share of an installed upgrade's price added to the gun's price before repair.
+ * Every upgrade stores repairCostModifier 0.2. That is 20% of the price a technician
+ * actually charges, not 20% of the whole repair bill. Harpy charges baseCost × 1.25,
+ * so 0.2 × her price is a quarter of baseCost.
+ * AK-74, 60 shots: 216, then 217, 221 and 228 after stock upgrades priced 250, 700 and 1300.
+ */
+const UPGRADE_REPAIR_PRICE_SHARE = 0.25;
+
+const WEAPON_STAT_EFFECTS = new Set([
+    'EEffectType::BulletSpeedSlowdown',
+    'EEffectType::ArmorPiercing',
+    'EEffectType::CoverPiercing',
+    'EEffectType::WeaponItemWeight',
+    'EEffectType::AimingTime',
+    'EEffectType::Dispersion',
+    'EEffectType::EffectiveFireDistance',
+    'EEffectType::MinBulletDistanceDamage',
+    'EEffectType::DurabilityDamagePerShot',
+    'EEffectType::MaxDurability',
+    'EEffectType::BaseDamage',
+    'EEffectType::BulletDropLength',
+    'EEffectType::ChangeAmmoTypes',
+]);
+
+const ARMOR_STAT_EFFECTS = new Set([
+    'EEffectType::ArmorItemWeight',
+    'EEffectType::WeaponItemWeight',
+    'EEffectType::ArtifactSlots',
+]);
+
+const AMMO_SUFFIX: Record<string, string> = {
+    Default: 'D',
+    ArmorPiercing: 'A',
+    Expanding: 'E',
+    Supersonic: 'S',
+};
+
+/**
+ * Current items.json lists upgradePrototypeSIDs on weapons only.
+ * Armor upgrades are in upgrades.json and match the item name, with three exceptions.
+ */
+const ARMOR_UPGRADE_PREFIX: Record<string, string> = {
+    Newbee_Neutral_Armor: 'Newbie_Neutral_Armor',
+    SkinJacket_Bandit_Armor: 'Skin_Jacket_Bandit',
+    SEVA_Neutral_Armor: 'Seva_Neutral_Armor',
+};
+
+export interface ParsedEffectValue {
+    kind: 'percent' | 'absolute';
+    value: number;
+}
+
+export class HocUpgradeCatalog {
+    readonly weapons = new Map<string, HocWeaponStats>();
+    readonly upgrades = new Map<string, HocUpgrade>();
+    readonly effects = new Map<string, HocEffect>();
+
+    constructor(
+        readonly atlases: HocAtlas[],
+        readonly images: HocAtlas[],
+    ) { }
+
+    static fromFile(file: HocUpgradesFile): HocUpgradeCatalog {
+        const catalog = new HocUpgradeCatalog(file.atlases ?? [], file.images ?? []);
+
+        for (const weapon of file.weapons ?? []) {
+            catalog.weapons.set(weapon.uniqueName, weapon);
+        }
+
+        for (const upgrade of file.upgrades ?? []) {
+            catalog.upgrades.set(upgrade.uniqueName, upgrade);
+        }
+
+        for (const effect of file.effects ?? []) {
+            catalog.effects.set(effect.uniqueName, effect);
+        }
+
+        return catalog;
+    }
+}
+
+export function parseEffectValue(raw: string | undefined): ParsedEffectValue | null {
+    if (!raw) {
+        return null;
+    }
+
+    const text = raw.trim().replace(/f$/i, '').trim();
+    if (!text) {
+        return null;
+    }
+
+    if (text.endsWith('%')) {
+        const value = Number(text.slice(0, -1));
+        return Number.isFinite(value) ? { kind: 'percent', value } : null;
+    }
+
+    const value = Number(text);
+    return Number.isFinite(value) ? { kind: 'absolute', value } : null;
+}
+
+export function upgradeIdsForItem(item: Item, catalog: HocUpgradeCatalog): string[] {
+    const listed = (item.upgradePrototypeSIDs ?? []).filter((id) => catalog.upgrades.has(id));
+    if (listed.length > 0) {
+        return listed;
+    }
+
+    const prefix = `${ARMOR_UPGRADE_PREFIX[item.uniqueName] ?? item.uniqueName}_`;
+    const matched: string[] = [];
+
+    for (const upgrade of catalog.upgrades.values()) {
+        if (upgrade.uniqueName.startsWith(prefix)) {
+            matched.push(upgrade.uniqueName);
+        }
+    }
+
+    return matched;
+}
+
+export function itemHasUpgrades(item: Item, catalog: HocUpgradeCatalog): boolean {
+    return upgradeIdsForItem(item, catalog).length > 0;
+}
+
+export function toggleUpgrade(id: string, installed: Set<string>, catalog: HocUpgradeCatalog): void {
+    const upgrade = catalog.upgrades.get(id);
+    if (!upgrade) {
+        return;
+    }
+
+    if (installed.has(id)) {
+        installed.delete(id);
+        pruneInstalled(installed, catalog);
+        return;
+    }
+
+    // Several parents mean "any of these", because a later node lists both sides of a fork.
+    const required = upgrade.requiredUpgradePrototypeSIDs ?? [];
+    if (required.length > 0 && !required.some((parent) => installed.has(parent))) {
+        return;
+    }
+
+    for (const conflict of conflictingUpgrades(upgrade, installed, catalog)) {
+        installed.delete(conflict);
+    }
+
+    installed.add(id);
+    pruneInstalled(installed, catalog);
+}
+
+export function buildUpgradeTree(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+    price = 0,
+): HocUpgradePartView[] {
+    const parts = new Map<string, HocUpgrade[]>();
+    const partOrder: string[] = [];
+
+    for (const id of ids) {
+        const upgrade = catalog.upgrades.get(id);
+        if (!upgrade) {
+            continue;
+        }
+
+        const part = enumName(upgrade.upgradeTargetPart) || 'Body';
+        if (!parts.has(part)) {
+            parts.set(part, []);
+            partOrder.push(part);
+        }
+
+        parts.get(part)!.push(upgrade);
+    }
+
+    return partOrder.map((part) => buildPart(part, parts.get(part) ?? [], installed, catalog, price));
+}
+
+export function weaponEffects(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): HocBonusView[] {
+    return collectBonuses(installedEffects(ids, installed, catalog), WEAPON_STAT_EFFECTS);
+}
+
+export function armorBonuses(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): HocBonusView[] {
+    return collectBonuses(installedEffects(ids, installed, catalog), ARMOR_STAT_EFFECTS);
+}
+
+export function armorWeight(
+    baseWeight: number,
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): number {
+    let weight = baseWeight;
+
+    for (const effect of installedEffects(ids, installed, catalog)) {
+        if (effect.type === 'EEffectType::ArmorItemWeight') {
+            const parsed = parseEffectValue(effect.valueMin);
+            if (parsed?.kind === 'absolute') {
+                weight += parsed.value;
+            } else if (parsed?.kind === 'percent') {
+                weight *= 1 + parsed.value / 100;
+            }
+        } else if (effect.type === 'EEffectType::WeaponItemWeight') {
+            weight *= percentFactor(effect.valueMin);
+        }
+    }
+
+    return round(weight, 2);
+}
+
+export function armorSlots(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): number {
+    let slots = 0;
+
+    for (const effect of installedEffects(ids, installed, catalog)) {
+        if (effect.type !== 'EEffectType::ArtifactSlots') {
+            continue;
+        }
+
+        const parsed = parseEffectValue(effect.valueMin);
+        if (parsed?.kind === 'absolute') {
+            slots += parsed.value;
+        }
+    }
+
+    return round(slots, 2);
+}
+
+export function upgradeCost(ids: string[], installed: ReadonlySet<string>, catalog: HocUpgradeCatalog): number {
+    let cost = 0;
+
+    for (const id of ids) {
+        if (!installed.has(id)) {
+            continue;
+        }
+
+        cost += catalog.upgrades.get(id)?.baseCost ?? 0;
+    }
+
+    return cost;
+}
+
+/** Coupons added to the gun's price: a quarter of each installed upgrade that affects repair. */
+export function repairPriceAdded(ids: string[], installed: ReadonlySet<string>, catalog: HocUpgradeCatalog): number {
+    let added = 0;
+
+    for (const id of ids) {
+        if (!installed.has(id)) {
+            continue;
+        }
+
+        const upgrade = catalog.upgrades.get(id);
+        if (!upgrade?.repairCostModifier) {
+            continue;
+        }
+
+        added += (upgrade.baseCost ?? 0) * UPGRADE_REPAIR_PRICE_SHARE;
+    }
+
+    return added;
+}
+
+export function simulateWeapon(
+    weapon: HocWeaponStats,
+    weight: number,
+    price: number,
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+    selectedAmmoItem: string | null = null,
+): HocWeaponNumbers {
+    let damageFactor = 1;
+    let armorPiercingFactor = 1;
+    let weightFactor = 1;
+    let aimingFactor = 1;
+    let dispersionFactor = 1;
+    let distanceFactor = 1;
+    let minDamageFactor = 1;
+    let durabilityFactor = 1;
+    let poolFactor = 1;
+    let dropLengthFactor = 1;
+    let speedFactor = 1;
+    let ammo = (weapon.ammo ?? []).map((entry) => ({ ...entry }));
+
+    for (const effect of installedEffects(ids, installed, catalog)) {
+        switch (effect.type) {
+            case 'EEffectType::BaseDamage':
+                damageFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::ArmorPiercing':
+                armorPiercingFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::WeaponItemWeight':
+                weightFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::AimingTime':
+                aimingFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::Dispersion':
+                dispersionFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::EffectiveFireDistance':
+                distanceFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::MinBulletDistanceDamage':
+                minDamageFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::DurabilityDamagePerShot':
+                durabilityFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::MaxDurability':
+                poolFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::BulletDropLength':
+                dropLengthFactor *= percentFactor(effect.valueMin);
+                break;
+            case 'EEffectType::BulletSpeedSlowdown':
+                speedFactor *= slowdownFactor(effect.valueMin);
+                break;
+            case 'EEffectType::ChangeAmmoTypes':
+                if (effect.ammo && effect.ammo.length > 0) {
+                    ammo = effect.ammo.map((entry) => ({ ...entry }));
+                }
+                break;
+            default:
+                break;
+        }
+    }
+
+    const fireInterval = num(weapon.fireInterval);
+    const rpm = fireInterval > 0 ? 60 / fireInterval : 0;
+    const magazine = num(weapon.maxAmmo);
+    const shotsPerSecond = magazine > 0 ? Math.min(rpm / 60, magazine) : rpm / 60;
+    const durabilityDamage = num(weapon.durabilityDamagePerShot) * durabilityFactor;
+    const pool = num(weapon.maxDurability) * poolFactor;
+    const repairPrice = price + repairPriceAdded(ids, installed, catalog);
+    const resolvedAmmo = ammo.map((entry) => resolveAmmo(entry, speedFactor));
+    const selected = resolvedAmmo.find((entry) => entry.itemName === selectedAmmoItem) ?? resolvedAmmo[0];
+    const damage = num(weapon.baseDamage) * damageFactor * (selected?.damageModifier ?? 1);
+
+    return {
+        damage: round(damage, 2),
+        damagePerSecond: Math.round(shotsPerSecond * damage),
+        damagePerMagazine: Math.round(magazine * damage),
+        armorPiercing: round(num(weapon.armorPiercing) * armorPiercingFactor + (selected?.armorPiercingModifier ?? 0), 2),
+        rpm: Math.round(rpm),
+        shots: durabilityDamage > 0 ? Math.floor(pool / durabilityDamage) : 0,
+        dispersion: round(num(weapon.dispersionRadius) * dispersionFactor / 100, 2),
+        bulletSpeed: round((selected?.speed ?? 0) / 100, 1),
+        range: round(num(weapon.effectiveFireDistanceMax) * distanceFactor / 100, 2),
+        falloff: round(num(weapon.minBulletDistanceDamage) * minDamageFactor * 100, 1),
+        falloffStart: round(num(weapon.fireDistanceDropOff) / 100, 2),
+        falloffSpan: round(num(weapon.distanceDropOffLength) / 100, 2),
+        flatness: round(num(weapon.bulletDropLength) * dropLengthFactor / 100, 2),
+        drop: round(num(weapon.bulletDropHeight) / 100, 2),
+        magazine,
+        weight: round(weight * weightFactor, 2),
+        aiming: round(num(weapon.aimingTime) * aimingFactor, 2),
+        tacticalReload: round(num(weapon.tacticalReload, 1), 2),
+        fullReload: round(num(weapon.fullReload, 1), 2),
+        bleeding: round(num(weapon.chanceBleedingPerShot), 1),
+        repairPerShot: pool > 0 ? round(durabilityDamage / pool * repairPrice / REPAIR_PRICE_DIVISOR, 2) : 0,
+        ammo: resolvedAmmo,
+    };
+}
+
+export function ammoItemName(ammo: HocAmmo): string | null {
+    const projectile = ammo.projectile ?? '';
+    if (!projectile.startsWith('P')) {
+        return null;
+    }
+
+    const kind = enumName(ammo.type);
+    const suffix = AMMO_SUFFIX[kind];
+    if (!suffix) {
+        return null;
+    }
+
+    let caliber = `A${projectile.slice(1)}`;
+    if (caliber.endsWith('F')) {
+        caliber = caliber.slice(0, -1);
+    }
+
+    return `${caliber}${suffix}`;
+}
+
+function buildPart(
+    part: string,
+    upgrades: HocUpgrade[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+    price: number,
+): HocUpgradePartView {
+    const branch = upgrades.filter((upgrade) => upgrade.isModification !== true);
+    const byColumn = new Map<number, HocUpgrade[]>();
+    for (const upgrade of branch) {
+        const index = upgrade.horizontalPosition ?? 0;
+        const column = byColumn.get(index) ?? [];
+        column.push(upgrade);
+        byColumn.set(index, column);
+    }
+
+    const maxColumn = branch.reduce((max, upgrade) => Math.max(max, upgrade.horizontalPosition ?? 0), -1);
+    const columns: HocUpgradeColumnView[] = [];
+
+    for (let index = 0; index <= maxColumn; index++) {
+        columns.push({ index, top: [], down: [], center: [] });
+    }
+
+    for (const upgrade of branch) {
+        const index = upgrade.horizontalPosition ?? 0;
+        const column = columns[index];
+        column[branchSlot(upgrade, index, byColumn)].push(toNode(upgrade, installed, catalog, price));
+    }
+
+    const modifications = upgrades
+        .filter((upgrade) => upgrade.isModification === true)
+        .map((upgrade) => toNode(upgrade, installed, catalog, price));
+
+    return {
+        part,
+        hasDown: columns.some((column) => column.down.length > 0),
+        columns,
+        modifications,
+    };
+}
+
+/** A lone upgrade in front of a Top+Down fork sits between the two rows. */
+function branchSlot(upgrade: HocUpgrade, index: number, byColumn: Map<number, HocUpgrade[]>): HocUpgradeSlot {
+    const column = byColumn.get(index) ?? [];
+    if (column.length !== 1) {
+        return slotOf(upgrade);
+    }
+
+    const next = byColumn.get(index + 1) ?? [];
+    const splits = next.some((item) => slotOf(item) === 'top') && next.some((item) => slotOf(item) === 'down');
+    return splits ? 'center' : slotOf(upgrade);
+}
+
+function toNode(
+    upgrade: HocUpgrade,
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+    price: number,
+): HocUpgradeNodeView {
+    const required = upgrade.requiredUpgradePrototypeSIDs ?? [];
+    const requirementsMet = required.length === 0 || required.some((id) => installed.has(id));
+    const isInstalled = installed.has(upgrade.uniqueName);
+    const blocked = !isInstalled && requirementsMet && conflictingUpgrades(upgrade, installed, catalog).length > 0;
+
+    return {
+        id: upgrade.uniqueName,
+        name: upgrade.localeName,
+        description: upgrade.description,
+        image: imageSprite(upgrade, catalog),
+        icon: iconSprite(upgrade, catalog),
+        effects: (upgrade.effectPrototypeSIDs ?? [])
+            .map((id) => catalog.effects.get(id))
+            .filter((effect): effect is HocEffect => !!effect && effect.showUpgradeEffect === true)
+            .map((effect) => toEffectView(effect)),
+        installed: isInstalled,
+        locked: !isInstalled && !requirementsMet,
+        blocked,
+        line: lineOf(upgrade.connectionLines),
+        modification: upgrade.isModification === true,
+        cost: upgrade.baseCost ?? 0,
+        repair: price > 0 && upgrade.repairCostModifier ? (upgrade.baseCost ?? 0) * UPGRADE_REPAIR_PRICE_SHARE / price : 0,
+    };
+}
+
+function toEffectView(effect: HocEffect): HocEffectView {
+    const parsed = parseEffectValue(effect.valueMin);
+    const showValue = effect.showUpgradeEffectValue === true && parsed != null && parsed.value !== 0;
+
+    return {
+        label: effectLabel(effect),
+        value: showValue ? displayValue(effect.valueMin) : '',
+        tone: toneOf(effect.positive),
+    };
+}
+
+function collectBonuses(effects: HocEffect[], hiddenTypes: Set<string>): HocBonusView[] {
+    const groups = new Map<string, { sum: number; percent: boolean; hasValue: boolean; tones: Set<HocEffectTone> }>();
+    const order: string[] = [];
+
+    for (const effect of effects) {
+        if (effect.showUpgradeEffect !== true || hiddenTypes.has(effect.type)) {
+            continue;
+        }
+
+        const label = effectLabel(effect);
+        if (!label) {
+            continue;
+        }
+
+        if (!groups.has(label)) {
+            groups.set(label, { sum: 0, percent: false, hasValue: false, tones: new Set() });
+            order.push(label);
+        }
+
+        const group = groups.get(label)!;
+        group.tones.add(toneOf(effect.positive));
+
+        if (effect.showUpgradeEffectValue !== true) {
+            continue;
+        }
+
+        const parsed = parseEffectValue(effect.valueMin);
+        if (!parsed || parsed.value === 0) {
+            continue;
+        }
+
+        group.hasValue = true;
+        group.percent = group.percent || parsed.kind === 'percent';
+        group.sum += parsed.value;
+    }
+
+    return order.map((key) => {
+        const group = groups.get(key)!;
+        const tones = [...group.tones];
+
+        return {
+            key,
+            value: group.hasValue ? formatSum(group.sum, group.percent) : '',
+            tone: tones.length === 1 ? tones[0] : 'neutral',
+        };
+    });
+}
+
+function installedEffects(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): HocEffect[] {
+    const effects: HocEffect[] = [];
+
+    for (const id of ids) {
+        if (!installed.has(id)) {
+            continue;
+        }
+
+        for (const effectId of catalog.upgrades.get(id)?.effectPrototypeSIDs ?? []) {
+            const effect = catalog.effects.get(effectId);
+            if (effect) {
+                effects.push(effect);
+            }
+        }
+    }
+
+    return effects;
+}
+
+function conflictingUpgrades(
+    upgrade: HocUpgrade,
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): string[] {
+    const conflicts = new Set<string>();
+
+    for (const id of upgrade.blockingUpgradePrototypeSIDs ?? []) {
+        if (installed.has(id)) {
+            conflicts.add(id);
+        }
+    }
+
+    for (const id of installed) {
+        const other = catalog.upgrades.get(id);
+        if (other?.blockingUpgradePrototypeSIDs?.includes(upgrade.uniqueName)) {
+            conflicts.add(id);
+        }
+    }
+
+    return [...conflicts];
+}
+
+function pruneInstalled(installed: Set<string>, catalog: HocUpgradeCatalog): void {
+    let changed = true;
+
+    while (changed) {
+        changed = false;
+
+        for (const id of [...installed]) {
+            const required = catalog.upgrades.get(id)?.requiredUpgradePrototypeSIDs ?? [];
+            if (required.length > 0 && !required.some((parent) => installed.has(parent))) {
+                installed.delete(id);
+                changed = true;
+            }
+        }
+    }
+}
+
+function resolveAmmo(ammo: HocAmmo, speedFactor: number): HocResolvedAmmo {
+    return {
+        type: ammo.type,
+        projectile: ammo.projectile,
+        speed: num(ammo.speed) * speedFactor,
+        itemName: ammoItemName(ammo),
+        damageModifier: ammo.damageModifier ?? 1,
+        armorPiercingModifier: ammo.armorPiercingModifier ?? 0,
+    };
+}
+
+function imageSprite(upgrade: HocUpgrade, catalog: HocUpgradeCatalog): HocSprite | null {
+    if (upgrade.imageWidth == null || upgrade.imageHeight == null) {
+        return null;
+    }
+
+    return spriteFromAtlas(
+        catalog.images[upgrade.imageAtlas ?? 0],
+        upgrade.imageGridX ?? 0,
+        upgrade.imageGridY ?? 0,
+        upgrade.imageWidth,
+        upgrade.imageHeight,
+        false,
+    );
+}
+
+function iconSprite(upgrade: HocUpgrade, catalog: HocUpgradeCatalog): HocSprite | null {
+    if (upgrade.width == null || upgrade.height == null) {
+        return null;
+    }
+
+    const atlas = catalog.atlases[upgrade.atlas ?? 0];
+    const tile = atlas?.tile || 130;
+
+    return spriteFromAtlas(
+        atlas,
+        (upgrade.gridX ?? 0) * tile,
+        (upgrade.gridY ?? 0) * tile,
+        upgrade.width * tile,
+        upgrade.height * tile,
+        true,
+    );
+}
+
+function spriteFromAtlas(
+    atlas: HocAtlas | undefined,
+    x: number,
+    y: number,
+    width: number,
+    height: number,
+    cells: boolean,
+): HocSprite | null {
+    if (!atlas?.file || width <= 0 || height <= 0) {
+        return null;
+    }
+
+    const tile = atlas.tile || (cells ? 130 : 1);
+
+    return {
+        file: atlas.file,
+        x,
+        y,
+        width,
+        height,
+        atlasWidth: atlas.width * tile,
+        atlasHeight: atlas.height * tile,
+    };
+}
+
+function slotOf(upgrade: HocUpgrade): HocUpgradeSlot {
+    const name = enumName(upgrade.verticalPosition).toLowerCase();
+    if (name === 'down') {
+        return 'down';
+    }
+
+    if (name === 'top') {
+        return 'top';
+    }
+
+    return 'center';
+}
+
+function lineOf(lines: string[] | undefined): HocUpgradeLine {
+    const names = new Set((lines ?? []).map((line) => enumName(line).toLowerCase()));
+    const hasTop = names.has('top');
+    const hasDown = names.has('down');
+
+    if (hasTop && hasDown) {
+        return 'both';
+    }
+
+    if (names.has('middle')) {
+        return 'middle';
+    }
+
+    if (hasDown) {
+        return 'down';
+    }
+
+    if (hasTop) {
+        return 'top';
+    }
+
+    return 'none';
+}
+
+function effectLabel(effect: HocEffect): string {
+    const sid = effect.localizationSID ?? '';
+    if (sid && sid !== 'Empty') {
+        return sid;
+    }
+
+    return '';
+}
+
+function toneOf(positive: string | undefined): HocEffectTone {
+    const name = enumName(positive);
+    if (name === 'Positive') {
+        return 'good';
+    }
+
+    if (name === 'Negative') {
+        return 'bad';
+    }
+
+    return 'neutral';
+}
+
+function displayValue(raw: string | undefined): string {
+    if (!raw) {
+        return '';
+    }
+
+    return raw.trim().replace(/f$/i, '');
+}
+
+function formatSum(sum: number, percent: boolean): string {
+    const rounded = round(sum, 2);
+    if (rounded === 0) {
+        return '';
+    }
+
+    const sign = rounded > 0 ? '+' : '';
+    return percent ? `${sign}${rounded}%` : `${sign}${rounded}`;
+}
+
+function percentFactor(raw: string | undefined): number {
+    const parsed = parseEffectValue(raw);
+    if (!parsed || parsed.kind !== 'percent') {
+        return 1;
+    }
+
+    return 1 + parsed.value / 100;
+}
+
+/** BulletSpeedSlowdown -20% is a faster bullet: the value reduces slowdown. */
+function slowdownFactor(raw: string | undefined): number {
+    const parsed = parseEffectValue(raw);
+    if (!parsed || parsed.kind !== 'percent') {
+        return 1;
+    }
+
+    return 1 - parsed.value / 100;
+}
+
+function enumName(value: string | undefined): string {
+    if (!value) {
+        return '';
+    }
+
+    const separator = value.lastIndexOf('::');
+    return separator >= 0 ? value.slice(separator + 2) : value;
+}
+
+function num(value: number | undefined, fallback = 0): number {
+    return typeof value === 'number' && Number.isFinite(value) ? value : fallback;
+}
+
+function round(value: number, digits: number): number {
+    const scale = 10 ** digits;
+    return Math.round(value * scale) / scale;
+}

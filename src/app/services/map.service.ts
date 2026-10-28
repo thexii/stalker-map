@@ -481,6 +481,22 @@ export class MapService {
         this.openPreparedPopup(map, event.target, popupContent, popupComponentRef, calculatedWidth, popupOptions);
     }
 
+    public openContentAt(
+        map: any,
+        latlng: any,
+        container: ViewContainerRef,
+        bottomSheetContainer: BottomSheetWrapperComponent,
+        contentMaker: (container: ViewContainerRef, isPopup: boolean) => any,
+    ): void {
+        this.onMarkerClick(
+            { target: { getLatLng: () => latlng } },
+            map,
+            container,
+            bottomSheetContainer,
+            contentMaker,
+        );
+    }
+
     public handleStalkerClick(event: any, map: any, container: ViewContainerRef, bottomSheetContainer: BottomSheetWrapperComponent, game: Game, items: Item[], mapConfig: MapConfig, isUnderground: boolean): void {
         this.onMarkerClick(
             event,

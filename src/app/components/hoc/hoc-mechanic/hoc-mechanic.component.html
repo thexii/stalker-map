@@ -1,0 +1,202 @@
+<div class="hoc-mechanic">
+    <div class="column tree custom-scroll">
+        @if (selected) {
+            <div class="selected-head">
+                <div class="inventory-item hoc"
+                    [style.--item-w]="selected.width"
+                    [style.--item-h]="selected.height"
+                    [style.--grid-x]="selected.gridX"
+                    [style.--grid-y]="selected.gridY">
+                    <div class="inventory-item-image hoc"></div>
+                </div>
+                <div class="selected-name">{{ selected.localeName | translate }}</div>
+            </div>
+
+            @for (part of tree; track part.part) {
+                <section class="part">
+                    <div class="part-name">{{ 'hoc-part-' + part.part | translate }}</div>
+                    @if (part.columns.length) {
+                        <div class="part-grid up-grid" [class.two-rows]="part.hasDown" [style.--cols]="part.columns.length">
+                            @for (column of part.columns; track column.index) {
+                                @if (column.center.length) {
+                                    <div class="slot center" [style.grid-column]="column.index + 1">
+                                        @for (node of column.center; track node.id) {
+                                            <ng-container *ngTemplateOutlet="upgradeNode; context: { node: node }"></ng-container>
+                                        }
+                                    </div>
+                                } @else {
+                                    <div class="slot top" [style.grid-column]="column.index + 1">
+                                        @for (node of column.top; track node.id) {
+                                            <ng-container *ngTemplateOutlet="upgradeNode; context: { node: node }"></ng-container>
+                                        }
+                                    </div>
+                                    @if (part.hasDown) {
+                                        <div class="slot down" [style.grid-column]="column.index + 1">
+                                            @for (node of column.down; track node.id) {
+                                                <ng-container *ngTemplateOutlet="upgradeNode; context: { node: node }"></ng-container>
+                                            }
+                                        </div>
+                                    }
+                                }
+                                @if (column.index > 0 && column.top.length && column.down.length) {
+                                    <div class="fork" [style.grid-column]="column.index + 1"></div>
+                                }
+                            }
+                        </div>
+                    }
+                    @if (part.modifications.length) {
+                        <div class="up-grid modifications" [style.--cols]="part.modifications.length > 3 ? 3 : part.modifications.length">
+                            @for (node of part.modifications; track node.id) {
+                                <ng-container *ngTemplateOutlet="upgradeNode; context: { node: node }"></ng-container>
+                            }
+                        </div>
+                    }
+                </section>
+            }
+        }
+    </div>
+
+    <div class="column stats custom-scroll">
+        @if (selected) {
+            <div class="selected-name">{{ selected.localeName | translate }}</div>
+            <table>
+                <tbody>
+                    @for (row of stats; track row.name) {
+                        <app-item-property-number
+                            [defaultValue]="row.base"
+                            [value]="row.value"
+                            [iconStyle]="row.icon"
+                            [name]="row.name | translate"
+                            [unit]="row.unitKey ? (row.unitKey | translate) : (row.unit || '')"
+                            [hasSpaceBeforeUnit]="row.spaceBeforeUnit"
+                            [isPositive]="row.higherIsBetter">
+                        </app-item-property-number>
+                    }
+                    @if (upgradePrice > 0) {
+                        <app-item-property-number
+                            [defaultValue]="0"
+                            [value]="upgradePrice"
+                            [iconStyle]="'cop ui_wp_prop_skorostrelnost'"
+                            [name]="'hoc-upgrade-cost' | translate"
+                            [unit]="'hoc-coupons' | translate"
+                            [isPositive]="false">
+                        </app-item-property-number>
+                    }
+                    @if (repairPercent > 0) {
+                        <app-item-property-number
+                            [defaultValue]="0"
+                            [value]="repairPercent"
+                            [iconStyle]="'cop ui_wp_prop_nadezhnost'"
+                            [name]="'hoc-repair-price' | translate"
+                            [unit]="'%'"
+                            [hasSpaceBeforeUnit]="false"
+                            [isPositive]="false">
+                        </app-item-property-number>
+                    }
+                </tbody>
+            </table>
+
+            @if (bonuses.length > 0) {
+                <div class="bonuses">
+                    @for (bonus of bonuses; track bonus.key) {
+                        <div class="bonus" [class.good]="bonus.tone === 'good'" [class.bad]="bonus.tone === 'bad'">
+                            <span>{{ bonus.key | translate }}</span>
+                            @if (bonus.value) {
+                                <span>{{ bonus.value }}</span>
+                            }
+                        </div>
+                    }
+                </div>
+            }
+
+            @if (ammo.length > 1) {
+                <label class="ammo-price-toggle">
+                    <input type="checkbox" [checked]="includeAmmoPrice" (change)="setIncludeAmmoPrice($any($event.target).checked)" />
+                    <span>{{ 'ammo-price-in-shot' | translate }}</span>
+                </label>
+                <div class="weapon-ammo inventory">
+                    @for (round of ammo; track round.uniqueName) {
+                        <div tooltip [component]="itemTooltip" [componentData]="{ item: round }"
+                            class="inventory-item hoc"
+                            [class.selected]="selectedAmmoName === round.uniqueName"
+                            [style.--item-w]="round.width"
+                            [style.--item-h]="round.height"
+                            [style.--grid-x]="round.gridX"
+                            [style.--grid-y]="round.gridY"
+                            (click)="selectAmmo(round)">
+                            <div class="item-additional-info">
+                                <div class="inventory-item-count">{{ ammoRoundPrice(round) }}</div>
+                            </div>
+                            <div class="inventory-item-image hoc"></div>
+                        </div>
+                    }
+                </div>
+            }
+
+            @if (showCharts) {
+                @if (showFlatnessChart) {
+                <div class="ballistic-chart">
+                    <div class="chart-title">
+                        <i class="cop ui_wp_prop_nastilnost upgrade-property-icon"></i>
+                        {{ 'hoc-stat-flatness' | translate }}
+                    </div>
+                    <div class="chart-frame">
+                        <canvas #flatnessCanvas></canvas>
+                    </div>
+                </div>
+                }
+                <div class="ballistic-chart">
+                    <div class="chart-title">
+                        <i class="cop ui_wp_prop_damage upgrade-property-icon"></i>
+                        {{ 'hoc-stat-damage' | translate }}
+                    </div>
+                    <div class="chart-frame">
+                        <canvas #damageCanvas></canvas>
+                    </div>
+                </div>
+            }
+        }
+    </div>
+
+    <div class="column items custom-scroll">
+        <div class="filters">
+            <button type="button" [class.active]="category === 'weapon'" (click)="setCategory('weapon')">{{ 'hoc-weapons' | translate }}</button>
+            <button type="button" [class.active]="category === 'armor'" (click)="setCategory('armor')">{{ 'hoc-armor' | translate }}</button>
+        </div>
+        <div class="inventory inventory-columns">
+            @for (item of visibleItems; track item.uniqueName) {
+                <div tooltip [component]="itemTooltip" [componentData]="{ item: item }"
+                    class="inventory-item hoc"
+                    [class.selected]="selected?.uniqueName === item.uniqueName"
+                    [style.--item-w]="item.width"
+                    [style.--item-h]="item.height"
+                    [style.--grid-x]="item.gridX"
+                    [style.--grid-y]="item.gridY"
+                    (click)="selectItem(item)">
+                    <div class="inventory-item-image hoc"></div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<ng-template #upgradeNode let-node="node">
+    <!--{{node.uniqeName}}-->
+    <div class="upgrade-node"
+        [class.installed]="node.installed"
+        [class.locked]="node.locked"
+        [class.blocked]="node.blocked"
+        [class.modification]="node.modification"
+        [class.line-top]="node.line === 'top'"
+        [class.line-down]="node.line === 'down'"
+        [class.line-middle]="node.line === 'middle'"
+        [class.line-both]="node.line === 'both'"
+        tooltip [component]="upgradeTooltip" [componentData]="{ node: node }"
+        (click)="selectUpgrade(node)">
+        <div class="state-bar"></div>
+        <span class="upgrade-picture" [ngStyle]="spriteStyle(node.image, 96)"></span>
+        @if (node.icon) {
+            <span class="effect-badge" [ngStyle]="spriteStyle(node.icon, 22)"></span>
+        }
+    </div>
+</ng-template>

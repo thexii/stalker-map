@@ -45,6 +45,8 @@ import { HocRegion } from '../../../models/hoc/region.model';
 import { HOC_LAYER_CONTROL_ICONS } from '../../../models/hoc/layer-control-icons';
 import { refreshCanvasMarkerSize } from '../../../leaflet/canvas-markers';
 import { hocAssetUrl } from '../../../utils/asset-url';
+import { HocUpgradesService } from '../../../services/hoc-upgrades.service';
+import { HocMechanicComponent } from '../hoc-mechanic/hoc-mechanic.component';
 
 @Component({
     selector: 'app-map-hoc',
@@ -82,6 +84,8 @@ export class MapHocComponent {
     private searchComponentRef?: ComponentRef<MapSearchComponent>;
     private gameSettingsControl?: L.Control;
     private gameSettingsComponentRef?: ComponentRef<GameSettingsControlComponent>;
+    private upgradesControl?: L.Control;
+    private upgradesRequest: Promise<void> | null = null;
     protected overlaysListTop: string = 'layers-control';
     private layerContoller?: StalkerCustomLayersControl;
 
@@ -100,7 +104,8 @@ export class MapHocComponent {
         protected seo: SeoService,
         protected mapService: MapService,
         private shareLinks: ShareLinkService,
-        private ngZone: NgZone
+        private ngZone: NgZone,
+        private upgradesService: HocUpgradesService,
     ) { }
     
     private ngOnDestroy(): void {
@@ -575,6 +580,7 @@ export class MapHocComponent {
 
             this.createSearchController();
             this.createGameSettingsControl();
+            this.createUpgradesControl();
         });
 
         let layersToControl = layersToLayerController.map((x: any) => [
@@ -608,6 +614,7 @@ export class MapHocComponent {
         ruler?.addTo(this.map);
         this.createSearchController();
         this.createGameSettingsControl();
+        this.createUpgradesControl();
 
         this.mapService.createCarousel(this.overlaysListTop);
 
@@ -709,6 +716,75 @@ export class MapHocComponent {
 
         this.gameSettingsControl = new SettingsControl();
         this.gameSettingsControl.addTo(this.map);
+    }
+
+    private createUpgradesControl(): void {
+        this.upgradesControl?.remove();
+        this.upgradesControl = undefined;
+
+        const mapComponent = this;
+        const UpgradesControl = L.Control.extend({
+            options: {
+                position: 'topright',
+            },
+
+            onAdd: function () {
+                const container = L.DomUtil.create('div', 'leaflet-bar leaflet-control hoc-upgrades-control');
+                const link = L.DomUtil.create('a', 'hoc-upgrades-open', container);
+                link.href = '#';
+                link.title = mapComponent.translate.instant('hoc-upgrades');
+                link.setAttribute('role', 'button');
+                L.DomEvent.disableClickPropagation(container);
+                L.DomEvent.disableScrollPropagation(container);
+                L.DomEvent.on(link, 'click', (event: Event) => {
+                    L.DomEvent.preventDefault(event);
+                    mapComponent.ngZone.run(() => mapComponent.openUpgrades());
+                });
+                return container;
+            },
+        });
+
+        this.upgradesControl = new UpgradesControl();
+        this.upgradesControl.addTo(this.map);
+    }
+
+    public openUpgrades(): void {
+        if (this.upgradesRequest) {
+            return;
+        }
+
+        this.upgradesRequest = this.openUpgradesAsync().finally(() => {
+            this.upgradesRequest = null;
+        });
+    }
+
+    private async openUpgradesAsync(): Promise<void> {
+        let catalog;
+        try {
+            catalog = await this.upgradesService.load();
+        } catch (error) {
+            console.error(error);
+            return;
+        }
+
+        if (this.bottomSheet?.isVisible) {
+            this.bottomSheet.closeSheet();
+        }
+
+        this.mapService.closeAllPopups();
+        this.mapService.openContentAt(
+            this.map,
+            this.map.getCenter(),
+            this.container,
+            this.bottomSheet,
+            (container) => {
+                const componentRef = container.createComponent(HocMechanicComponent);
+                componentRef.instance.items = this.items ?? [];
+                componentRef.instance.catalog = catalog;
+                componentRef.instance.activate();
+                return componentRef;
+            },
+        );
     }
 
     private sidValues(entity: { sid?: string } | null | undefined): string[] {
@@ -2856,21 +2932,15 @@ export class MapHocComponent {
     }
 
     private async loadItems(): Promise<void> {
-        await fetch(hocAssetUrl(`/assets/data/${this.game}/items.json`)).then((response) => {
-            if (response.ok) {
-                response.json().then((items: Item[]) => {
-                    if (items) {
-                        this.items = items;
+        const response = await fetch(hocAssetUrl(`/assets/data/${this.game}/items.json`));
+        if (!response.ok) {
+            return;
+        }
 
-                        const uniqueTypes: string[] = Array.from(
-                            new Set(
-                                items.map(item => item.category)
-                            )
-                        );
-                    }
-                });
-            }
-        });
+        const items: Item[] = await response.json();
+        if (items) {
+            this.items = items;
+        }
     }
 
     private addLayerToMap(layer: any, name: any, ableToSearch: boolean = false) {

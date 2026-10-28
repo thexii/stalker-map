@@ -24,6 +24,9 @@ export class Item {
     public invisibleInPlayerInventory: boolean;
     public destroyOnPickup: boolean;
 
+    /** HOC weapons and armor: upgrade uniqueNames from upgrades.json. */
+    public upgradePrototypeSIDs?: string[];
+
     // client-side metadata used by the compare feature
     public guid: string;
     public game: string;

@@ -115,3 +115,14 @@
 .leaflet-control-layers-subfilter input:disabled {
   opacity: 0.45;
 }
+
+a.hoc-upgrades-open {
+  display: block;
+  width: 30px;
+  height: 30px;
+  background-color: #090a0a;
+  background-image: url(/assets/images/items/upgrade.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+}

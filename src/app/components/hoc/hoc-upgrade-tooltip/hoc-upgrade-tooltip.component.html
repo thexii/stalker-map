@@ -1,0 +1,36 @@
+@if (node) {
+    <div class="upgrade-title">{{ node.name | translate }}</div>
+
+    @if (node.installed) {
+        <div class="status installed">{{ 'hoc-installed' | translate }}</div>
+    } @else if (node.locked) {
+        <div class="status locked">{{ 'hoc-needs-previous' | translate }}</div>
+    } @else if (node.blocked) {
+        <div class="status locked">{{ 'hoc-blocked-branch' | translate }}</div>
+    } @else {
+        <div class="status">{{ 'hoc-upgrade-cost' | translate }}: {{ node.cost }}</div>
+    }
+
+    @if (node.modification) {
+        <div class="status">{{ 'hoc-modification' | translate }}</div>
+    }
+
+    @if (node.repair > 0) {
+        <div class="status">{{ 'hoc-repair-price' | translate }}: +{{ repairPercent }}%</div>
+    }
+
+    <div class="upgrade-description">{{ node.description | translate }}</div>
+
+    @if (node.effects.length > 0) {
+        <div class="effects">
+            @for (effect of node.effects; track effect.label) {
+                <div class="effect" [class.good]="effect.tone === 'good'" [class.bad]="effect.tone === 'bad'">
+                    <span>{{ effect.label | translate }}</span>
+                    @if (effect.value) {
+                        <span>{{ effect.value }}</span>
+                    }
+                </div>
+            }
+        </div>
+    }
+}

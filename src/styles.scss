@@ -376,7 +376,7 @@ input[type=checkbox]+label:before {
   opacity: 1;
 }
 
-app-item-tooltip, app-upgrade-tooltip {
+app-item-tooltip, app-upgrade-tooltip, app-hoc-upgrade-tooltip {
   position: absolute;
   display: block;
   padding: 1rem;

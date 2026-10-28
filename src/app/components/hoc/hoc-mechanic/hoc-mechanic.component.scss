@@ -1,0 +1,310 @@
+:host {
+    display: block;
+    box-sizing: border-box;
+    width: 1020px;
+    max-width: 100%;
+    color: #fff;
+    container-type: inline-size;
+}
+
+.hoc-mechanic {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    min-width: 0;
+    max-height: calc(100vh - 220px);
+}
+
+.column {
+    min-width: 0;
+    min-height: 0;
+    max-height: calc(100vh - 220px);
+    overflow: auto;
+}
+
+.tree {
+    flex: 1 1 auto;
+}
+
+.stats {
+    flex: 0 0 280px;
+    width: 280px;
+}
+
+.chart-title {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.75rem;
+}
+
+.chart-title .upgrade-property-icon {
+    display: block;
+}
+
+.chart-frame {
+    position: relative;
+    height: 180px;
+}
+
+.stats table,
+.stats tbody {
+    display: block;
+    width: 100%;
+}
+
+.stats ::ng-deep tr.stat-with-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 0.5rem;
+    align-items: baseline;
+    margin-bottom: 0.35rem;
+}
+
+.stats ::ng-deep .title-column,
+.stats ::ng-deep .bar-column {
+    display: flex;
+    width: auto;
+    white-space: normal;
+}
+
+.stats ::ng-deep .title-with-bar {
+    min-width: 0;
+}
+
+.selected-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 0;
+    margin-bottom: 1rem;
+
+    .inventory-item {
+        --inventory-cell-size: 44px;
+        flex: 0 0 auto;
+    }
+
+    .selected-name {
+        margin-bottom: 0;
+    }
+}
+
+.selected-name {
+    min-width: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+}
+
+.part {
+    margin-bottom: 1.25rem;
+}
+
+.part-name {
+    margin-bottom: 0.4rem;
+    color: #c8c8c8;
+}
+
+.up-grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), max-content);
+    column-gap: 23px;
+    row-gap: 8px;
+    padding-left: 28px;
+}
+
+.part-grid {
+    align-items: center;
+    width: max-content;
+}
+
+.modifications {
+    margin-top: 8px;
+    padding-left: 28px;
+}
+
+.upgrade-node {
+    display: flex;
+    position: relative;
+    border: 1px solid #463A19;
+}
+
+.upgrade-node.locked, .upgrade-node.blocked {
+    border: 1px solid #30302E;
+
+    .state-bar {
+        background: #747976;
+    }
+
+    .upgrade-picture {
+        filter: brightness(0.6);
+    }
+}
+
+.upgrade-node.installed {
+    border: 1px solid #414C2F;
+
+    .state-bar {
+        background: #8EB769;
+    }
+}
+
+.state-bar {
+    position: absolute;
+    width: 5px;
+    background: #9E882D;
+    pointer-events: none;
+    top: 0;
+    bottom: 0;
+    opacity: 0.7;
+}
+
+.slot {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+}
+
+.slot.top {
+    grid-row: 1;
+}
+
+.slot.down {
+    grid-row: 2;
+}
+
+.slot.center {
+    grid-row: 1;
+}
+
+.two-rows .slot.center {
+    grid-row: 1 / span 2;
+}
+
+.fork {
+    grid-row: 1 / span 2;
+    align-self: stretch;
+    width: 0;
+    pointer-events: none;
+    position: relative;
+}
+
+.fork::before {
+    content: '';
+    position: absolute;
+    left: -28px;
+    top: 18px;
+    bottom: 18px;
+    width: 2px;
+    background: #8d8d8d;
+}
+
+.upgrade-picture {
+    display: block;
+}
+
+.effect-badge {
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    pointer-events: none;
+    background-color: rgba(9, 10, 10, 0.72);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65);
+}
+
+.mod-mark {
+    position: absolute;
+    right: 2px;
+    bottom: 2px;
+    width: 8px;
+    height: 8px;
+    background: #f5c45a;
+    pointer-events: none;
+}
+
+.filters {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+app-item-property-number {
+    display: contents;
+}
+
+.bonuses {
+    margin-top: 0.75rem;
+}
+
+.bonus {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 0.3rem;
+}
+
+.good {
+    color: #3dff7a;
+}
+
+.bad {
+    color: #ff6b6b;
+}
+
+.ammo-price-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.weapon-ammo.inventory {
+    --inventory-cell-size: 52px;
+    max-height: none;
+    width: fit-content;
+    min-width: 0;
+    margin-top: 0.5rem;
+    grid-template-columns: repeat(4, var(--inventory-cell-size));
+}
+
+.items {
+    --inventory-cell-size: 50px;
+    flex: 0 0 auto;
+}
+
+.inventory-item {
+    cursor: pointer;
+}
+
+.inventory-item.selected {
+    outline: 1px solid #fff;
+    outline-offset: -1px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.items .inventory {
+    --inventory-columns: 6;
+    max-height: calc(var(--wrapper-height, 80vh) - 3rem);
+    overflow: auto;
+}
+
+@container (max-width: 860px) {
+    .hoc-mechanic {
+        flex-direction: column;
+    }
+
+    .items {
+        order: -1;
+    }
+
+    .column {
+        width: 100%;
+        max-height: 42vh;
+    }
+
+    .stats {
+        flex-basis: auto;
+        width: 100%;
+    }
+}
