@@ -18,6 +18,7 @@ export class MapHoc {
   public traders: TraderHoc[];
   public tradeItemGenerators: TradeItemGenerator[];
   public guides: Guide[];
+  public mechanics: MechanicHoc[];
   public zones: ShapeCollection[];
   public locations: { [id: string]: string };
 
@@ -215,6 +216,13 @@ export class GuidePath {
 
 export class Guide extends Npc {
     public guidePaths: GuidePath[];
+}
+
+export class MechanicHoc extends Npc {
+    public uniqueName: string;
+    public type: string;
+    public itemConditionThreshold: number;
+    public upgrades: string[];
 }
 
 export class Condition {

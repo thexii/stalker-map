@@ -20,18 +20,14 @@ import {
 } from '../models/hoc/upgrades';
 
 /**
- * A full repair costs the gun's price divided by this.
- * 30 shots from an AKM-74U (1650 HP, 0.92 per shot, price 6000) come out to 59 coupons.
+ * Repair from a given condition:
+ * stock price × this × (1 − condition) × (1 + sum of installed upgrade shares).
+ * An upgrade's share is its price times repairCostModifier (usually 0.2, a fifth of
+ * what the technician charges) divided by the gun's stock price. It is not 20% of the bill.
  */
-const REPAIR_PRICE_DIVISOR = 1.7;
+const REPAIR_PRICE_FACTOR = 0.7;
 
-/**
- * Share of an installed upgrade's price added to the gun's price before repair.
- * Every upgrade stores repairCostModifier 0.2. That is 20% of the price a technician
- * actually charges, not 20% of the whole repair bill. Harpy charges baseCost × 1.25,
- * so 0.2 × her price is a quarter of baseCost.
- * AK-74, 60 shots: 216, then 217, 221 and 228 after stock upgrades priced 250, 700 and 1300.
- */
+/** Technician price is baseCost × 1.25, and repairCostModifier 0.2 of that is a quarter of baseCost. */
 const UPGRADE_REPAIR_PRICE_SHARE = 0.25;
 
 const WEAPON_STAT_EFFECTS = new Set([
@@ -276,9 +272,23 @@ export function upgradeCost(ids: string[], installed: ReadonlySet<string>, catal
     return cost;
 }
 
-/** Coupons added to the gun's price: a quarter of each installed upgrade that affects repair. */
-export function repairPriceAdded(ids: string[], installed: ReadonlySet<string>, catalog: HocUpgradeCatalog): number {
-    let added = 0;
+/** Fraction of the stock price that one upgrade adds to the repair bill. */
+export function upgradeRepairShare(upgrade: HocUpgrade, stockPrice: number): number {
+    if (stockPrice <= 0 || !upgrade.repairCostModifier) {
+        return 0;
+    }
+
+    return (upgrade.baseCost ?? 0) * UPGRADE_REPAIR_PRICE_SHARE / stockPrice;
+}
+
+/** Sum of upgradeRepairShare for the installed upgrades. */
+export function repairModifierSum(
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+    stockPrice: number,
+): number {
+    let sum = 0;
 
     for (const id of ids) {
         if (!installed.has(id)) {
@@ -286,14 +296,18 @@ export function repairPriceAdded(ids: string[], installed: ReadonlySet<string>, 
         }
 
         const upgrade = catalog.upgrades.get(id);
-        if (!upgrade?.repairCostModifier) {
-            continue;
+        if (upgrade) {
+            sum += upgradeRepairShare(upgrade, stockPrice);
         }
-
-        added += (upgrade.baseCost ?? 0) * UPGRADE_REPAIR_PRICE_SHARE;
     }
 
-    return added;
+    return sum;
+}
+
+/** Coupons to restore a gun. Condition 1 is pristine, 0 is broken. */
+export function repairPrice(stockPrice: number, condition: number, modifierSum = 0): number {
+    const missing = Math.min(1, Math.max(0, 1 - condition));
+    return stockPrice * REPAIR_PRICE_FACTOR * missing * (1 + modifierSum);
 }
 
 export function simulateWeapon(
@@ -369,7 +383,8 @@ export function simulateWeapon(
     const shotsPerSecond = magazine > 0 ? Math.min(rpm / 60, magazine) : rpm / 60;
     const durabilityDamage = num(weapon.durabilityDamagePerShot) * durabilityFactor;
     const pool = num(weapon.maxDurability) * poolFactor;
-    const repairPrice = price + repairPriceAdded(ids, installed, catalog);
+    const wearPerShot = pool > 0 ? durabilityDamage / pool : 0;
+    const fullRepair = repairPrice(price, 0, repairModifierSum(ids, installed, catalog, price));
     const resolvedAmmo = ammo.map((entry) => resolveAmmo(entry, speedFactor));
     const selected = resolvedAmmo.find((entry) => entry.itemName === selectedAmmoItem) ?? resolvedAmmo[0];
     const damage = num(weapon.baseDamage) * damageFactor * (selected?.damageModifier ?? 1);
@@ -395,7 +410,7 @@ export function simulateWeapon(
         tacticalReload: round(num(weapon.tacticalReload, 1), 2),
         fullReload: round(num(weapon.fullReload, 1), 2),
         bleeding: round(num(weapon.chanceBleedingPerShot), 1),
-        repairPerShot: pool > 0 ? round(durabilityDamage / pool * repairPrice / REPAIR_PRICE_DIVISOR, 2) : 0,
+        repairPerShot: round(fullRepair * wearPerShot, 2),
         ammo: resolvedAmmo,
     };
 }
@@ -461,16 +476,34 @@ function buildPart(
     };
 }
 
-/** A lone upgrade in front of a Top+Down fork sits between the two rows. */
+/** A lone upgrade sits between the rows when it leads into a fork, or when either side of the previous fork unlocks it. */
 function branchSlot(upgrade: HocUpgrade, index: number, byColumn: Map<number, HocUpgrade[]>): HocUpgradeSlot {
     const column = byColumn.get(index) ?? [];
     if (column.length !== 1) {
         return slotOf(upgrade);
     }
 
-    const next = byColumn.get(index + 1) ?? [];
-    const splits = next.some((item) => slotOf(item) === 'top') && next.some((item) => slotOf(item) === 'down');
-    return splits ? 'center' : slotOf(upgrade);
+    if (isFork(byColumn.get(index + 1)) || joinsFork(upgrade, byColumn.get(index - 1))) {
+        return 'center';
+    }
+
+    return slotOf(upgrade);
+}
+
+function isFork(column: HocUpgrade[] | undefined): boolean {
+    return !!column && column.some((item) => slotOf(item) === 'top') && column.some((item) => slotOf(item) === 'down');
+}
+
+/** Parents listed together mean any of them. Both sides of the fork count as one choice. */
+function joinsFork(upgrade: HocUpgrade, previous: HocUpgrade[] | undefined): boolean {
+    if (!isFork(previous)) {
+        return false;
+    }
+
+    const required = new Set(upgrade.requiredUpgradePrototypeSIDs ?? []);
+    const needsTop = previous!.some((item) => slotOf(item) === 'top' && required.has(item.uniqueName));
+    const needsDown = previous!.some((item) => slotOf(item) === 'down' && required.has(item.uniqueName));
+    return needsTop && needsDown;
 }
 
 function toNode(
@@ -500,7 +533,7 @@ function toNode(
         line: lineOf(upgrade.connectionLines),
         modification: upgrade.isModification === true,
         cost: upgrade.baseCost ?? 0,
-        repair: price > 0 && upgrade.repairCostModifier ? (upgrade.baseCost ?? 0) * UPGRADE_REPAIR_PRICE_SHARE / price : 0,
+        repair: upgradeRepairShare(upgrade, price),
     };
 }
 

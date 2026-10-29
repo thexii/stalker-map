@@ -21,6 +21,10 @@
       "isShowByDefault": true
     },
     {
+      "uniqueName": "mechanics",
+      "isShowByDefault": true
+    },
+    {
       "uniqueName": "stalker-respawn",
       "isShowByDefault": true
     },

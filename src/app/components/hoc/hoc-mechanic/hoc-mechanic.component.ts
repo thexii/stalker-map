@@ -1,10 +1,11 @@
 import { AfterViewInit, Component, ElementRef, Input, OnDestroy, ViewChild } from '@angular/core';
+import { Subscription } from 'rxjs';
 import { NgStyle, NgTemplateOutlet } from '@angular/common';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import Chart from 'chart.js/auto';
 import { Item } from '../../../models/item.model';
 import { HocSprite, HocUpgradeNodeView, HocUpgradePartView, HocBonusView, HocWeaponNumbers } from '../../../models/hoc/upgrades';
-import { HocUpgradeCatalog, armorBonuses, armorSlots, armorWeight, buildUpgradeTree, itemHasUpgrades, repairPriceAdded, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
+import { HocUpgradeCatalog, armorBonuses, armorSlots, armorWeight, buildUpgradeTree, repairModifierSum, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
 import { TooltipDirective } from '../../tooltips/tooltip.directive';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { HocUpgradeTooltipComponent } from '../hoc-upgrade-tooltip/hoc-upgrade-tooltip.component';
@@ -32,11 +33,17 @@ interface StatRow {
 export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     @Input() items: Item[] = [];
     @Input() catalog: HocUpgradeCatalog | null = null;
+    /** Upgrade ids this technician can install. Null means every upgrade. */
+    @Input() offeredUpgradeIds: string[] | null = null;
+    @Input() mechanicName: string | null = null;
+
+    public readonly BaseRepairCostModifier: number = 0.7;
 
     protected readonly upgradeTooltip = HocUpgradeTooltipComponent;
     protected readonly itemTooltip = ItemTooltipComponent;
 
     protected category: WorkshopCategory = 'weapon';
+    protected itemQuery = '';
     protected upgradeable: Item[] = [];
     protected visibleItems: Item[] = [];
     protected selected: Item | null = null;
@@ -48,6 +55,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     protected selectedAmmoName: string | null = null;
     protected includeAmmoPrice = false;
     protected upgradePrice = 0;
+    /** Sum of installed upgrade shares, in percent. */
     protected repairPercent = 0;
     protected showCharts = false;
     protected showFlatnessChart = false;
@@ -56,13 +64,17 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     @ViewChild('damageCanvas') private damageCanvas?: ElementRef<HTMLCanvasElement>;
 
     private installed = new Set<string>();
+    private offered: Set<string> | null = null;
     private readonly ammoPriceSettingKey = 'hoc-include-ammo-price-in-shot';
     private baseCurve: HocWeaponNumbers | null = null;
     private upgradedCurve: HocWeaponNumbers | null = null;
     private flatnessChart?: Chart;
     private damageChart?: Chart;
+    private readonly langChange: Subscription;
 
-    constructor(private readonly translate: TranslateService) {}
+    constructor(private readonly translate: TranslateService) {
+        this.langChange = this.translate.onLangChange.subscribe(() => this.refreshVisible());
+    }
 
     ngOnInit(): void {
         this.activate();
@@ -73,6 +85,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     }
 
     ngOnDestroy(): void {
+        this.langChange.unsubscribe();
         this.flatnessChart?.destroy();
         this.damageChart?.destroy();
     }
@@ -80,6 +93,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     /** Called after inputs are assigned, in case creation already ran change detection. */
     public activate(): void {
         this.includeAmmoPrice = localStorage.getItem(this.ammoPriceSettingKey) === 'true';
+        this.offered = this.offeredUpgradeIds ? new Set(this.offeredUpgradeIds) : null;
         this.refreshItems();
         if (!this.selected && this.visibleItems[0]) {
             this.selectItem(this.visibleItems[0]);
@@ -111,7 +125,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         this.selected = item;
         this.installed.clear();
         this.selectedAmmoName = null;
-        this.selectedIds = this.catalog ? upgradeIdsForItem(item, this.catalog) : [];
+        this.selectedIds = this.idsFor(item);
         this.rebuild();
     }
 
@@ -133,6 +147,11 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         this.includeAmmoPrice = value;
         localStorage.setItem(this.ammoPriceSettingKey, String(value));
         this.rebuild();
+    }
+
+    protected setItemQuery(value: string): void {
+        this.itemQuery = value;
+        this.refreshVisible();
     }
 
     protected spriteStyle(sprite: HocSprite | null, displayWidth: number): Record<string, string> | null {
@@ -172,17 +191,64 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         }
 
         this.upgradeable = this.items
-            .filter((item) => itemHasUpgrades(item, this.catalog!))
+            .filter((item) => this.idsFor(item).length > 0)
             .sort((left, right) => {
                 const width = right.width - left.width;
                 return width !== 0 ? width : right.area - left.area;
             });
+        this.ensureCategoryHasItems();
         this.refreshVisible();
+    }
+
+    protected get mechanicLabelKey(): string | null {
+        if (!this.mechanicName || this.mechanicName === 'sid_character_') {
+            return null;
+        }
+
+        return this.mechanicName;
+    }
+
+    private idsFor(item: Item): string[] {
+        if (!this.catalog) {
+            return [];
+        }
+
+        const ids = upgradeIdsForItem(item, this.catalog);
+        if (!this.offered) {
+            return ids;
+        }
+
+        return ids.filter((id) => this.offered!.has(id));
+    }
+
+    private ensureCategoryHasItems(): void {
+        const current = this.category === 'weapon' ? 'EItemType::Weapon' : 'EItemType::Armor';
+        if (this.upgradeable.some((item) => item.category === current)) {
+            return;
+        }
+
+        if (this.upgradeable.some((item) => item.category === 'EItemType::Weapon')) {
+            this.category = 'weapon';
+        } else if (this.upgradeable.some((item) => item.category === 'EItemType::Armor')) {
+            this.category = 'armor';
+        }
     }
 
     private refreshVisible(): void {
         const category = this.category === 'weapon' ? 'EItemType::Weapon' : 'EItemType::Armor';
-        this.visibleItems = this.upgradeable.filter((item) => item.category === category);
+        const query = this.itemQuery.trim().toLowerCase();
+        this.visibleItems = this.upgradeable.filter((item) => {
+            if (item.category !== category) {
+                return false;
+            }
+
+            if (!query) {
+                return true;
+            }
+
+            const name = String(this.translate.instant(item.localeName)).toLowerCase();
+            return name.includes(query) || item.uniqueName.toLowerCase().includes(query);
+        });
     }
 
     private rebuild(): void {
@@ -205,11 +271,12 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         const ids = this.selectedIds;
         this.tree = buildUpgradeTree(ids, this.installed, this.catalog, this.selected.price);
         this.upgradePrice = upgradeCost(ids, this.installed, this.catalog);
-        const added = repairPriceAdded(ids, this.installed, this.catalog);
-        this.repairPercent = this.selected.price > 0 ? Math.round(added / this.selected.price * 100) : 0;
 
         const weapon = this.catalog.weapons.get(this.selected.uniqueName);
         if (weapon) {
+            const modifierSum = repairModifierSum(ids, this.installed, this.catalog, this.selected.price);
+            const percent = modifierSum * 100;
+            this.repairPercent = percent >= 10 ? Math.round(percent) : Math.round(percent * 10) / 10;
             this.rebuildWeapon(weapon, ids);
             this.queueCharts();
             return;

@@ -70,6 +70,10 @@ export const HOC_LAYER_CONTROL_ICONS: Record<string, HocLayerControlIcon> = {
         iconUrl: '/assets/images/s2/Markers/Texture_Guide_NotActive_General_Shadow.png',
         scale: 2,
     },
+    mechanics: {
+        iconUrl: '/assets/images/s2/Markers/Texture_Mechanical_NotActive_General_Shadow.png',
+        scale: 2,
+    },
     'sub-location': {
         iconUrl: '/assets/images/s2/Markers/T_LocationOrigin_NotActive_Shadow.png',
         scale: 2,

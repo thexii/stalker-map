@@ -14,7 +14,7 @@
 
             @for (part of tree; track part.part) {
                 <section class="part">
-                    <div class="part-name">{{ 'hoc-part-' + part.part | translate }}</div>
+                    <div class="part-name"><span>{{ 'hoc-part-' + part.part | translate }}</span></div>
                     @if (part.columns.length) {
                         <div class="part-grid up-grid" [class.two-rows]="part.hasDown" [style.--cols]="part.columns.length">
                             @for (column of part.columns; track column.index) {
@@ -45,6 +45,7 @@
                         </div>
                     }
                     @if (part.modifications.length) {
+                        <div class="modules-label">{{ 'hoc-modules' | translate }}</div>
                         <div class="up-grid modifications" [style.--cols]="part.modifications.length > 3 ? 3 : part.modifications.length">
                             @for (node of part.modifications; track node.id) {
                                 <ng-container *ngTemplateOutlet="upgradeNode; context: { node: node }"></ng-container>
@@ -159,10 +160,23 @@
     </div>
 
     <div class="column items custom-scroll">
+        @if (mechanicLabelKey) {
+            <div class="mechanic-title">{{ mechanicLabelKey | translate }}</div>
+        }
         <div class="filters">
             <button type="button" [class.active]="category === 'weapon'" (click)="setCategory('weapon')">{{ 'hoc-weapons' | translate }}</button>
             <button type="button" [class.active]="category === 'armor'" (click)="setCategory('armor')">{{ 'hoc-armor' | translate }}</button>
         </div>
+        <label class="item-search">
+            <input
+                type="search"
+                [value]="itemQuery"
+                (input)="setItemQuery($any($event.target).value)"
+                [placeholder]="'search' | translate"
+                autocomplete="off"
+                spellcheck="false"
+            />
+        </label>
         <div class="inventory inventory-columns">
             @for (item of visibleItems; track item.uniqueName) {
                 <div tooltip [component]="itemTooltip" [componentData]="{ item: item }"

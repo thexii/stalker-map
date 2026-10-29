@@ -358,6 +358,7 @@
     "hoc-needs-previous": "Нужно предыдущее улучшение",
     "hoc-blocked-branch": "Закрыто другой веткой",
     "hoc-modification": "Модификация",
+    "hoc-modules": "Модули",
     "weapon_velocity": "Скорость пули",
     "weapon_armorPiercing": "Бронебойность",
     "weapon_reductionWeight": "Вес",

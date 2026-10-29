@@ -14,7 +14,7 @@ import { SeoService } from '../../../services/seo.service';
 import { ActivatedRoute } from '@angular/router';
 import { getAnalytics, logEvent } from 'firebase/analytics';
 import { HocStashComponent } from '../hoc-stash/hoc-stash.component';
-import { Lair, LairCluster, MapHoc, StashGenerator } from '../../../models/hoc/map-hoc';
+import { Lair, LairCluster, MapHoc, MechanicHoc, StashGenerator } from '../../../models/hoc/map-hoc';
 import { MapConfig } from '../../../models/gamedata/map-config';
 import { Item } from '../../../models/item.model';
 import { HeaderComponent } from '../../header/header.component';
@@ -46,6 +46,7 @@ import { HOC_LAYER_CONTROL_ICONS } from '../../../models/hoc/layer-control-icons
 import { refreshCanvasMarkerSize } from '../../../leaflet/canvas-markers';
 import { hocAssetUrl } from '../../../utils/asset-url';
 import { HocUpgradesService } from '../../../services/hoc-upgrades.service';
+import { HocUpgradeCatalog } from '../../../utils/hoc-upgrades';
 import { HocMechanicComponent } from '../hoc-mechanic/hoc-mechanic.component';
 
 @Component({
@@ -425,6 +426,10 @@ export class MapHocComponent {
             this.addGuides();
         }
 
+        if (this.gamedata.mechanics?.length > 0) {
+            this.addMechanics();
+        }
+
         if (
             this.gamedata.artefactSpawners &&
             this.gamedata.artefactSpawners.length > 0
@@ -748,17 +753,17 @@ export class MapHocComponent {
         this.upgradesControl.addTo(this.map);
     }
 
-    public openUpgrades(): void {
+    public openUpgrades(mechanic?: MechanicHoc, anchor?: any): void {
         if (this.upgradesRequest) {
             return;
         }
 
-        this.upgradesRequest = this.openUpgradesAsync().finally(() => {
+        this.upgradesRequest = this.openUpgradesAsync(mechanic, anchor).finally(() => {
             this.upgradesRequest = null;
         });
     }
 
-    private async openUpgradesAsync(): Promise<void> {
+    private async openUpgradesAsync(mechanic?: MechanicHoc, anchor?: any): Promise<void> {
         let catalog;
         try {
             catalog = await this.upgradesService.load();
@@ -772,19 +777,42 @@ export class MapHocComponent {
         }
 
         this.mapService.closeAllPopups();
+        const makeContent = (container: ViewContainerRef) => this.createUpgradesContent(container, catalog, mechanic);
+
+        if (anchor) {
+            this.mapService.onMarkerClick(
+                anchor,
+                this.map,
+                this.container,
+                this.bottomSheet,
+                makeContent,
+            );
+            return;
+        }
+
         this.mapService.openContentAt(
             this.map,
             this.map.getCenter(),
             this.container,
             this.bottomSheet,
-            (container) => {
-                const componentRef = container.createComponent(HocMechanicComponent);
-                componentRef.instance.items = this.items ?? [];
-                componentRef.instance.catalog = catalog;
-                componentRef.instance.activate();
-                return componentRef;
-            },
+            makeContent,
         );
+    }
+
+    private createUpgradesContent(
+        container: ViewContainerRef,
+        catalog: HocUpgradeCatalog,
+        mechanic?: MechanicHoc,
+    ): ComponentRef<HocMechanicComponent> {
+        const componentRef = container.createComponent(HocMechanicComponent);
+        componentRef.instance.items = this.items ?? [];
+        componentRef.instance.catalog = catalog;
+        if (mechanic) {
+            componentRef.instance.offeredUpgradeIds = mechanic.upgrades ?? [];
+            componentRef.instance.mechanicName = mechanic.name;
+        }
+        componentRef.instance.activate();
+        return componentRef;
     }
 
     private sidValues(entity: { sid?: string } | null | undefined): string[] {
@@ -2702,6 +2730,66 @@ export class MapHocComponent {
 
         if (guiders.length > 0) {
             this.addLayerToMap(L.layerGroup(guiders), 'guides', true);
+        }
+    }
+
+    public addMechanics(): void {
+        const mechanicIcon = {
+            icon: new this.svgIcon({
+                className: 'mark-container stalker-mark-1.5',
+                animate: false,
+                iconUrl: '/assets/images/s2/Markers/Texture_Mechanical_NotActive_General_Shadow.png',
+                iconAnchor: [0, 0],
+                imageFactor: 2,
+            }),
+            keepMapSize: true,
+        };
+
+        const markers: any[] = [];
+        const radius = 5;
+
+        for (const data of this.gamedata.mechanics) {
+            if (data.marker !== 'Technician') {
+                continue;
+            }
+
+            const marker = new this.svgMarker(
+                [data.z, data.x],
+                { renderer: this.canvasRenderer, icon: mechanicIcon, radius },
+            );
+
+            marker.data = data;
+            marker.name = data.name;
+            marker.feature = { properties: {} };
+            this.stampShareMeta(marker, data, 'mechanics');
+
+            if (data.name || data.uniqueName) {
+                this.mapService.setSearchText(
+                    this,
+                    marker.feature.properties,
+                    [data.name],
+                    [data.uniqueName],
+                );
+            } else {
+                marker.feature.properties.search = '';
+            }
+
+            marker.bindTooltip((p: any) => this.createTooltip(p), {
+                sticky: true,
+                className: 's2-tooltip',
+                offset: new Point(0, 50),
+            });
+
+            marker.on('click', (event: any) => {
+                this.ngZone.run(() => this.openUpgrades(event.target.data, event));
+            });
+
+            this.registerDlcMarker(marker, data);
+            markers.push(marker);
+        }
+
+        if (markers.length > 0) {
+            this.addLayerToMap(L.layerGroup(markers), 'mechanics', true);
         }
     }
 

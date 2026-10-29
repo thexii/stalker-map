@@ -377,6 +377,7 @@
     "hoc-needs-previous": "Потрібен попередній апгрейд",
     "hoc-blocked-branch": "Закрито іншою гілкою",
     "hoc-modification": "Модифікація",
+    "hoc-modules": "Модулі",
     "weapon_velocity": "Швидкість кулі",
     "weapon_armorPiercing": "Бронебійність",
     "weapon_reductionWeight": "Вага",

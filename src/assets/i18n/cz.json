@@ -333,6 +333,7 @@
     "hoc-needs-previous": "Requires a previous upgrade",
     "hoc-blocked-branch": "Blocked by another branch",
     "hoc-modification": "Modification",
+    "hoc-modules": "Moduly",
     "weapon_velocity": "Bullet velocity",
     "weapon_armorPiercing": "Armor piercing",
     "weapon_reductionWeight": "Weight",
