@@ -1,6 +1,9 @@
 import { Item } from '../models/item.model';
 import {
     HocAmmo,
+    HocArmorNumbers,
+    HocArmorStats,
+    HocArtifactSlotView,
     HocAtlas,
     HocBonusView,
     HocEffect,
@@ -30,6 +33,9 @@ const REPAIR_PRICE_FACTOR = 0.7;
 /** Technician price is baseCost × 1.25, and repairCostModifier 0.2 of that is a quarter of baseCost. */
 const UPGRADE_REPAIR_PRICE_SHARE = 0.25;
 
+/** Every suit has five artifact cells. Unused ones stay closed. */
+const ARTIFACT_SLOT_COUNT = 5;
+
 const WEAPON_STAT_EFFECTS = new Set([
     'EEffectType::BulletSpeedSlowdown',
     'EEffectType::ArmorPiercing',
@@ -50,23 +56,29 @@ const ARMOR_STAT_EFFECTS = new Set([
     'EEffectType::ArmorItemWeight',
     'EEffectType::WeaponItemWeight',
     'EEffectType::ArtifactSlots',
+    'EEffectType::MaxDurability',
+    'EEffectType::ProtectionStrike',
+    'EEffectType::ProtectionBurn',
+    'EEffectType::ProtectionChemical',
+    'EEffectType::ProtectionShock',
+    'EEffectType::ProtectionRadiation',
+    'EEffectType::ProtectionPSY',
 ]);
+
+const ARMOR_PROTECTION_EFFECTS: Record<string, 'strike' | 'radiation' | 'burn' | 'shock' | 'chemical' | 'psy'> = {
+    'EEffectType::ProtectionStrike': 'strike',
+    'EEffectType::ProtectionRadiation': 'radiation',
+    'EEffectType::ProtectionBurn': 'burn',
+    'EEffectType::ProtectionShock': 'shock',
+    'EEffectType::ProtectionChemical': 'chemical',
+    'EEffectType::ProtectionPSY': 'psy',
+};
 
 const AMMO_SUFFIX: Record<string, string> = {
     Default: 'D',
     ArmorPiercing: 'A',
     Expanding: 'E',
     Supersonic: 'S',
-};
-
-/**
- * Current items.json lists upgradePrototypeSIDs on weapons only.
- * Armor upgrades are in upgrades.json and match the item name, with three exceptions.
- */
-const ARMOR_UPGRADE_PREFIX: Record<string, string> = {
-    Newbee_Neutral_Armor: 'Newbie_Neutral_Armor',
-    SkinJacket_Bandit_Armor: 'Skin_Jacket_Bandit',
-    SEVA_Neutral_Armor: 'Seva_Neutral_Armor',
 };
 
 export interface ParsedEffectValue {
@@ -76,6 +88,7 @@ export interface ParsedEffectValue {
 
 export class HocUpgradeCatalog {
     readonly weapons = new Map<string, HocWeaponStats>();
+    readonly armors = new Map<string, HocArmorStats>();
     readonly upgrades = new Map<string, HocUpgrade>();
     readonly effects = new Map<string, HocEffect>();
 
@@ -89,6 +102,10 @@ export class HocUpgradeCatalog {
 
         for (const weapon of file.weapons ?? []) {
             catalog.weapons.set(weapon.uniqueName, weapon);
+        }
+
+        for (const armor of file.armors ?? []) {
+            catalog.armors.set(armor.uniqueName, armor);
         }
 
         for (const upgrade of file.upgrades ?? []) {
@@ -123,21 +140,11 @@ export function parseEffectValue(raw: string | undefined): ParsedEffectValue | n
 }
 
 export function upgradeIdsForItem(item: Item, catalog: HocUpgradeCatalog): string[] {
-    const listed = (item.upgradePrototypeSIDs ?? []).filter((id) => catalog.upgrades.has(id));
-    if (listed.length > 0) {
-        return listed;
-    }
+    const listed = catalog.weapons.get(item.uniqueName)?.upgradePrototypeSIDs
+        ?? catalog.armors.get(item.uniqueName)?.upgradePrototypeSIDs
+        ?? [];
 
-    const prefix = `${ARMOR_UPGRADE_PREFIX[item.uniqueName] ?? item.uniqueName}_`;
-    const matched: string[] = [];
-
-    for (const upgrade of catalog.upgrades.values()) {
-        if (upgrade.uniqueName.startsWith(prefix)) {
-            matched.push(upgrade.uniqueName);
-        }
-    }
-
-    return matched;
+    return listed.filter((id) => catalog.upgrades.has(id));
 }
 
 export function itemHasUpgrades(item: Item, catalog: HocUpgradeCatalog): boolean {
@@ -241,8 +248,9 @@ export function armorSlots(
     ids: string[],
     installed: ReadonlySet<string>,
     catalog: HocUpgradeCatalog,
+    base = 0,
 ): number {
-    let slots = 0;
+    let slots = base;
 
     for (const effect of installedEffects(ids, installed, catalog)) {
         if (effect.type !== 'EEffectType::ArtifactSlots') {
@@ -256,6 +264,74 @@ export function armorSlots(
     }
 
     return round(slots, 2);
+}
+
+/** Five cells: open for the suit's slot count, thick border where radiation is blocked. */
+export function artifactSlotViews(
+    armor: HocArmorStats,
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): HocArtifactSlotView[] {
+    const openCount = Math.min(
+        ARTIFACT_SLOT_COUNT,
+        Math.max(0, Math.round(armorSlots(ids, installed, catalog, num(armor.artifactSlots)))),
+    );
+    const shielded = new Set<number>();
+    const innate = (armor.effectPrototypeSIDs ?? [])
+        .map((id) => catalog.effects.get(id))
+        .filter((effect): effect is HocEffect => !!effect);
+
+    for (const effect of [...innate, ...installedEffects(ids, installed, catalog)]) {
+        if (effect.type !== 'EEffectType::ArtifactSlotBlock') {
+            continue;
+        }
+
+        const match = /Slot(\d+)$/.exec(effect.uniqueName);
+        const index = match ? Number(match[1]) - 1 : -1;
+        if (index >= 0 && index < ARTIFACT_SLOT_COUNT) {
+            shielded.add(index);
+        }
+    }
+
+    return Array.from({ length: ARTIFACT_SLOT_COUNT }, (_, index) => ({
+        open: index < openCount,
+        shielded: shielded.has(index),
+    }));
+}
+
+/** Base armor numbers with installed upgrade percents applied on top. */
+export function simulateArmor(
+    armor: HocArmorStats,
+    weight: number,
+    ids: string[],
+    installed: ReadonlySet<string>,
+    catalog: HocUpgradeCatalog,
+): HocArmorNumbers {
+    const factors = { strike: 1, radiation: 1, burn: 1, shock: 1, chemical: 1, psy: 1 };
+    let durabilityFactor = 1;
+    const protection = armor.protection ?? {};
+
+    for (const effect of installedEffects(ids, installed, catalog)) {
+        const protectionKey = ARMOR_PROTECTION_EFFECTS[effect.type];
+        if (protectionKey) {
+            factors[protectionKey] *= percentFactor(effect.valueMin);
+        } else if (effect.type === 'EEffectType::MaxDurability') {
+            durabilityFactor *= percentFactor(effect.valueMin);
+        }
+    }
+
+    return {
+        weight: armorWeight(weight, ids, installed, catalog),
+        durability: Math.round(num(armor.maxDurability) * durabilityFactor),
+        slots: armorSlots(ids, installed, catalog, num(armor.artifactSlots)),
+        strike: round(num(protection.strike) * factors.strike, 2),
+        radiation: round(num(protection.radiation) * factors.radiation, 1),
+        burn: round(num(protection.burn) * factors.burn, 1),
+        shock: round(num(protection.shock) * factors.shock, 1),
+        chemical: round(num(protection.chemicalBurn) * factors.chemical, 1),
+        psy: round(num(protection.psy) * factors.psy, 1),
+    };
 }
 
 export function upgradeCost(ids: string[], installed: ReadonlySet<string>, catalog: HocUpgradeCatalog): number {

@@ -44,6 +44,52 @@ export interface HocWeaponStats {
     fireDistanceRecoilMax?: number;
     fireDistanceDispersion?: number;
     ammo?: HocAmmo[];
+    /** Upgrade uniqueNames this weapon can take. */
+    upgradePrototypeSIDs?: string[];
+}
+
+export interface HocArmorProtection {
+    strike?: number;
+    radiation?: number;
+    burn?: number;
+    shock?: number;
+    chemicalBurn?: number;
+    psy?: number;
+    fall?: number;
+}
+
+/** Base armor numbers from upgrades.json armors[]. */
+export interface HocArmorStats {
+    uniqueName: string;
+    slot?: string;
+    artifactSlots?: number;
+    maxDurability?: number;
+    increaseSpeedCoef?: number;
+    noiseCoef?: number;
+    blockHead?: boolean;
+    preventFromLimping?: boolean;
+    protection?: HocArmorProtection;
+    effectPrototypeSIDs?: string[];
+    upgradePrototypeSIDs?: string[];
+}
+
+export interface HocArmorNumbers {
+    weight: number;
+    durability: number;
+    slots: number;
+    strike: number;
+    radiation: number;
+    burn: number;
+    shock: number;
+    chemical: number;
+    psy: number;
+}
+
+/** One cell of the five-slot artifact container. */
+export interface HocArtifactSlotView {
+    open: boolean;
+    /** Lead lining: the slot blocks radiation from the artifact inside. */
+    shielded: boolean;
 }
 
 export interface HocUpgrade {
@@ -87,6 +133,7 @@ export interface HocEffect {
 
 export interface HocUpgradesFile {
     weapons: HocWeaponStats[];
+    armors?: HocArmorStats[];
     upgrades: HocUpgrade[];
     effects: HocEffect[];
     atlases: HocAtlas[];

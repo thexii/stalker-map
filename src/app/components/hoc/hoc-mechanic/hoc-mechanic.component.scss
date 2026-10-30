@@ -72,21 +72,62 @@
     min-width: 0;
 }
 
+.artifact-container {
+    margin: 0.85rem 0 0.65rem;
+
+    table {
+        margin-bottom: 0.45rem;
+    }
+}
+
+.artifact-slots {
+    display: grid;
+    grid-template-columns: repeat(5, 46px);
+    gap: 6px;
+}
+
+.artifact-slot {
+    box-sizing: border-box;
+    height: 46px;
+    border: 1px solid #3a3a3a;
+    background: #0c0c0c;
+}
+
+.artifact-slot.open {
+    border-color: #b5b5b5;
+    background: #1b1b1b;
+}
+
+.artifact-slot.shielded {
+    border: 3px solid #fff;
+}
+
 .selected-head {
+    --real-cell: var(--inventory-cell-size);
+    --max-image-height: min(220px, 24vh);
     display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    min-width: 0;
+    justify-content: center;
+    container-type: inline-size;
     margin-bottom: 1rem;
 
     .inventory-item {
-        --inventory-cell-size: 44px;
-        flex: 0 0 auto;
+        --fit-cell: calc(100cqw / var(--item-w));
+        --height-cell: calc(var(--max-image-height) / var(--item-h));
+        --inventory-cell-size: min(var(--fit-cell), var(--height-cell));
+        width: calc(var(--item-w) * var(--inventory-cell-size));
+        height: calc(var(--item-h) * var(--inventory-cell-size));
     }
 
-    .selected-name {
-        margin-bottom: 0;
+    &.armor .inventory-item {
+        --inventory-cell-size: min(var(--fit-cell), var(--real-cell), var(--height-cell));
     }
+}
+
+.weapon-portrait {
+    display: block;
+    width: 100%;
+    max-height: min(220px, 24vh);
+    object-fit: contain;
 }
 
 .selected-name {

@@ -1,15 +1,21 @@
 <div class="hoc-mechanic">
     <div class="column tree custom-scroll">
         @if (selected) {
-            <div class="selected-head">
-                <div class="inventory-item hoc"
-                    [style.--item-w]="selected.width"
-                    [style.--item-h]="selected.height"
-                    [style.--grid-x]="selected.gridX"
-                    [style.--grid-y]="selected.gridY">
-                    <div class="inventory-item-image hoc"></div>
-                </div>
-                <div class="selected-name">{{ selected.localeName | translate }}</div>
+            <div class="selected-head" [class.armor]="selected.category === 'EItemType::Armor'">
+                @if (weaponPortrait) {
+                    <img class="weapon-portrait"
+                        [src]="weaponPortrait"
+                        [alt]="selected.localeName | translate"
+                        (error)="weaponPortraitBroken = true" />
+                } @else {
+                    <div class="inventory-item hoc"
+                        [style.--item-w]="selected.width"
+                        [style.--item-h]="selected.height"
+                        [style.--grid-x]="selected.gridX"
+                        [style.--grid-y]="selected.gridY">
+                        <div class="inventory-item-image hoc"></div>
+                    </div>
+                }
             </div>
 
             @for (part of tree; track part.part) {
@@ -96,6 +102,33 @@
                     }
                 </tbody>
             </table>
+
+            @if (artifactSlots.length) {
+                <div class="artifact-container">
+                    @if (artifactSlotBase > 0 || artifactSlotValue > 0) {
+                        <table>
+                            <tbody>
+                                <app-item-property-number
+                                    [defaultValue]="artifactSlotBase"
+                                    [value]="artifactSlotValue"
+                                    [iconStyle]="'cop ui_am_prop_artefact'"
+                                    [name]="'hoc-stat-slots' | translate"
+                                    [isPositive]="true">
+                                </app-item-property-number>
+                            </tbody>
+                        </table>
+                    }
+                    <div class="artifact-slots">
+                        @for (slot of artifactSlots; track $index) {
+                            <div class="artifact-slot"
+                                [class.open]="slot.open"
+                                [class.shielded]="slot.shielded"
+                                [attr.title]="slot.shielded ? ('ArtifactProtectionRadiation4' | translate) : null">
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
 
             @if (bonuses.length > 0) {
                 <div class="bonuses">

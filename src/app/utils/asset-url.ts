@@ -20,6 +20,10 @@ export function hocIconUrl(): string {
   return withVersion('/assets/images/items/hoc_icon_equipment.webp', HOC_ICON_VERSION);
 }
 
+export function hocMechanicWeaponUrl(uniqueName: string): string {
+  return withVersion(`/assets/images/mechanic/hoc/weapons/${uniqueName}.webp`, HOC_ICON_VERSION);
+}
+
 export function applyHocIconCacheBust(): void {
   document.documentElement.style.setProperty('--hoc-icon-equipment', `url("${hocIconUrl()}")`);
 }

@@ -4,12 +4,13 @@ import { NgStyle, NgTemplateOutlet } from '@angular/common';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import Chart from 'chart.js/auto';
 import { Item } from '../../../models/item.model';
-import { HocSprite, HocUpgradeNodeView, HocUpgradePartView, HocBonusView, HocWeaponNumbers } from '../../../models/hoc/upgrades';
-import { HocUpgradeCatalog, armorBonuses, armorSlots, armorWeight, buildUpgradeTree, repairModifierSum, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
+import { HocArmorNumbers, HocArtifactSlotView, HocBonusView, HocSprite, HocUpgradeNodeView, HocUpgradePartView, HocWeaponNumbers } from '../../../models/hoc/upgrades';
+import { HocUpgradeCatalog, armorBonuses, artifactSlotViews, buildUpgradeTree, repairModifierSum, simulateArmor, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
 import { TooltipDirective } from '../../tooltips/tooltip.directive';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { HocUpgradeTooltipComponent } from '../hoc-upgrade-tooltip/hoc-upgrade-tooltip.component';
 import { ItemPropertyNumberComponent } from '../../mechanic/item-property-number/item-property-number.component';
+import { hocMechanicWeaponUrl } from '../../../utils/asset-url';
 
 type WorkshopCategory = 'weapon' | 'armor';
 
@@ -50,6 +51,9 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     protected selectedIds: string[] = [];
     protected tree: HocUpgradePartView[] = [];
     protected stats: StatRow[] = [];
+    protected artifactSlots: HocArtifactSlotView[] = [];
+    protected artifactSlotBase = 0;
+    protected artifactSlotValue = 0;
     protected bonuses: HocBonusView[] = [];
     protected ammo: Item[] = [];
     protected selectedAmmoName: string | null = null;
@@ -59,6 +63,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     protected repairPercent = 0;
     protected showCharts = false;
     protected showFlatnessChart = false;
+    protected weaponPortraitBroken = false;
 
     @ViewChild('flatnessCanvas') private flatnessCanvas?: ElementRef<HTMLCanvasElement>;
     @ViewChild('damageCanvas') private damageCanvas?: ElementRef<HTMLCanvasElement>;
@@ -121,7 +126,16 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         this.rebuild();
     }
 
+    protected get weaponPortrait(): string | null {
+        if (this.selected?.category !== 'EItemType::Weapon' || this.weaponPortraitBroken) {
+            return null;
+        }
+
+        return hocMechanicWeaponUrl(this.selected.uniqueName);
+    }
+
     protected selectItem(item: Item): void {
+        this.weaponPortraitBroken = false;
         this.selected = item;
         this.installed.clear();
         this.selectedAmmoName = null;
@@ -254,6 +268,9 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     private rebuild(): void {
         this.tree = [];
         this.stats = [];
+        this.artifactSlots = [];
+        this.artifactSlotBase = 0;
+        this.artifactSlotValue = 0;
         this.bonuses = [];
         this.ammo = [];
         this.upgradePrice = 0;
@@ -271,12 +288,10 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         const ids = this.selectedIds;
         this.tree = buildUpgradeTree(ids, this.installed, this.catalog, this.selected.price);
         this.upgradePrice = upgradeCost(ids, this.installed, this.catalog);
+        this.repairPercent = this.repairPenalty(ids);
 
         const weapon = this.catalog.weapons.get(this.selected.uniqueName);
         if (weapon) {
-            const modifierSum = repairModifierSum(ids, this.installed, this.catalog, this.selected.price);
-            const percent = modifierSum * 100;
-            this.repairPercent = percent >= 10 ? Math.round(percent) : Math.round(percent * 10) / 10;
             this.rebuildWeapon(weapon, ids);
             this.queueCharts();
             return;
@@ -308,19 +323,63 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
         this.showFlatnessChart = base.flatness > 0;
     }
 
+    private repairPenalty(ids: string[]): number {
+        const percent = repairModifierSum(ids, this.installed, this.catalog!, this.selected!.price) * 100;
+        return percent >= 10 ? Math.round(percent) : Math.round(percent * 10) / 10;
+    }
+
     private rebuildArmor(ids: string[]): void {
         const catalog = this.catalog!;
-        const weight = armorWeight(this.selected!.weight, ids, this.installed, catalog);
-        const slots = armorSlots(ids, this.installed, catalog);
-        this.stats = [
-            this.row('hoc-stat-weight', this.selected!.weight, weight, 'cop ui_wp_prop_weight', false, 'hoc-kg'),
-        ];
+        const armor = catalog.armors.get(this.selected!.uniqueName);
+        this.bonuses = armorBonuses(ids, this.installed, catalog);
 
-        if (slots !== 0) {
-            this.stats.push(this.row('hoc-stat-slots', 0, slots, 'cop ui_am_prop_artefact', true));
+        if (!armor) {
+            this.stats = [
+                this.row('hoc-stat-weight', this.selected!.weight, this.selected!.weight, 'cop ui_wp_prop_weight', false, 'hoc-kg'),
+            ];
+            return;
         }
 
-        this.bonuses = armorBonuses(ids, this.installed, catalog);
+        const base = simulateArmor(armor, this.selected!.weight, ids, new Set(), catalog);
+        const upgraded = simulateArmor(armor, this.selected!.weight, ids, this.installed, catalog);
+        this.stats = this.armorRows(base, upgraded);
+        if (armor.slot !== 'EInventoryEquipmentSlot::Head') {
+            this.artifactSlots = artifactSlotViews(armor, ids, this.installed, catalog);
+            this.artifactSlotBase = base.slots;
+            this.artifactSlotValue = upgraded.slots;
+        }
+    }
+
+    private armorRows(base: HocArmorNumbers, upgraded: HocArmorNumbers): StatRow[] {
+        const rows: StatRow[] = [];
+        const protect = (
+            name: string,
+            from: number,
+            to: number,
+            icon: string,
+            unit?: string,
+        ) => {
+            if (from === 0 && to === 0) {
+                return;
+            }
+
+            rows.push(this.row(name, from, to, icon, true, undefined, unit, false));
+        };
+
+        protect('armor_protectionPhysical', base.strike, upgraded.strike, 'cop ui_am_prop_damage');
+        protect('armor_protectionThermal', base.burn, upgraded.burn, 'cop ui_am_prop_thermo', '%');
+        protect('armor_protectionElectrical', base.shock, upgraded.shock, 'cop ui_am_prop_electro', '%');
+        protect('armor_protectionChemical', base.chemical, upgraded.chemical, 'cop ui_am_prop_chem', '%');
+        protect('armor_protectionRadiation', base.radiation, upgraded.radiation, 'cop ui_am_propery_09', '%');
+        protect('armor_protectionPsi', base.psy, upgraded.psy, 'cop ui_am_propery_11', '%');
+
+        if (base.durability !== 0 || upgraded.durability !== 0) {
+            rows.push(this.row('armor_wearing', base.durability, upgraded.durability, 'cop ui_wp_prop_nadezhnost', true));
+        }
+
+        rows.push(this.row('hoc-stat-weight', base.weight, upgraded.weight, 'cop ui_wp_prop_weight', false, 'hoc-kg'));
+
+        return rows;
     }
 
     private weaponRows(base: HocWeaponNumbers & { shotPrice: number }, upgraded: HocWeaponNumbers & { shotPrice: number }): StatRow[] {
