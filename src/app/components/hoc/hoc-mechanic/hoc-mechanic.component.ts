@@ -37,6 +37,10 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     /** Upgrade ids this technician can install. Null means every upgrade. */
     @Input() offeredUpgradeIds: string[] | null = null;
     @Input() mechanicName: string | null = null;
+    /** Copied by the popup SID button. Read from the component instance, not the template. */
+    @Input() sid = '';
+    /** Copied by the popup share button. */
+    @Input() shareUrl = '';
 
     public readonly BaseRepairCostModifier: number = 0.7;
 

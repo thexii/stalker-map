@@ -10,4 +10,6 @@ import { TranslatePipe } from '@ngx-translate/core';
 })
 export class GuideComponent {
     @Input() public guide: Guide;
+    /** Copied by the popup share button. Read from the component instance, not the template. */
+    @Input() public shareUrl = '';
 }
