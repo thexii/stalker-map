@@ -1,5 +1,5 @@
 import { Component, DestroyRef, inject, Input } from '@angular/core';
-import { TradeGenerator, TradeItem, TradeItemGenerator, TraderHoc, TraderPossibleItem } from '../../../models/hoc/map-hoc';
+import { StashGenerator, TradeGenerator, TradeItem, TraderHoc } from '../../../models/hoc/map-hoc';
 import { isHocWeapon, Item } from '../../../models/item.model';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { TooltipDirective } from '../../tooltips/tooltip.directive';
@@ -17,7 +17,7 @@ import { GameSettingsService } from '../../../services/game-settings.service';
 export class TraderComponent {
     @Input() public trader: TraderHoc;
     @Input() public allItems: Item[];
-    @Input() public tradeItemGenerators: TradeItemGenerator[];
+    @Input() public tradeItemGenerators: StashGenerator[] = [];
     @Input() public shareUrl: string = '';
 
     public itemTooltipComponent: any = ItemTooltipComponent;
@@ -158,7 +158,7 @@ export class TraderComponent {
     private unpackGenerators(name: string): TradeItem[] {
         let result: TradeItem[] = [];
         
-        let baseGeneratorConfig = this.tradeItemGenerators.find(x => x.name == name);
+        let baseGeneratorConfig = this.tradeItemGenerators?.find(x => x.name == name);
 
         if (baseGeneratorConfig) {
             for (let generator of baseGeneratorConfig.itemGenerators) {

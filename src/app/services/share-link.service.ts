@@ -5,14 +5,16 @@ import { findLayerMarker, getLayerMarkers, hasLevelChangerProperties } from '../
 
 /** Deep-link query contract used across trilogy and HoC maps. */
 export interface MapDeepLink {
-    /** Game world Z (Leaflet lat). */
-    lat: number;
-    /** Game world X (Leaflet lng). */
-    lng: number;
+    /** Game world Z (Leaflet lat). Omitted when the link is addressed by sid. */
+    lat?: number;
+    /** Game world X (Leaflet lng). Omitted when the link is addressed by sid. */
+    lng?: number;
     /** Layer unique name, e.g. `stash`, `anomaly-zone-no-art`, `rich-stuff`. */
     type: string;
     /** Underground location id when the marker is below ground. */
     underground?: number;
+    /** Stable entity id. Preferred over coordinates when the object has one. */
+    sid?: string;
 }
 
 export interface MapDeepLinkLayers {
@@ -35,12 +37,7 @@ export class ShareLinkService {
      * so sharing never overrides their UI language. SEO still uses `/{lang}/…`.
      */
     public build(game: string, link: MapDeepLink): string {
-        return this.locale.absoluteNeutralMapUrl(game, {
-            lat: link.lat,
-            lng: link.lng,
-            type: link.type || undefined,
-            underground: link.underground,
-        });
+        return this.locale.absoluteNeutralMapUrl(game, this.queryFromLink(link));
     }
 
     /**
@@ -52,7 +49,7 @@ export class ShareLinkService {
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
     ): string {
         return this.build(game, this.markerDeepLink(z, x, type, options));
     }
@@ -66,50 +63,63 @@ export class ShareLinkService {
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
     ): string {
         const link = this.markerDeepLink(z, x, type, options);
-        return this.locale.absoluteLocalizedMapUrl(game, {
-            lat: link.lat,
-            lng: link.lng,
-            type: link.type || undefined,
-            underground: link.underground,
-        });
+        return this.locale.absoluteLocalizedMapUrl(game, this.queryFromLink(link));
     }
 
     public markerDeepLink(
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
     ): MapDeepLink {
+        const sid = typeof options.sid === 'string' && options.sid ? options.sid : undefined;
+        const underground =
+            options.isUnderground && options.locationId != null && options.locationId > 0
+                ? options.locationId
+                : undefined;
+
+        // A sid is enough to find a surface marker. Underground still needs coordinates,
+        // because the marker is opened after the level changer shifts the map.
+        if (sid && !underground) {
+            return { sid, type };
+        }
+
         return {
             lat: z,
             lng: x,
             type,
-            underground:
-                options.isUnderground && options.locationId != null && options.locationId > 0
-                    ? options.locationId
-                    : undefined,
+            sid,
+            underground,
         };
     }
 
     public parse(params: Params | Record<string, unknown>): MapDeepLink | null {
+        const rawSid = params['sid'];
+        const sid = rawSid == null || rawSid === '' ? undefined : String(rawSid);
         const lat = this.toNumber(params['lat']);
         const lng = this.toNumber(params['lng']);
-        if (lat == null || lng == null) {
-            return null;
-        }
-
         const rawType = params['type'];
         const type = rawType == null || rawType === '' ? '' : String(rawType);
         const underground = this.toNumber(params['underground']);
+        const undergroundId = underground != null && underground > 0 ? underground : undefined;
+
+        if (sid && !undergroundId) {
+            return { sid, type };
+        }
+
+        if (lat == null || lng == null) {
+            return null;
+        }
 
         return {
             lat,
             lng,
             type,
-            underground: underground != null && underground > 0 ? underground : undefined,
+            sid,
+            underground: undergroundId,
         };
     }
 
@@ -123,6 +133,10 @@ export class ShareLinkService {
 
         if (includeHidden) {
             layerNames.push(ShareLinkService.hiddenLayerName);
+        }
+
+        if (link.sid) {
+            return this.findMarkerBySid(layers, link.sid, link.type, includeHidden);
         }
 
         for (const name of layerNames) {
@@ -186,6 +200,18 @@ export class ShareLinkService {
             return null;
         }
 
+        if (link.sid) {
+            for (const marker of getLayerMarkers(layer)) {
+                if (this.markerSid(marker) === link.sid) {
+                    return marker;
+                }
+            }
+        }
+
+        if (link.lat == null || link.lng == null) {
+            return null;
+        }
+
         const targetLat = link.lat + shift.zShift;
         const targetLng = link.lng + shift.xShift;
 
@@ -207,6 +233,14 @@ export class ShareLinkService {
     }
 
     public markerMatchesLink(marker: any, link: MapDeepLink): boolean {
+        if (link.sid) {
+            return this.markerSid(marker) === link.sid;
+        }
+
+        if (link.lat == null || link.lng == null) {
+            return false;
+        }
+
         const coords = this.resolveMarkerCoords(marker);
         if (!coords) {
             return false;
@@ -216,6 +250,70 @@ export class ShareLinkService {
             Math.abs(coords.lat - link.lat) < ShareLinkService.surfaceTolerance &&
             Math.abs(coords.lng - link.lng) < ShareLinkService.surfaceTolerance
         );
+    }
+
+    private queryFromLink(link: MapDeepLink): Record<string, string | number | undefined> {
+        if (link.sid && !link.underground) {
+            return {
+                sid: link.sid,
+                type: link.type || undefined,
+            };
+        }
+
+        return {
+            lat: link.lat,
+            lng: link.lng,
+            type: link.type || undefined,
+            sid: link.sid,
+            underground: link.underground,
+        };
+    }
+
+    private findMarkerBySid(
+        layers: MapDeepLinkLayers[],
+        sid: string,
+        type: string,
+        includeHidden: boolean
+    ): any | null {
+        const ordered: MapDeepLinkLayers[] = [];
+        const push = (name: string) => {
+            const layer = layers.find((item) => item.name === name);
+            if (layer && !ordered.includes(layer)) {
+                ordered.push(layer);
+            }
+        };
+
+        if (type) {
+            push(type);
+        }
+        if (includeHidden) {
+            push(ShareLinkService.hiddenLayerName);
+        }
+        for (const layer of layers) {
+            if (!ordered.includes(layer)) {
+                ordered.push(layer);
+            }
+        }
+
+        for (const layer of ordered) {
+            const marker = findLayerMarker(layer, (candidate) => this.markerSid(candidate) === sid);
+            if (marker) {
+                return marker;
+            }
+
+            for (const candidate of Object.values(layer._layers ?? {}) as any[]) {
+                if (this.markerSid(candidate) === sid) {
+                    return candidate;
+                }
+            }
+        }
+
+        return null;
+    }
+
+    private markerSid(marker: any): string | undefined {
+        const sid = marker?.properties?.sid ?? marker?.data?.sid;
+        return typeof sid === 'string' && sid ? sid : undefined;
     }
 
     private resolveMarkerCoords(marker: any): { lat: number; lng: number } | null {

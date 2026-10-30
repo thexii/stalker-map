@@ -454,6 +454,7 @@ export class MapService {
             bottomSheetContainer.contentContainer.clear();
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
+            bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;
         }
@@ -474,6 +475,7 @@ export class MapService {
             bottomSheetContainer.contentContainer.clear();
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
+            bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;
         }

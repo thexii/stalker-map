@@ -13,6 +13,25 @@ export interface HocAmmo {
     armorPiercingModifier?: number;
 }
 
+/** Per-caliber ammo stats from upgrades.json ammo[]. Mods multiply the gun, except armor piercing, which is added. */
+export interface HocAmmoProfile {
+    uniqueName: string;
+    caliber: string;
+    type: string;
+    armorPiercingMod?: number;
+    coverPiercingMod?: number;
+    armorDamageMod?: number;
+    weaponExhaustionMod?: number;
+    damageMod?: number;
+    bleedingMod?: number;
+    impulseToObjectsMod?: number;
+    flatnessMod?: number;
+    recoilMod?: number;
+    dispersionMod?: number;
+    aimDispersionMod?: number;
+    offsetAimDispersionMod?: number;
+}
+
 /** Base weapon numbers from upgrades.json weapons[]. Missing numbers are 0. */
 export interface HocWeaponStats {
     uniqueName: string;
@@ -136,6 +155,7 @@ export interface HocUpgradesFile {
     armors?: HocArmorStats[];
     upgrades: HocUpgrade[];
     effects: HocEffect[];
+    ammo?: HocAmmoProfile[];
     atlases: HocAtlas[];
     images: HocAtlas[];
 }
@@ -204,6 +224,10 @@ export interface HocResolvedAmmo {
     itemName: string | null;
     damageModifier: number;
     armorPiercingModifier: number;
+    exhaustionModifier: number;
+    dispersionModifier: number;
+    flatnessModifier: number;
+    bleedingModifier: number;
 }
 
 export interface HocWeaponNumbers {

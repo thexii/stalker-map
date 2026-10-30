@@ -16,7 +16,9 @@
             <div class="button" (click)="copySid()"><div class="sid">SID</div></div>
         }
         <div class="button"><div class="hide"></div></div>
-        <div class="button"><div class="share"></div></div>
+        @if (shareUrl) {
+            <div class="button" (click)="share()"><div class="share"></div></div>
+        }
         <div class="button" (click)="closeSheet()"><div class="close"></div></div>
     </div>
 </div>

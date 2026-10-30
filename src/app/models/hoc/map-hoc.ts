@@ -16,7 +16,6 @@ export class MapHoc {
   public itemGenerators: StashGenerator[];
   public stashPrototypes: StashPrototype[];
   public traders: TraderHoc[];
-  public tradeItemGenerators: TradeItemGenerator[];
   public guides: Guide[];
   public mechanics: MechanicHoc[];
   public zones: ShapeCollection[];
@@ -34,25 +33,6 @@ export class TradeItem {
     public maxCount: number;
     public price: number;
     public preinstalled: Attachment[];
-}
-
-export class TradeItemGenerator {
-    public name: string;
-    public itemGenerators: TradeItemSubGenerator[];
-}
-
-export class TradeItemSubGenerator {
-    public allowSameCategoryGeneration: boolean;
-    public playerRanks: string[];
-    public possibleItems: TraderPossibleItem[];
-}
-
-export class TraderPossibleItem {
-    public isArray: boolean;
-    public chance: number;
-    public uniqueName: string;
-    public minCount: number;
-    public maxCount: number;
 }
 
 export class ObjectAtLocationHoc {

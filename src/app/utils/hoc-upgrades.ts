@@ -1,6 +1,7 @@
 import { Item } from '../models/item.model';
 import {
     HocAmmo,
+    HocAmmoProfile,
     HocArmorNumbers,
     HocArmorStats,
     HocArtifactSlotView,
@@ -91,6 +92,7 @@ export class HocUpgradeCatalog {
     readonly armors = new Map<string, HocArmorStats>();
     readonly upgrades = new Map<string, HocUpgrade>();
     readonly effects = new Map<string, HocEffect>();
+    readonly ammo = new Map<string, HocAmmoProfile>();
 
     constructor(
         readonly atlases: HocAtlas[],
@@ -114,6 +116,10 @@ export class HocUpgradeCatalog {
 
         for (const effect of file.effects ?? []) {
             catalog.effects.set(effect.uniqueName, effect);
+        }
+
+        for (const ammo of file.ammo ?? []) {
+            catalog.ammo.set(ammo.uniqueName, ammo);
         }
 
         return catalog;
@@ -457,12 +463,12 @@ export function simulateWeapon(
     const rpm = fireInterval > 0 ? 60 / fireInterval : 0;
     const magazine = num(weapon.maxAmmo);
     const shotsPerSecond = magazine > 0 ? Math.min(rpm / 60, magazine) : rpm / 60;
-    const durabilityDamage = num(weapon.durabilityDamagePerShot) * durabilityFactor;
+    const resolvedAmmo = ammo.map((entry) => resolveAmmo(entry, speedFactor, catalog));
+    const selected = resolvedAmmo.find((entry) => entry.itemName === selectedAmmoItem) ?? resolvedAmmo[0];
+    const durabilityDamage = num(weapon.durabilityDamagePerShot) * durabilityFactor * (selected?.exhaustionModifier ?? 1);
     const pool = num(weapon.maxDurability) * poolFactor;
     const wearPerShot = pool > 0 ? durabilityDamage / pool : 0;
     const fullRepair = repairPrice(price, 0, repairModifierSum(ids, installed, catalog, price));
-    const resolvedAmmo = ammo.map((entry) => resolveAmmo(entry, speedFactor));
-    const selected = resolvedAmmo.find((entry) => entry.itemName === selectedAmmoItem) ?? resolvedAmmo[0];
     const damage = num(weapon.baseDamage) * damageFactor * (selected?.damageModifier ?? 1);
 
     return {
@@ -472,20 +478,20 @@ export function simulateWeapon(
         armorPiercing: round(num(weapon.armorPiercing) * armorPiercingFactor + (selected?.armorPiercingModifier ?? 0), 2),
         rpm: Math.round(rpm),
         shots: durabilityDamage > 0 ? Math.floor(pool / durabilityDamage) : 0,
-        dispersion: round(num(weapon.dispersionRadius) * dispersionFactor / 100, 2),
+        dispersion: round(num(weapon.dispersionRadius) * dispersionFactor * (selected?.dispersionModifier ?? 1) / 100, 2),
         bulletSpeed: round((selected?.speed ?? 0) / 100, 1),
         range: round(num(weapon.effectiveFireDistanceMax) * distanceFactor / 100, 2),
         falloff: round(num(weapon.minBulletDistanceDamage) * minDamageFactor * 100, 1),
         falloffStart: round(num(weapon.fireDistanceDropOff) / 100, 2),
         falloffSpan: round(num(weapon.distanceDropOffLength) / 100, 2),
-        flatness: round(num(weapon.bulletDropLength) * dropLengthFactor / 100, 2),
+        flatness: round(num(weapon.bulletDropLength) * dropLengthFactor * (selected?.flatnessModifier ?? 1) / 100, 2),
         drop: round(num(weapon.bulletDropHeight) / 100, 2),
         magazine,
         weight: round(weight * weightFactor, 2),
         aiming: round(num(weapon.aimingTime) * aimingFactor, 2),
         tacticalReload: round(num(weapon.tacticalReload, 1), 2),
         fullReload: round(num(weapon.fullReload, 1), 2),
-        bleeding: round(num(weapon.chanceBleedingPerShot), 1),
+        bleeding: round(num(weapon.chanceBleedingPerShot) * (selected?.bleedingModifier ?? 1), 1),
         repairPerShot: round(fullRepair * wearPerShot, 2),
         ammo: resolvedAmmo,
     };
@@ -734,14 +740,21 @@ function pruneInstalled(installed: Set<string>, catalog: HocUpgradeCatalog): voi
     }
 }
 
-function resolveAmmo(ammo: HocAmmo, speedFactor: number): HocResolvedAmmo {
+function resolveAmmo(ammo: HocAmmo, speedFactor: number, catalog: HocUpgradeCatalog): HocResolvedAmmo {
+    const itemName = ammoItemName(ammo);
+    const profile = itemName ? catalog.ammo.get(itemName) : undefined;
+
     return {
         type: ammo.type,
         projectile: ammo.projectile,
         speed: num(ammo.speed) * speedFactor,
-        itemName: ammoItemName(ammo),
-        damageModifier: ammo.damageModifier ?? 1,
-        armorPiercingModifier: ammo.armorPiercingModifier ?? 0,
+        itemName,
+        damageModifier: profile?.damageMod ?? ammo.damageModifier ?? 1,
+        armorPiercingModifier: profile?.armorPiercingMod ?? ammo.armorPiercingModifier ?? 0,
+        exhaustionModifier: profile?.weaponExhaustionMod ?? 1,
+        dispersionModifier: profile?.dispersionMod ?? 1,
+        flatnessModifier: profile?.flatnessMod ?? 1,
+        bleedingModifier: profile?.bleedingMod ?? 1,
     };
 }
 

@@ -666,10 +666,18 @@ export class MapComponent {
                 return;
             }
 
-            this.map.flyTo([link.lat, link.lng], this.map.getMaxZoom(), {
-                animate: false,
-                duration: 0.3,
-            });
+            const latlng = marker.getLatLng?.();
+            if (latlng) {
+                this.map.flyTo(latlng, this.map.getMaxZoom(), {
+                    animate: false,
+                    duration: 0.3,
+                });
+            } else if (link.lat != null && link.lng != null) {
+                this.map.flyTo([link.lat, link.lng], this.map.getMaxZoom(), {
+                    animate: false,
+                    duration: 0.3,
+                });
+            }
 
             marker.fireEvent('click');
 
@@ -679,7 +687,7 @@ export class MapComponent {
                     game: this.gamedata.uniqueName,
                     language: this.translate.currentLang(),
                     markType: link.type,
-                    coordinates: `${link.lat} ${link.lng}`,
+                    coordinates: link.sid || `${link.lat} ${link.lng}`,
                 });
             }
         });

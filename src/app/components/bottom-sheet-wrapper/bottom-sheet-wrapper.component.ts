@@ -18,6 +18,7 @@ export class BottomSheetWrapperComponent {
     private toast = inject(ToastService);
     public isVisible: boolean = false;
     public sid = '';
+    public shareUrl = '';
 
     private parentStyles: CSSStyleDeclaration;
     public parentHeight: number;
@@ -132,9 +133,41 @@ export class BottomSheetWrapperComponent {
     public closeSheet(): void {
         this.isVisible = false;
         this.sid = '';
+        this.shareUrl = '';
         this.close.emit();
         this.contentContainer.clear();
         this.cdr.detectChanges();
+    }
+
+    public async share(): Promise<void> {
+        const url = this.shareUrl;
+        if (!url) {
+            return;
+        }
+
+        const nav = navigator as Navigator & { userAgentData?: { mobile?: boolean } };
+        const native = nav.userAgentData?.mobile === true || /iPhone|iPod|Android/i.test(navigator.userAgent);
+        if (native && typeof navigator.share === 'function') {
+            try {
+                await navigator.share({ url });
+            } catch (err) {
+                if ((err as Error)?.name !== 'AbortError') {
+                    await this.copyShareUrl(url);
+                }
+            }
+            return;
+        }
+
+        await this.copyShareUrl(url);
+    }
+
+    private async copyShareUrl(url: string): Promise<void> {
+        try {
+            await navigator.clipboard.writeText(url);
+            this.toast.show(this.translate.instant('shareLinkCopied'));
+        } catch {
+            // Clipboard may be unavailable (non-secure context, permissions).
+        }
     }
 
     public show(): void {

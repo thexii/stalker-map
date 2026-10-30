@@ -810,6 +810,8 @@ export class MapHocComponent {
         if (mechanic) {
             componentRef.instance.offeredUpgradeIds = mechanic.upgrades ?? [];
             componentRef.instance.mechanicName = mechanic.name;
+            componentRef.instance.sid = mechanic.sid || '';
+            componentRef.instance.shareUrl = this.shareUrlFor(mechanic, 'mechanics', mechanic.sid);
         }
         componentRef.instance.activate();
         return componentRef;
@@ -819,12 +821,32 @@ export class MapHocComponent {
         return entity?.sid ? [entity.sid] : [];
     }
 
-    private stampShareMeta(marker: any, data: { x: number; z: number }, type: string): void {
+    private stampShareMeta(
+        marker: any,
+        data: { x: number; z: number; sid?: string },
+        type: string,
+        sid?: string,
+    ): void {
         if (!marker.properties) {
             marker.properties = {};
         }
         marker.properties.coordinates = { lat: data.z, lng: data.x };
         marker.properties.typeUniqueName = type;
+        const resolved = sid || data.sid;
+        if (resolved) {
+            marker.properties.sid = resolved;
+        }
+    }
+
+    private shareUrlFor(
+        data: { x: number; z: number; locationId?: number },
+        type: string,
+        sid?: string,
+    ): string {
+        return this.shareLinks.forMarker(this.game, data.z, data.x, type, {
+            sid: sid || undefined,
+            locationId: data.locationId,
+        });
     }
 
     private bindDeepLinks(): void {
@@ -839,7 +861,8 @@ export class MapHocComponent {
                 return;
             }
 
-            this.map.setView(marker.getLatLng(), this.map.getMaxZoom());
+            const latlng = marker.getLatLng();
+            this.map.setView(latlng, this.map.getMaxZoom());
             marker.fire('click');
 
             if (!isDevMode()) {
@@ -848,7 +871,7 @@ export class MapHocComponent {
                     game: this.game,
                     language: this.translate.currentLang(),
                     markType: link.type,
-                    coordinates: `${link.lat} ${link.lng}`,
+                    coordinates: link.sid || `${latlng.lat} ${latlng.lng}`,
                 });
             }
         });
@@ -1425,8 +1448,15 @@ export class MapHocComponent {
 
             marker.name = data.title;
             marker.description = data.description;
+            marker.data = data;
             marker.feature = {};
             marker.feature.properties = {};
+            const markerLayer = icon.isHub
+                ? 'hubs'
+                : icon.isShalter
+                    ? (data.title == 'Shelter' || data.title.includes('Player') ? 'shelters' : 'botPlayerShelters')
+                    : 'sub-location';
+            this.stampShareMeta(marker, data, markerLayer);
 
             if (!markerTypes.includes(data.type)) {
                 markerTypes.push(data.type);
@@ -2196,6 +2226,8 @@ export class MapHocComponent {
                 { renderer: this.canvasRenderer, icon: icon, radius: 40 }
             );
             marker.name = this.translate.instant('psychic');
+            marker.data = data;
+            this.stampShareMeta(marker, data, 'psychic');
 
             this.registerDlcMarker(marker, data);
             markers.push(marker);
@@ -2698,6 +2730,7 @@ export class MapHocComponent {
             marker.data = data;
             marker.feature = {};
             marker.feature.properties = {};
+            this.stampShareMeta(marker, data, 'guides');
 
             let localesToFind: string[] = [];
             localesToFind.push(data.name);
@@ -2762,13 +2795,16 @@ export class MapHocComponent {
             marker.name = data.name;
             marker.feature = { properties: {} };
             this.stampShareMeta(marker, data, 'mechanics');
+            const raw = [data.sid, data.uniqueName].filter(
+                (value, index, list): value is string => !!value && list.indexOf(value) === index,
+            );
 
-            if (data.name || data.uniqueName) {
+            if (data.name || raw.length > 0) {
                 this.mapService.setSearchText(
                     this,
                     marker.feature.properties,
                     [data.name],
-                    [data.uniqueName],
+                    raw,
                 );
             } else {
                 marker.feature.properties.search = '';
@@ -2897,11 +2933,10 @@ export class MapHocComponent {
         componentRef.instance.artefactSpawnerConfigs =
             this.gamedata.artefactSpawnerConfigs;
         componentRef.instance.items = this.items;
-        componentRef.instance.shareUrl = this.shareLinks.forMarker(
-            this.game,
-            marker.data.z,
-            marker.data.x,
-            marker.properties?.typeUniqueName || 'anomaly-zone'
+        componentRef.instance.shareUrl = this.shareUrlFor(
+            marker.data,
+            marker.properties?.typeUniqueName || 'anomaly-zone',
+            marker.properties?.sid || marker.data?.sid,
         );
 
         return componentRef;
@@ -2913,6 +2948,11 @@ export class MapHocComponent {
     ): ComponentRef<GuideComponent> {
         const componentRef = container.createComponent(GuideComponent);
         componentRef.instance.guide = marker.data;
+        componentRef.instance.shareUrl = this.shareUrlFor(
+            marker.data,
+            'guides',
+            marker.properties?.sid || marker.data?.sid,
+        );
 
         return componentRef;
     }
@@ -2924,12 +2964,11 @@ export class MapHocComponent {
         const componentRef = container.createComponent(TraderComponent);
         componentRef.instance.trader = marker.data;
         componentRef.instance.allItems = this.items;
-        componentRef.instance.tradeItemGenerators = this.gamedata.tradeItemGenerators;
-        componentRef.instance.shareUrl = this.shareLinks.forMarker(
-            this.game,
-            marker.data.z,
-            marker.data.x,
-            marker.properties?.typeUniqueName || 'traders'
+        componentRef.instance.tradeItemGenerators = this.gamedata.itemGenerators ?? [];
+        componentRef.instance.shareUrl = this.shareUrlFor(
+            marker.data,
+            marker.properties?.typeUniqueName || 'traders',
+            marker.properties?.sid || marker.data?.sid,
         );
 
         return componentRef;
@@ -2947,11 +2986,10 @@ export class MapHocComponent {
         componentRef.instance.allItems = this.items;
         componentRef.instance.stuffType = marker.properties?.typeUniqueName || 'stuff';
         componentRef.instance.isUnderground = false;
-        componentRef.instance.shareUrl = this.shareLinks.forMarker(
-            this.game,
-            marker.data.z,
-            marker.data.x,
-            componentRef.instance.stuffType
+        componentRef.instance.shareUrl = this.shareUrlFor(
+            marker.data,
+            componentRef.instance.stuffType,
+            marker.properties?.sid || marker.data?.sid,
         );
 
         return componentRef;
@@ -2967,11 +3005,10 @@ export class MapHocComponent {
         componentRef.instance.allItems = this.items;
         componentRef.instance.stashGenerators = this.gamedata.itemGenerators;
         componentRef.instance.stashPrototypes = this.gamedata.stashPrototypes;
-        componentRef.instance.shareUrl = this.shareLinks.forMarker(
-            this.game,
-            marker.data.z,
-            marker.data.x,
-            marker.properties?.typeUniqueName || 'stash'
+        componentRef.instance.shareUrl = this.shareUrlFor(
+            marker.data,
+            marker.properties?.typeUniqueName || 'stash',
+            marker.properties?.sid || marker.data?.sid,
         );
 
         return componentRef;
