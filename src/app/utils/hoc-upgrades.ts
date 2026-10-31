@@ -386,11 +386,21 @@ export function repairModifierSum(
     return sum;
 }
 
-/** Coupons to restore a gun. Condition 1 is pristine, 0 is broken. */
-export function repairPrice(stockPrice: number, condition: number, modifierSum = 0): number {
+/** Coupons to restore a gun. Condition 1 is pristine, 0 is broken. Relation multiplies the bill. */
+export function repairPrice(stockPrice: number, condition: number, modifierSum = 0, relationModifier = 1): number {
     const missing = Math.min(1, Math.max(0, 1 - condition));
-    return stockPrice * REPAIR_PRICE_FACTOR * missing * (1 + modifierSum);
+    return stockPrice * REPAIR_PRICE_FACTOR * missing * (1 + modifierSum) * relationModifier;
 }
+
+/** ReputationRepairCostModifiers from the technician repair config. */
+export const REPAIR_RELATIONS = ['enemy', 'disaffection', 'neutral', 'friend'] as const;
+export type RepairRelation = (typeof REPAIR_RELATIONS)[number];
+export const REPAIR_RELATION_MODIFIER: Record<RepairRelation, number> = {
+    enemy: 2,
+    disaffection: 1.5,
+    neutral: 1,
+    friend: 0.75,
+};
 
 export function simulateWeapon(
     weapon: HocWeaponStats,
@@ -400,6 +410,7 @@ export function simulateWeapon(
     installed: ReadonlySet<string>,
     catalog: HocUpgradeCatalog,
     selectedAmmoItem: string | null = null,
+    relationModifier = 1,
 ): HocWeaponNumbers {
     let damageFactor = 1;
     let armorPiercingFactor = 1;
@@ -468,7 +479,7 @@ export function simulateWeapon(
     const durabilityDamage = num(weapon.durabilityDamagePerShot) * durabilityFactor * (selected?.exhaustionModifier ?? 1);
     const pool = num(weapon.maxDurability) * poolFactor;
     const wearPerShot = pool > 0 ? durabilityDamage / pool : 0;
-    const fullRepair = repairPrice(price, 0, repairModifierSum(ids, installed, catalog, price));
+    const fullRepair = repairPrice(price, 0, repairModifierSum(ids, installed, catalog, price), relationModifier);
     const damage = num(weapon.baseDamage) * damageFactor * (selected?.damageModifier ?? 1);
 
     return {

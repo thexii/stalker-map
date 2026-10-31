@@ -5,7 +5,7 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import Chart from 'chart.js/auto';
 import { Item } from '../../../models/item.model';
 import { HocArmorNumbers, HocArtifactSlotView, HocBonusView, HocSprite, HocUpgradeNodeView, HocUpgradePartView, HocWeaponNumbers } from '../../../models/hoc/upgrades';
-import { HocUpgradeCatalog, armorBonuses, artifactSlotViews, buildUpgradeTree, repairModifierSum, simulateArmor, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
+import { HocUpgradeCatalog, REPAIR_RELATION_MODIFIER, REPAIR_RELATIONS, RepairRelation, armorBonuses, artifactSlotViews, buildUpgradeTree, repairModifierSum, simulateArmor, simulateWeapon, toggleUpgrade, upgradeCost, upgradeIdsForItem, weaponEffects } from '../../../utils/hoc-upgrades';
 import { TooltipDirective } from '../../tooltips/tooltip.directive';
 import { ItemTooltipComponent } from '../../tooltips/item-tooltip/item-tooltip.component';
 import { HocUpgradeTooltipComponent } from '../hoc-upgrade-tooltip/hoc-upgrade-tooltip.component';
@@ -62,6 +62,8 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     protected ammo: Item[] = [];
     protected selectedAmmoName: string | null = null;
     protected includeAmmoPrice = false;
+    protected readonly repairRelations = REPAIR_RELATIONS;
+    protected relation: RepairRelation = 'neutral';
     protected upgradePrice = 0;
     /** Sum of installed upgrade shares, in percent. */
     protected repairPercent = 0;
@@ -75,6 +77,7 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     private installed = new Set<string>();
     private offered: Set<string> | null = null;
     private readonly ammoPriceSettingKey = 'hoc-include-ammo-price-in-shot';
+    private readonly relationSettingKey = 'hoc-repair-relation';
     private baseCurve: HocWeaponNumbers | null = null;
     private upgradedCurve: HocWeaponNumbers | null = null;
     private flatnessChart?: Chart;
@@ -102,6 +105,10 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
     /** Called after inputs are assigned, in case creation already ran change detection. */
     public activate(): void {
         this.includeAmmoPrice = localStorage.getItem(this.ammoPriceSettingKey) === 'true';
+        const storedRelation = localStorage.getItem(this.relationSettingKey);
+        if (storedRelation && (REPAIR_RELATIONS as readonly string[]).includes(storedRelation)) {
+            this.relation = storedRelation as RepairRelation;
+        }
         this.offered = this.offeredUpgradeIds ? new Set(this.offeredUpgradeIds) : null;
         this.refreshItems();
         if (!this.selected && this.visibleItems[0]) {
@@ -109,6 +116,16 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
             return;
         }
 
+        this.rebuild();
+    }
+
+    protected setRelation(relation: RepairRelation): void {
+        if (this.relation === relation) {
+            return;
+        }
+
+        this.relation = relation;
+        localStorage.setItem(this.relationSettingKey, relation);
         this.rebuild();
     }
 
@@ -307,15 +324,16 @@ export class HocMechanicComponent implements AfterViewInit, OnDestroy {
 
     private rebuildWeapon(weapon: NonNullable<ReturnType<HocUpgradeCatalog['weapons']['get']>>, ids: string[]): void {
         const catalog = this.catalog!;
-        const preview = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, this.installed, catalog, this.selectedAmmoName);
+        const relation = REPAIR_RELATION_MODIFIER[this.relation];
+        const preview = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, this.installed, catalog, this.selectedAmmoName, relation);
         this.ammo = this.resolveAmmoItems(preview);
 
         if (!this.selectedAmmoName || !this.ammo.some((item) => item.uniqueName === this.selectedAmmoName)) {
             this.selectedAmmoName = this.ammo[0]?.uniqueName ?? null;
         }
 
-        const base = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, new Set(), catalog, this.selectedAmmoName);
-        const upgraded = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, this.installed, catalog, this.selectedAmmoName);
+        const base = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, new Set(), catalog, this.selectedAmmoName, relation);
+        const upgraded = simulateWeapon(weapon, this.selected!.weight, this.selected!.price, ids, this.installed, catalog, this.selectedAmmoName, relation);
 
         const pricedBase = this.withShotPrice(base, this.ammoPrice(base));
         const pricedUp = this.withShotPrice(upgraded, this.ammoPrice(upgraded));

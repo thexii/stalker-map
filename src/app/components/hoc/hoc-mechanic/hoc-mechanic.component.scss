@@ -292,6 +292,15 @@
     border: 2px solid #fff;
     background: #090a0a;
 
+    &.relation {
+        margin-top: 0.45rem;
+
+        button {
+            font-size: 11px;
+            padding: 0.3rem 0.2rem;
+        }
+    }
+
     button {
         flex: 1 1 0;
         min-width: 0;

@@ -66,6 +66,13 @@
     <div class="column stats custom-scroll">
         @if (selected) {
             <div class="selected-name">{{ selected.localeName | translate }}</div>
+            @if (selected.category === 'EItemType::Weapon') {
+                <div class="filters relation">
+                    @for (level of repairRelations; track level) {
+                        <button type="button" [class.active]="relation === level" (click)="setRelation(level)">{{ ('hoc-relation-' + level) | translate }}</button>
+                    }
+                </div>
+            }
             <table>
                 <tbody>
                     @for (row of stats; track row.name) {
