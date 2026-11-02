@@ -7,6 +7,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field",
       "x": 420.54327,
       "y": -30.023975,
       "z": 226.50198,
@@ -16,6 +17,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0000",
       "x": 398.67117,
       "y": -29.5834,
       "z": 216.71465,
@@ -25,6 +27,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0001",
       "x": 395.98926,
       "y": -30.841606,
       "z": 214.68228,
@@ -34,6 +37,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0002",
       "x": 390.04807,
       "y": -34.888256,
       "z": 215.35777,
@@ -43,6 +47,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0003",
       "x": 391.1981,
       "y": -32.78149,
       "z": 210.83853,
@@ -52,6 +57,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0004",
       "x": 377.44217,
       "y": -27.418295,
       "z": 215.15817,
@@ -61,6 +67,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0005",
       "x": 378.02747,
       "y": -29.64823,
       "z": 212.20541,
@@ -70,6 +77,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0006",
       "x": 380.80972,
       "y": -31.519257,
       "z": 215.48157,
@@ -79,6 +87,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0007",
       "x": 380.55057,
       "y": -32.033955,
       "z": 212.43683,
@@ -88,6 +97,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0008",
       "x": 385.96405,
       "y": -33.041553,
       "z": 210.86359,
@@ -97,6 +107,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0009",
       "x": 383.96402,
       "y": -32.866684,
       "z": 210.91475,
@@ -106,6 +117,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0010",
       "x": 383.94745,
       "y": -33.24601,
       "z": 212.4703,
@@ -115,6 +127,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0011",
       "x": 388.21948,
       "y": -34.15825,
       "z": 213.02678,
@@ -124,6 +137,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0012",
       "x": 385.28793,
       "y": -34.381374,
       "z": 215.37045,
@@ -133,6 +147,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0013",
       "x": 389.01794,
       "y": -32.777863,
       "z": 210.34216,
@@ -142,6 +157,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0014",
       "x": 395.31927,
       "y": -31.687853,
       "z": 211.40916,
@@ -151,6 +167,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0015",
       "x": 392.1527,
       "y": -33.108727,
       "z": 212.96457,
@@ -160,6 +177,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0016",
       "x": 398.26123,
       "y": -30.890577,
       "z": 210.4371,
@@ -169,6 +187,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0017",
       "x": 398.1974,
       "y": -30.48023,
       "z": 212.7635,
@@ -178,6 +197,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0018",
       "x": 430.62183,
       "y": -31.403395,
       "z": 212.591,
@@ -187,6 +207,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0019",
       "x": 414.29367,
       "y": -30.370424,
       "z": 213.17024,
@@ -196,6 +217,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0020",
       "x": 419.64523,
       "y": -31.963673,
       "z": 210.96164,
@@ -205,6 +227,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0021",
       "x": 414.4044,
       "y": -30.501741,
       "z": 210.66156,
@@ -214,6 +237,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0022",
       "x": 425.31732,
       "y": -34.33172,
       "z": 211.32457,
@@ -223,6 +247,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0023",
       "x": 420.7676,
       "y": -33.043446,
       "z": 213.78923,
@@ -232,6 +257,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0024",
       "x": 427.47046,
       "y": -33.468815,
       "z": 213.39096,
@@ -241,6 +267,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0025",
       "x": 428.2196,
       "y": -34.127552,
       "z": 210.5391,
@@ -250,6 +277,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0026",
       "x": 426.2619,
       "y": -33.28482,
       "z": 215.67337,
@@ -259,6 +287,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0027",
       "x": 417.76883,
       "y": -31.201042,
       "z": 213.33997,
@@ -268,6 +297,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0028",
       "x": 415.76633,
       "y": -30.401678,
       "z": 215.28754,
@@ -277,6 +307,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0029",
       "x": 409.21628,
       "y": -30.332325,
       "z": 215.99582,
@@ -286,6 +317,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0030",
       "x": 410.3107,
       "y": -30.48029,
       "z": 212.5592,
@@ -295,6 +327,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0031",
       "x": 433.34424,
       "y": -24.979942,
       "z": 215.70581,
@@ -304,6 +337,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0032",
       "x": 433.94882,
       "y": -27.306757,
       "z": 211.58421,
@@ -313,6 +347,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0033",
       "x": 388.11234,
       "y": -36.476715,
       "z": 217.21948,
@@ -322,6 +357,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0034",
       "x": 383.0234,
       "y": -32.862553,
       "z": 218.46059,
@@ -331,6 +367,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0035",
       "x": 391.5758,
       "y": -35.953445,
       "z": 217.69281,
@@ -340,6 +377,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0036",
       "x": 397.87268,
       "y": -29.665844,
       "z": 216.64322,
@@ -349,6 +387,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0037",
       "x": 397.0279,
       "y": -29.929401,
       "z": 216.17915,
@@ -358,6 +397,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0038",
       "x": 396.26675,
       "y": -30.422924,
       "z": 215.5869,
@@ -367,6 +407,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0039",
       "x": 399.58334,
       "y": -29.500828,
       "z": 216.68974,
@@ -376,6 +417,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0040",
       "x": 406.95547,
       "y": -30.125078,
       "z": 216.6128,
@@ -385,6 +427,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0041",
       "x": 407.4006,
       "y": -30.346882,
       "z": 213.7849,
@@ -394,6 +437,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0042",
       "x": 423.47192,
       "y": -34.07088,
       "z": 210.31015,
@@ -403,6 +447,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0043",
       "x": 419.97485,
       "y": -32.574448,
       "z": 215.88022,
@@ -412,6 +457,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0044",
       "x": 430.04303,
       "y": -30.552984,
       "z": 216.2967,
@@ -421,6 +467,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0045",
       "x": 435.2362,
       "y": -24.227402,
       "z": 213.6802,
@@ -430,6 +477,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0046",
       "x": 435.62076,
       "y": -25.177702,
       "z": 211.82834,
@@ -439,6 +487,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "esc_zone_mine_field_0047",
       "x": 434.03204,
       "y": -29.126709,
       "z": 209.63632,
@@ -448,6 +497,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field",
       "x": 550.704,
       "y": -1.2512875,
       "z": 1006.36505,
@@ -457,6 +507,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0000",
       "x": 552.32104,
       "y": -1.1140041,
       "z": 1004.6547,
@@ -466,6 +517,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0004",
       "x": 553.72437,
       "y": -1.0700226,
       "z": 1006.8617,
@@ -475,6 +527,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0007",
       "x": 557.67236,
       "y": -2.288288,
       "z": 1005.70056,
@@ -484,6 +537,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0009",
       "x": 560.7799,
       "y": -2.9332733,
       "z": 1004.8975,
@@ -493,6 +547,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0011",
       "x": 550.4781,
       "y": -1.5345173,
       "z": 1004.49133,
@@ -502,6 +557,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0013",
       "x": 550.76794,
       "y": -1.4547272,
       "z": 1008.0094,
@@ -511,6 +567,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0014",
       "x": 551.111,
       "y": -2.1297112,
       "z": 1009.4252,
@@ -520,6 +577,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0015",
       "x": 553.8667,
       "y": -3.904049,
       "z": 1008.9863,
@@ -529,6 +587,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0016",
       "x": 557.28577,
       "y": -3.7280693,
       "z": 1007.6786,
@@ -538,6 +597,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0019",
       "x": 561.85455,
       "y": -6.421734,
       "z": 1006.6396,
@@ -547,6 +607,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0020",
       "x": 558.5777,
       "y": -6.5704246,
       "z": 1008.94305,
@@ -556,6 +617,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0021",
       "x": 555.89124,
       "y": -1.8873787,
       "z": 1006.3042,
@@ -565,6 +627,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0022",
       "x": 567.042,
       "y": -6.756935,
       "z": 1006.94385,
@@ -574,6 +637,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0024",
       "x": 565.6406,
       "y": -10.10873,
       "z": 1008.60925,
@@ -583,6 +647,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0025",
       "x": 563.2239,
       "y": -10.545769,
       "z": 1009.2148,
@@ -592,6 +657,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0026",
       "x": 561.5278,
       "y": -8.877018,
       "z": 1008.2634,
@@ -601,6 +667,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0027",
       "x": 561.54224,
       "y": -10.561237,
       "z": 1011.00323,
@@ -610,6 +677,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0028",
       "x": 559.5407,
       "y": -9.267193,
       "z": 1011.0581,
@@ -619,6 +687,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0029",
       "x": 560.99677,
       "y": -10.489807,
       "z": 1012.7578,
@@ -628,6 +697,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0030",
       "x": 556.11926,
       "y": -5.6893997,
       "z": 1009.0619,
@@ -637,6 +707,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0032",
       "x": 559.58484,
       "y": -7.2564564,
       "z": 1017.6772,
@@ -646,6 +717,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0033",
       "x": 558.65735,
       "y": -8.366619,
       "z": 1013.85596,
@@ -655,6 +727,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0034",
       "x": 558.9193,
       "y": -6.823332,
       "z": 1016.03894,
@@ -664,6 +737,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0035",
       "x": 555.98627,
       "y": -8.051544,
       "z": 1011.94415,
@@ -673,6 +747,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0036",
       "x": 557.3784,
       "y": -6.192013,
       "z": 1015.00055,
@@ -682,6 +757,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0044",
       "x": 564.37537,
       "y": -8.097038,
       "z": 1025.4896,
@@ -691,6 +767,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0045",
       "x": 566.8782,
       "y": -7.6605988,
       "z": 1026.7402,
@@ -700,6 +777,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0046",
       "x": 569.4705,
       "y": -8.383453,
       "z": 1027.3617,
@@ -709,6 +787,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0047",
       "x": 567.93756,
       "y": -8.522885,
       "z": 1025.0848,
@@ -718,6 +797,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0052",
       "x": 557.3436,
       "y": -11.786171,
       "z": 1022.4331,
@@ -727,6 +807,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0055",
       "x": 560.2948,
       "y": -7.9556046,
       "z": 1026.8928,
@@ -736,6 +817,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0056",
       "x": 563.4479,
       "y": -7.075783,
       "z": 1028.9889,
@@ -745,6 +827,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0057",
       "x": 565.5016,
       "y": -7.122616,
       "z": 1029.9279,
@@ -754,6 +837,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0058",
       "x": 567.194,
       "y": -7.9136887,
       "z": 1030.9612,
@@ -763,6 +847,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0059",
       "x": 569.16174,
       "y": -8.808128,
       "z": 1030.452,
@@ -772,6 +857,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0060",
       "x": 570.98724,
       "y": -10.861988,
       "z": 1030.6351,
@@ -781,6 +867,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0061",
       "x": 561.1371,
       "y": -9.96336,
       "z": 1014.653,
@@ -790,6 +877,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0062",
       "x": 561.8999,
       "y": -9.972687,
       "z": 1016.2103,
@@ -799,6 +887,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0063",
       "x": 562.9182,
       "y": -10.289242,
       "z": 1017.6777,
@@ -808,6 +897,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0064",
       "x": 564.1122,
       "y": -10.823463,
       "z": 1018.85474,
@@ -817,6 +907,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0065",
       "x": 564.4629,
       "y": -10.834938,
       "z": 1020.3656,
@@ -826,6 +917,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0066",
       "x": 554.5402,
       "y": -6.9658813,
       "z": 1010.7766,
@@ -835,6 +927,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0067",
       "x": 561.50665,
       "y": -8.921728,
       "z": 1018.3755,
@@ -844,6 +937,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0070",
       "x": 556.2074,
       "y": -6.629814,
       "z": 1013.7053,
@@ -853,6 +947,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0073",
       "x": 565.32465,
       "y": -11.067999,
       "z": 1021.7754,
@@ -862,6 +957,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0074",
       "x": 566.8844,
       "y": -10.642153,
       "z": 1022.6248,
@@ -871,6 +967,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0075",
       "x": 568.45776,
       "y": -10.361811,
       "z": 1023.3943,
@@ -880,6 +977,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0076",
       "x": 571.6432,
       "y": -10.655369,
       "z": 1029.0553,
@@ -889,6 +987,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0077",
       "x": 569.5005,
       "y": -8.526993,
       "z": 1028.99,
@@ -898,6 +997,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0078",
       "x": 566.2537,
       "y": -7.317955,
       "z": 1028.61,
@@ -907,6 +1007,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0079",
       "x": 564.1872,
       "y": -7.425598,
       "z": 1027.4736,
@@ -916,6 +1017,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "mil_zone_mine_field0080",
       "x": 568.48236,
       "y": -9.119713,
       "z": 1032.1924,
@@ -925,6 +1027,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0000",
       "x": 438.0375,
       "y": 15.609615,
       "z": 1858.1438,
@@ -934,6 +1037,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0001",
       "x": 383.65967,
       "y": 70.37403,
       "z": 1824.6924,
@@ -943,6 +1047,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0002",
       "x": 343.94806,
       "y": 6.759581,
       "z": 1839.1017,
@@ -952,6 +1057,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0003",
       "x": 388.0297,
       "y": 16.7586,
       "z": 1876.6569,
@@ -961,6 +1067,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0004",
       "x": 446.85138,
       "y": 28.248037,
       "z": 1826.7202,
@@ -970,6 +1077,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0005",
       "x": 399.21576,
       "y": 4.500001,
       "z": 1861.2241,
@@ -979,6 +1087,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0006",
       "x": 406.39212,
       "y": 16.884182,
       "z": 1893.628,
@@ -988,6 +1097,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0007",
       "x": 346.4957,
       "y": 16.75589,
       "z": 1867.0665,
@@ -997,6 +1107,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0008",
       "x": 498.05048,
       "y": 9.091705,
       "z": 1836.1993,
@@ -1006,6 +1117,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0009",
       "x": 492.21124,
       "y": 24.999842,
       "z": 1843.0243,
@@ -1015,6 +1127,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0010",
       "x": 443.52594,
       "y": 16.760172,
       "z": 1896.4062,
@@ -1024,6 +1137,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0011",
       "x": 502.20068,
       "y": 17.449982,
       "z": 1833.0634,
@@ -1033,6 +1147,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0012",
       "x": 403.55927,
       "y": 50.010544,
       "z": 1815.0079,
@@ -1042,6 +1157,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0013",
       "x": 494.0153,
       "y": 18.205402,
       "z": 1860.7571,
@@ -1051,6 +1167,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0015",
       "x": 329.20547,
       "y": 28.2,
       "z": 1857.3812,
@@ -1060,6 +1177,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0016",
       "x": 548.04254,
       "y": 22.174786,
       "z": 1818.3198,
@@ -1069,6 +1187,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0017",
       "x": 586.6668,
       "y": 15.100002,
       "z": 1819.1912,
@@ -1078,6 +1197,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0018",
       "x": 409.78946,
       "y": 16.824781,
       "z": 1812.9324,
@@ -1087,6 +1207,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0019",
       "x": 399.2042,
       "y": 4.5,
       "z": 1855.1742,
@@ -1096,6 +1217,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0020",
       "x": 436.7243,
       "y": 4.5,
       "z": 1812.8058,
@@ -1105,6 +1227,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0021",
       "x": 405.76947,
       "y": 8.237166,
       "z": 1840.6322,
@@ -1114,6 +1237,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0022",
       "x": 341.01712,
       "y": 38.312172,
       "z": 1871.7327,
@@ -1123,6 +1247,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "aes2_zone_teleport_0023",
       "x": 335.93082,
       "y": 4.784895,
       "z": 1827.3429,
@@ -1132,6 +1257,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "sar_teleport_zone_0000",
       "x": 23.107779,
       "y": 49.034103,
       "z": 12.278325,
@@ -1535,1750 +1661,1701 @@
         {
           "x": 485.73,
           "z": 400.76,
-          "radius": 1.9274899,
+          "radius": 1.83,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 529.64,
           "z": 344.2,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 532.12,
           "z": 345.11,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 534.4,
           "z": 345.82,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 537.01,
           "z": 346.61,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 539.74,
           "z": 347.34,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 542.31,
           "z": 348.15,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 545.01,
           "z": 348.97,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 547.61,
           "z": 349.83,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 550.47,
           "z": 350.84,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 553.15,
           "z": 351.82,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 555.85,
           "z": 352.91,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 558.49,
           "z": 354.06,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 560.94,
           "z": 355.18,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 563.17,
           "z": 356.22,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 565.48,
           "z": 357.16,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 567.54,
           "z": 358.51,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 570.34,
           "z": 359.32,
-          "radius": 1.5226003,
+          "radius": 1.45,
           "locationId": 1,
-          "effectId": 1
-        },
-        {
-          "x": 450.61,
-          "z": 576.23,
-          "radius": 8.593001,
-          "locationId": 2,
-          "effectId": 1
-        },
-        {
-          "x": 448.05,
-          "z": 626.32,
-          "radius": 8.593001,
-          "locationId": 2,
-          "effectId": 1
-        },
-        {
-          "x": 494.73,
-          "z": 610.18,
-          "radius": 8.593001,
-          "locationId": 2,
-          "effectId": 1
-        },
-        {
-          "x": 450.4,
-          "z": 575.89,
-          "radius": 5.146901,
-          "locationId": 2,
-          "effectId": 1
-        },
-        {
-          "x": 447.84,
-          "z": 625.98,
-          "radius": 5.146901,
-          "locationId": 2,
-          "effectId": 1
-        },
-        {
-          "x": 494.9,
-          "z": 609.39,
-          "radius": 5.146901,
-          "locationId": 2,
           "effectId": 1
         },
         {
           "x": 431.81,
           "z": 573.68,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 481.63,
           "z": 598.63,
-          "radius": 5.0568514,
+          "radius": 4.64,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 420.21,
           "z": 575.01,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.78,
           "z": 573.69,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 405.98,
           "z": 558.44,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 399.19,
           "z": 576.09,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 388.19,
           "z": 573.97,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 387.17,
           "z": 566.94,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.02,
           "z": 554.02,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 414.89,
           "z": 542.66,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 426.98,
           "z": 536.07,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 497.77,
           "z": 540.71,
-          "radius": 7.7086873,
+          "radius": 7.07,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 495.11,
           "z": 549.91,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 506.02,
           "z": 555.89,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 552.14,
           "z": 573.36,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 552.27,
           "z": 565.3,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 544.74,
           "z": 560.52,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 538.31,
           "z": 582.2,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 531.42,
           "z": 578,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 535.22,
           "z": 550.61,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 505.52,
           "z": 584.53,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 517.95,
           "z": 584.05,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 543.25,
           "z": 595.55,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 541.34,
           "z": 605.01,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 528.48,
           "z": 587.72,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 390.83,
           "z": 592.51,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 380.67,
           "z": 603.97,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 419.06,
           "z": 580.67,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 402.64,
           "z": 608.84,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 404.31,
           "z": 652.64,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 430.17,
           "z": 653.05,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 502.57,
           "z": 664.17,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 537.69,
           "z": 590.66,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 400.94,
           "z": 602.29,
-          "radius": 0.79810005,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 384.52,
           "z": 601.25,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 397.43,
           "z": 602.46,
-          "radius": 0.79810005,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 394.8,
           "z": 603.57,
-          "radius": 0.79810005,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 390.24,
           "z": 604.44,
-          "radius": 0.79810005,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 386.71,
           "z": 604.78,
-          "radius": 0.79810005,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 400.86,
           "z": 587.22,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.79,
           "z": 581.59,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 398.31,
           "z": 615.37,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 396.7,
           "z": 629.22,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 407.53,
           "z": 643.5,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 393.02,
           "z": 642.29,
-          "radius": 3.2308004,
+          "radius": 2.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 451.98,
           "z": 575.91,
-          "radius": 14.954658,
+          "radius": 13.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 449.42,
           "z": 626.01,
-          "radius": 14.954658,
+          "radius": 13.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 496.38,
           "z": 609.21,
-          "radius": 14.954658,
+          "radius": 13.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 187.35,
           "z": 583.82,
-          "radius": 4.9256,
+          "radius": 4.69,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 187.27,
           "z": 589.82,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 187.57,
           "z": 594.63,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 183.02,
           "z": 598.87,
-          "radius": 3.1963649,
+          "radius": 3.04,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 211.84,
           "z": 592.04,
-          "radius": 3.5325136,
+          "radius": 3.36,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 254.47,
           "z": 620.57,
-          "radius": 6.857007,
+          "radius": 6.53,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 301.55,
           "z": 514.01,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 304.26,
           "z": 506.45,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 312.39,
           "z": 518.87,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 322.24,
           "z": 506.46,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 324.12,
           "z": 516.06,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 300.82,
           "z": 526.47,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 298.27,
           "z": 499.31,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 318.57,
           "z": 531.17,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 328.22,
           "z": 526.04,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 308.11,
           "z": 537.8,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 313.13,
           "z": 494.68,
-          "radius": 8.992282,
+          "radius": 8.56,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 192.33,
           "z": 579.61,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 184.09,
           "z": 577.29,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 190.94,
           "z": 574.98,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 181.39,
           "z": 583.22,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 192.73,
           "z": 587.05,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 188.09,
           "z": 598.66,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 181.1,
           "z": 601.51,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 177.71,
           "z": 596.78,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 180.56,
           "z": 587.89,
-          "radius": 2.7765503,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 281.38,
           "z": 604.82,
-          "radius": 2.7767506,
+          "radius": 2.64,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 247.44,
           "z": 571.05,
-          "radius": 1.05685,
+          "radius": 1.01,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 208.36,
           "z": 596.14,
-          "radius": 2.4887505,
+          "radius": 2.37,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 207.34,
           "z": 564.23,
-          "radius": 1.7970997,
+          "radius": 1.71,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 235.91,
           "z": 551.35,
-          "radius": 2.5477,
+          "radius": 2.43,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 267.88,
           "z": 517.78,
-          "radius": 0.87729985,
+          "radius": 0.84,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 185.36,
           "z": 497.39,
-          "radius": 6.305201,
+          "radius": 6,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 216.35,
           "z": 540.41,
-          "radius": 2.83795,
+          "radius": 2.7,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": -74.18,
           "z": -130.48,
-          "radius": 0.79359955,
+          "radius": 3.17,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 755.5,
           "z": 660.41,
-          "radius": 1.1041002,
+          "radius": 1.67,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 804.02,
           "z": 571.48,
-          "radius": 6.779651,
+          "radius": 10.28,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 779.25,
           "z": 602.32,
-          "radius": 6.779651,
+          "radius": 10.28,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 812.73,
           "z": 586.74,
-          "radius": 5.4474998,
+          "radius": 8.26,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 770.48,
           "z": 682.01,
-          "radius": 4.3544507,
+          "radius": 6.6,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 837.52,
           "z": 717.97,
-          "radius": 2.7542503,
+          "radius": 4.18,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 866.14,
           "z": 703.91,
-          "radius": 7.5309997,
+          "radius": 11.42,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 764.05,
           "z": 710.62,
-          "radius": 2.7006993,
+          "radius": 4.09,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 789.19,
           "z": 656.28,
-          "radius": 4.5484004,
+          "radius": 6.9,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 737.5,
           "z": 655.67,
-          "radius": 4.346351,
+          "radius": 6.59,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 705.81,
           "z": 653.3,
-          "radius": 4.346351,
+          "radius": 6.59,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 746.51,
           "z": 697.07,
-          "radius": 1.4820997,
+          "radius": 2.25,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 743.31,
           "z": 712.05,
-          "radius": 1.7269001,
+          "radius": 2.62,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 862.4,
           "z": 545.49,
-          "radius": 3.5201497,
+          "radius": 5.34,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 859.58,
           "z": 554.98,
-          "radius": 3.5201497,
+          "radius": 5.34,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 855.57,
           "z": 564.34,
-          "radius": 3.5201497,
+          "radius": 5.34,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 851.8,
           "z": 573.34,
-          "radius": 3.5201497,
+          "radius": 5.34,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": 10.86,
           "z": -24.5,
-          "radius": 0.64689964,
+          "radius": 2.59,
           "locationId": 6,
           "effectId": 1
         },
         {
           "x": -6.42,
           "z": 14.68,
-          "radius": 0.90115005,
+          "radius": 3.6,
           "locationId": 6,
           "effectId": 1
         },
         {
           "x": 356.79,
           "z": 853.64,
-          "radius": 2.570326,
+          "radius": 2.33,
           "locationId": 8,
           "effectId": 1
         },
         {
           "x": 359.45,
           "z": 857.01,
-          "radius": 2.570326,
+          "radius": 2.33,
           "locationId": 8,
           "effectId": 1
         },
         {
           "x": 327.36,
           "z": 878.83,
-          "radius": 4.694924,
+          "radius": 4.25,
           "locationId": 8,
           "effectId": 1
         },
         {
           "x": 461.1,
           "z": 979.19,
-          "radius": 3.219101,
+          "radius": 2.97,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 573.03,
           "z": 1012.09,
-          "radius": 10.058702,
+          "radius": 9.29,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 580.04,
           "z": 1032.78,
-          "radius": 10.058702,
+          "radius": 9.29,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 584.22,
           "z": 1020.71,
-          "radius": 5.3312016,
+          "radius": 4.92,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 447.4,
           "z": 1034.89,
-          "radius": 0.5704,
+          "radius": 0.53,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 447.08,
           "z": 1033.55,
-          "radius": 0.7792001,
+          "radius": 0.72,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 445.62,
           "z": 1034.84,
-          "radius": 0.7792001,
+          "radius": 0.72,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 473.06,
           "z": 1084,
-          "radius": 1.0622501,
+          "radius": 0.98,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 484.46,
           "z": 1088.81,
-          "radius": 0.35845003,
+          "radius": 0.33,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 536.08,
           "z": 1068.59,
-          "radius": 2.7857502,
+          "radius": 2.57,
           "locationId": 9,
           "effectId": 1
         },
         {
           "x": 177.83,
           "z": 755.03,
-          "radius": 2.8213,
+          "radius": 2.51,
           "locationId": 10,
           "effectId": 1
         },
         {
           "x": 735,
           "z": 1146.24,
-          "radius": 0.7467999,
+          "radius": 0.66,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 736.58,
           "z": 1128.3,
-          "radius": 0.871,
+          "radius": 0.77,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 727.28,
           "z": 1127.71,
-          "radius": 1.8070002,
+          "radius": 1.6,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 736.88,
           "z": 1135.82,
-          "radius": 0.736713,
+          "radius": 0.65,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 716.34,
           "z": 1151.19,
-          "radius": 1.0653999,
+          "radius": 0.94,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 736.32,
           "z": 1139.54,
-          "radius": 0.736713,
+          "radius": 0.65,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 706.22,
           "z": 1170.98,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 708.58,
           "z": 1177.28,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 708.21,
           "z": 1161.27,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 698.76,
           "z": 1187.8,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 717.14,
           "z": 1194.39,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 689.63,
           "z": 1199.08,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 681.97,
           "z": 1181.19,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 687.99,
           "z": 1171.5,
-          "radius": 1.723008,
+          "radius": 1.52,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 667.02,
           "z": 1169.84,
-          "radius": 3.0017524,
+          "radius": 2.66,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 647.75,
           "z": 1161.24,
-          "radius": 2.0509856,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 649.24,
           "z": 1167.53,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 664.52,
           "z": 1149.23,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 743.46,
           "z": 1203.33,
-          "radius": 0.6748542,
+          "radius": 0.6,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 744,
           "z": 1178.63,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 628.24,
           "z": 1232.2,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 592.95,
           "z": 1229.3,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 562.38,
           "z": 1208.2,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 577.53,
           "z": 1194.13,
-          "radius": 0.7542031,
+          "radius": 0.67,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 574.49,
           "z": 1222.36,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 585.88,
           "z": 1222.78,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 586.25,
           "z": 1223.22,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 584.75,
           "z": 1226.82,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 586.42,
           "z": 1226.9,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 584.73,
           "z": 1221.7,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 592.37,
           "z": 1232.59,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 600.05,
           "z": 1221.56,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 596.86,
           "z": 1220.9,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 660.95,
           "z": 1190.98,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 657.31,
           "z": 1194.95,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 650.88,
           "z": 1192.99,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 647.95,
           "z": 1195.95,
-          "radius": 1.9132007,
+          "radius": 1.69,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 722.9,
           "z": 1163.72,
-          "radius": 1.0080788,
+          "radius": 0.89,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 726.43,
           "z": 1165.92,
-          "radius": 1.3255789,
+          "radius": 1.17,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 742.99,
           "z": 1194.69,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 596.96,
           "z": 1193.77,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 593.79,
           "z": 1208.26,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 556.13,
           "z": 1193.46,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 593.28,
           "z": 1209.66,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 660.73,
           "z": 1213.47,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 660.59,
           "z": 1214.47,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 717.69,
           "z": 1155.48,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 739.05,
           "z": 1212.41,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 733.88,
           "z": 1211.76,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 670.83,
           "z": 1212.21,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 674.27,
           "z": 1215.62,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 670.78,
           "z": 1218.69,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 680.79,
           "z": 1215.9,
-          "radius": 0.9823462,
+          "radius": 0.87,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 674.27,
           "z": 1237.75,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 685.6,
           "z": 1212.49,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 687.16,
           "z": 1215.43,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 701.41,
           "z": 1211.97,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 708.41,
           "z": 1211.94,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 723.05,
           "z": 1214.36,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 740.84,
           "z": 1205.51,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 739.87,
           "z": 1197.72,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 736.03,
           "z": 1190.86,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 732.53,
           "z": 1186.64,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 728.69,
           "z": 1174.95,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 740.14,
           "z": 1174.24,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 729.29,
           "z": 1170.59,
-          "radius": 1.2549952,
+          "radius": 1.11,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 674.75,
           "z": 1229.39,
-          "radius": 1.9948897,
+          "radius": 1.77,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 677.14,
           "z": 1207.25,
-          "radius": 2.0473006,
+          "radius": 1.81,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 595.02,
           "z": 1201.19,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 589.93,
           "z": 1196.93,
-          "radius": 1.1918508,
+          "radius": 1.05,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": 575.27,
           "z": 1418.13,
-          "radius": 1.1666502,
+          "radius": 1.12,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 570.8,
           "z": 1419.41,
-          "radius": 1.9528,
+          "radius": 1.88,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 589.32,
           "z": 1429.61,
-          "radius": 1.8736001,
+          "radius": 1.8,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 589.35,
           "z": 1443.11,
-          "radius": 2.1737497,
+          "radius": 2.09,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 588.07,
           "z": 1463.76,
-          "radius": 0.6527502,
+          "radius": 0.63,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 679,
           "z": 1451.08,
-          "radius": 0.64240026,
+          "radius": 0.62,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 617.67,
           "z": 1490.66,
-          "radius": 2.0602777,
-          "locationId": 12,
-          "effectId": 1
-        },
-        {
-          "x": 617.67,
-          "z": 1490.66,
-          "radius": 1.7043997,
+          "radius": 1.98,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 676.4,
           "z": 1428.74,
-          "radius": 1.0784514,
+          "radius": 1.04,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 676.03,
           "z": 1425.4,
-          "radius": 0.887354,
+          "radius": 0.85,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 586.3,
           "z": 1409.66,
-          "radius": 6.0942483,
+          "radius": 5.85,
           "locationId": 12,
           "effectId": 1
         },
         {
           "x": 579.34,
           "z": 1760.91,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 553.62,
           "z": 1746.83,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 489.5,
           "z": 1742.25,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 503.7,
           "z": 1754.52,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 449.59,
           "z": 1743.01,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 446.94,
           "z": 1752.23,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 494.21,
           "z": 1786,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 532.12,
           "z": 1792.8,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 622.55,
           "z": 1805.83,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 623.75,
           "z": 1785.35,
-          "radius": 4.8831143,
+          "radius": 4.44,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 627.92,
           "z": 1774.46,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 625.28,
           "z": 1763.29,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 619.69,
           "z": 1751.21,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 608.86,
           "z": 1773.87,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 387.9,
           "z": 1775.26,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 374.41,
           "z": 1774.92,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 384.3,
           "z": 1784.28,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 394.99,
           "z": 1791.9,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 401.32,
           "z": 1781.4,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 393.22,
           "z": 1754.22,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 381.36,
           "z": 1754.2,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 368.44,
           "z": 1749.41,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 358.01,
           "z": 1755.3,
-          "radius": 6.5810513,
+          "radius": 5.98,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 577.29,
           "z": 1756.93,
-          "radius": 4.79095,
+          "radius": 4.36,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 577.82,
           "z": 1799.73,
-          "radius": 5.748182,
+          "radius": 5.23,
           "locationId": 13,
           "effectId": 1
         },
         {
           "x": 25.87,
           "z": -5.13,
-          "radius": 2.2545495,
+          "radius": 9.02,
           "locationId": 16,
           "effectId": 1
         },
         {
           "x": -52.55,
           "z": -2.74,
-          "radius": 0.25,
+          "radius": 1,
           "locationId": 18,
           "effectId": 1
         },
         {
           "x": -2.73,
           "z": 16.09,
-          "radius": 0.61675,
+          "radius": 2.47,
           "locationId": 18,
           "effectId": 1
         },
         {
           "x": -24.64,
           "z": 12.78,
-          "radius": 0.4277499,
+          "radius": 1.71,
           "locationId": 18,
           "effectId": 1
         }
@@ -3373,63 +3450,21 @@
         {
           "x": 174.1,
           "z": 797.26,
-          "radius": 25.945011,
+          "radius": 44.45,
           "locationId": 10,
-          "effectId": 1
-        },
-        {
-          "x": 174.1,
-          "z": 797.26,
-          "radius": 50,
-          "locationId": 10,
-          "effectId": 1
-        },
-        {
-          "x": 174.1,
-          "z": 797.26,
-          "radius": 12.5,
-          "locationId": 10,
-          "effectId": 1
-        },
-        {
-          "x": 564.09,
-          "z": 1214.95,
-          "radius": 32.5753,
-          "locationId": 11,
           "effectId": 1
         },
         {
           "x": 591.08,
           "z": 1216.04,
-          "radius": 121.77016,
-          "locationId": 11,
-          "effectId": 1
-        },
-        {
-          "x": 583.04,
-          "z": 1225.07,
-          "radius": 61.27754,
-          "locationId": 11,
-          "effectId": 1
-        },
-        {
-          "x": 674.84,
-          "z": 1245.02,
-          "radius": 18.101387,
-          "locationId": 11,
-          "effectId": 1
-        },
-        {
-          "x": 674.22,
-          "z": 1240.98,
-          "radius": 18.101387,
+          "radius": 107.74,
           "locationId": 11,
           "effectId": 1
         },
         {
           "x": -41.31,
           "z": -10.8,
-          "radius": 6.672499,
+          "radius": 26.69,
           "locationId": 17,
           "effectId": 1
         }
@@ -3454,6 +3489,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0004",
       "x": 451.34375,
       "y": 21.927013,
       "z": 328.86957,
@@ -3480,6 +3516,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0005",
       "x": 469.7779,
       "y": 19.09596,
       "z": 328.5097,
@@ -3502,6 +3539,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0006",
       "x": 558.7849,
       "y": 15.43523,
       "z": 349.16092,
@@ -3523,6 +3561,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "ecs_inventory_box_0007",
       "x": 513.8242,
       "y": 7.8556085,
       "z": 316.33337,
@@ -3544,6 +3583,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0008",
       "x": 484.50916,
       "y": 0.44103634,
       "z": 290.57227,
@@ -3565,6 +3605,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0009",
       "x": 524.5057,
       "y": 4.249192,
       "z": 359.11264,
@@ -3596,6 +3637,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "ecs_inventory_box_0010",
       "x": 494.73715,
       "y": 3.3068185,
       "z": 372.82065,
@@ -3617,6 +3659,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "ecs_inventory_box_0011",
       "x": 446.5384,
       "y": 0.5661131,
       "z": 351.46643,
@@ -3638,6 +3681,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0012",
       "x": 453.72076,
       "y": 15.607697,
       "z": 313.53253,
@@ -3669,6 +3713,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0013",
       "x": 447.89655,
       "y": 2.4800687,
       "z": 305.49188,
@@ -3696,6 +3741,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0014",
       "x": 409.93414,
       "y": -5.0166993,
       "z": 292.08423,
@@ -3718,6 +3764,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0015",
       "x": 385.9567,
       "y": -15.90518,
       "z": 260.34717,
@@ -3749,6 +3796,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "ecs_inventory_box_0016",
       "x": 384.0553,
       "y": -17.233898,
       "z": 252.29071,
@@ -3780,6 +3828,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0017",
       "x": 393.13818,
       "y": -16.7942,
       "z": 259.13507,
@@ -3816,6 +3865,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0018",
       "x": 408.92755,
       "y": -29.689302,
       "z": 207.16422,
@@ -3842,6 +3892,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0019",
       "x": 437.6814,
       "y": -18.666636,
       "z": 243.78824,
@@ -3863,6 +3914,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "ecs_inventory_box_0020",
       "x": 487.40997,
       "y": -2.9586098,
       "z": 285.02872,
@@ -3884,6 +3936,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0021",
       "x": 412.06003,
       "y": 4.6385155,
       "z": 343.76196,
@@ -3910,6 +3963,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "ecs_inventory_box_0022",
       "x": 485.57455,
       "y": 1.8178682,
       "z": 401.0379,
@@ -3931,6 +3985,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "ecs_inventory_box_0023",
       "x": 459.24005,
       "y": 20.353325,
       "z": 448.31647,
@@ -4425,6 +4480,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": 544.41785,
       "y": -8.157509,
       "z": 601.4689,
@@ -4446,6 +4502,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 444.6956,
       "y": -1.8175246,
       "z": 606.53674,
@@ -4477,6 +4534,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 448.53708,
       "y": 2.5135498,
       "z": 594.5606,
@@ -4508,6 +4566,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 403.98923,
       "y": 0.2634549,
       "z": 604.427,
@@ -4529,6 +4588,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 444.7474,
       "y": 8.856633,
       "z": 634.0242,
@@ -4561,6 +4621,7 @@
         "stalker",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 461.99606,
       "y": 8.606337,
       "z": 621.45013,
@@ -4597,6 +4658,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 483.01157,
       "y": 4.79549,
       "z": 614.158,
@@ -4638,6 +4700,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 494.61108,
       "y": 5.7472167,
       "z": 601.79584,
@@ -4664,6 +4727,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 501.9055,
       "y": 0.039913654,
       "z": 569.6669,
@@ -4685,6 +4749,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 520.4813,
       "y": -1.4513674,
       "z": 573.4171,
@@ -4706,6 +4771,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 544.7438,
       "y": -9.588938,
       "z": 568.8483,
@@ -4737,6 +4803,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 496.80966,
       "y": -2.8645093,
       "z": 540.92236,
@@ -4765,6 +4832,7 @@
         "dolg",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 446.38068,
       "y": -0.091402054,
       "z": 541.08154,
@@ -4797,6 +4865,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 441.68127,
       "y": -1.954479,
       "z": 555.67444,
@@ -4823,6 +4892,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 429.45465,
       "y": 0.40516114,
       "z": 609.22095,
@@ -4849,6 +4919,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 466.77307,
       "y": 6.7222843,
       "z": 580.6474,
@@ -4870,6 +4941,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 453.32578,
       "y": 9.482691,
       "z": 569.8572,
@@ -4906,6 +4978,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 453.03662,
       "y": 0.539999,
       "z": 553.82446,
@@ -4927,6 +5000,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 473.82483,
       "y": 0.016326722,
       "z": 574.3911,
@@ -4959,6 +5033,7 @@
         "stalker",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0022",
       "x": 497.58856,
       "y": 7.6,
       "z": 635.8958,
@@ -4980,6 +5055,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0023",
       "x": 479.3615,
       "y": 0.91349936,
       "z": 657.5422,
@@ -5011,6 +5087,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0024",
       "x": 508.08423,
       "y": -2.7074523,
       "z": 658.6918,
@@ -5037,6 +5114,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0025",
       "x": 443.81097,
       "y": -3.797424,
       "z": 646.5387,
@@ -5063,6 +5141,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0026",
       "x": 410.95612,
       "y": -3.7967567,
       "z": 625.0715,
@@ -5089,6 +5168,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0027",
       "x": 494.83682,
       "y": -2.7130344,
       "z": 640.7291,
@@ -5667,6 +5747,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 322.88638,
       "y": -0.29997346,
       "z": 587.8611,
@@ -5693,6 +5774,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 281.36423,
       "y": 7.511001,
       "z": 604.88025,
@@ -5714,6 +5796,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 238.16449,
       "y": 7.3085184,
       "z": 604.5516,
@@ -5746,6 +5829,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 257.5678,
       "y": 1.4303229,
       "z": 591.08,
@@ -5772,6 +5856,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 267.4187,
       "y": 0.22131133,
       "z": 571.0649,
@@ -5798,6 +5883,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 255.53171,
       "y": 4.825009,
       "z": 562.3592,
@@ -5830,6 +5916,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 246.9978,
       "y": -0.04998088,
       "z": 582.5647,
@@ -5856,6 +5943,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 243.43239,
       "y": 5.84931,
       "z": 572.0311,
@@ -5883,6 +5971,7 @@
         "dolg",
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 240.70593,
       "y": 2.50001,
       "z": 573.44824,
@@ -5924,6 +6013,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 228.02116,
       "y": 4.7683716E-07,
       "z": 584.61017,
@@ -5950,6 +6040,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 249.07565,
       "y": -2.5203102,
       "z": 570.7192,
@@ -5971,6 +6062,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 243.12814,
       "y": 8.05293,
       "z": 573.5805,
@@ -5992,6 +6084,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 236.42812,
       "y": 5,
       "z": 572.46515,
@@ -6018,6 +6111,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 244.82245,
       "y": -0.04563284,
       "z": 566.0778,
@@ -6044,6 +6138,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 207.4834,
       "y": 5.5852995,
       "z": 595.82336,
@@ -6070,6 +6165,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 188.2505,
       "y": 1.7938406,
       "z": 581.9065,
@@ -6096,6 +6192,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 207.46973,
       "y": 0.50499296,
       "z": 564.6671,
@@ -6122,6 +6219,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 236.10696,
       "y": 7.419851,
       "z": 551.163,
@@ -6148,6 +6246,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 268.44165,
       "y": 0.4542153,
       "z": 517.8986,
@@ -6174,6 +6273,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 185.3557,
       "y": 1.063716,
       "z": 497.43076,
@@ -6201,6 +6301,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 196.83148,
       "y": 2.4749146,
       "z": 514.31305,
@@ -6222,6 +6323,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 186.81969,
       "y": -0.00019067526,
       "z": 530.7389,
@@ -6248,6 +6350,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0022",
       "x": 205.93579,
       "y": 1.3723242,
       "z": 527.94116,
@@ -6274,6 +6377,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "level_prefix_inventory_box_0023",
       "x": 228.14682,
       "y": -0.4951942,
       "z": 563.28644,
@@ -6295,6 +6399,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0024",
       "x": 195.60947,
       "y": 1.1030215,
       "z": 529.1587,
@@ -6316,6 +6421,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0025",
       "x": 216.20497,
       "y": 4.188077,
       "z": 540.5233,
@@ -6337,6 +6443,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0026",
       "x": 201.4823,
       "y": -0.00016307831,
       "z": 522.5509,
@@ -6363,6 +6470,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0027",
       "x": 196.70325,
       "y": 6.4828296,
       "z": 524.20435,
@@ -6503,6 +6611,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": -115.23913,
       "y": -14.598963,
       "z": -21.738256,
@@ -6534,6 +6643,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": -40.63336,
       "y": -3.8568487,
       "z": 13.869747,
@@ -6565,6 +6675,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": -40.650246,
       "y": -5.623809,
       "z": -41.143383,
@@ -6586,6 +6697,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": -112.31246,
       "y": -16.638184,
       "z": -29.319983,
@@ -6612,6 +6724,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": -73.984245,
       "y": 1.2624223,
       "z": -132.77516,
@@ -6844,6 +6957,7 @@
         "stalker",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": 704.2436,
       "y": 6.7961583,
       "z": 655.7224,
@@ -6875,6 +6989,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 775.6232,
       "y": -3.9576442,
       "z": 603.8751,
@@ -6896,6 +7011,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 786.8456,
       "y": -0.14400226,
       "z": 578.4454,
@@ -6932,6 +7048,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 814.10016,
       "y": -4.3293347,
       "z": 588.35516,
@@ -6959,6 +7076,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 837.84607,
       "y": 3.5948615,
       "z": 550.5021,
@@ -6995,6 +7113,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 737.621,
       "y": 0.9781678,
       "z": 512.3823,
@@ -7027,6 +7146,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 720.8407,
       "y": 0.96748817,
       "z": 531.13965,
@@ -7064,6 +7184,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 714.5874,
       "y": -1.385626,
       "z": 583.3307,
@@ -7085,6 +7206,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 767.5072,
       "y": -0.87108576,
       "z": 628.36597,
@@ -7116,6 +7238,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 780.7124,
       "y": 5.61407,
       "z": 655.86584,
@@ -7147,6 +7270,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 774.01337,
       "y": -0.36937565,
       "z": 681.56445,
@@ -7178,6 +7302,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 789.09485,
       "y": 2.1153283,
       "z": 741.01764,
@@ -7204,6 +7329,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 834.0951,
       "y": -0.72567177,
       "z": 719.46155,
@@ -7240,6 +7366,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 871.9579,
       "y": 3.8584468,
       "z": 706.41406,
@@ -7286,6 +7413,7 @@
       "communities": [
         "military"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 846.80615,
       "y": 1.6466949,
       "z": 636.6572,
@@ -7307,6 +7435,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 825.75244,
       "y": -3.1129699,
       "z": 613.19434,
@@ -7338,6 +7467,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 843.1721,
       "y": 0.15276384,
       "z": 600.6603,
@@ -7364,6 +7494,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 866.7937,
       "y": 5.8316,
       "z": 613.4282,
@@ -7395,6 +7526,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 855.9013,
       "y": 7.841399,
       "z": 614.71735,
@@ -7421,6 +7553,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 857.30347,
       "y": 0.23350334,
       "z": 618.155,
@@ -7447,6 +7580,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 841.82544,
       "y": -4.5665,
       "z": 624.8022,
@@ -7488,6 +7622,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 802.92975,
       "y": 1.5300825,
       "z": 626.13477,
@@ -7519,6 +7654,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 830.61975,
       "y": 0.174963,
       "z": 681.1231,
@@ -7550,6 +7686,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0022",
       "x": 842.9569,
       "y": 8.003735,
       "z": 681.61926,
@@ -7586,6 +7723,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0023",
       "x": 829.97345,
       "y": 4.22302,
       "z": 704.9802,
@@ -7612,6 +7750,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0024",
       "x": 784.92975,
       "y": -1.9960215,
       "z": 704.94214,
@@ -7643,6 +7782,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0025",
       "x": 778.58716,
       "y": -3.0489664,
       "z": 692.85974,
@@ -7675,6 +7815,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0026",
       "x": 796.19556,
       "y": 5.1244297,
       "z": 720.0412,
@@ -7701,6 +7842,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0027",
       "x": 763.593,
       "y": -3.2485242,
       "z": 710.84674,
@@ -7732,6 +7874,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0028",
       "x": 777.35376,
       "y": 0.07814479,
       "z": 690.2722,
@@ -7758,6 +7901,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0029",
       "x": 798.6516,
       "y": -0.5772412,
       "z": 699.83936,
@@ -7784,6 +7928,7 @@
       "communities": [
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0030",
       "x": 802.3843,
       "y": -2.91854,
       "z": 713.9197,
@@ -7820,6 +7965,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0031",
       "x": 790.8799,
       "y": -2.0730672,
       "z": 654.2264,
@@ -7849,6 +7995,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0034",
       "x": 799.8363,
       "y": 2.060771,
       "z": 689.9971,
@@ -7873,6 +8020,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0035",
       "x": 799.5641,
       "y": 1.0227599,
       "z": 686.9821,
@@ -7897,6 +8045,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0036",
       "x": 799.2976,
       "y": 0.9719997,
       "z": 688.2922,
@@ -8204,6 +8353,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box",
       "x": -50.322456,
       "y": -12.860178,
       "z": -23.699596,
@@ -8240,6 +8390,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 42.41241,
       "y": -5.1999254,
       "z": -19.782488,
@@ -8274,6 +8425,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 28.27998,
       "y": -12.495129,
       "z": 39.004128,
@@ -8300,6 +8452,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 6.794335,
       "y": -12.428187,
       "z": 16.041426,
@@ -8542,6 +8695,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 460.96295,
       "y": 4.85119,
       "z": 849.7844,
@@ -8583,6 +8737,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 504.54968,
       "y": 3.2509167,
       "z": 798.5401,
@@ -8615,6 +8770,7 @@
         "stalker",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 468.02722,
       "y": 1.3649302,
       "z": 807.6936,
@@ -8656,6 +8812,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 478.53293,
       "y": 0.11877847,
       "z": 824.0356,
@@ -8702,6 +8859,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 469.93225,
       "y": 0.05084431,
       "z": 827.7147,
@@ -8723,6 +8881,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 475.82056,
       "y": -0.010018349,
       "z": 838.2476,
@@ -8764,6 +8923,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 474.1826,
       "y": -0.1260229,
       "z": 844.7524,
@@ -8805,6 +8965,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 455.391,
       "y": 3.7166202,
       "z": 842.5676,
@@ -8831,6 +8992,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 461.26202,
       "y": 0.09865451,
       "z": 855.03235,
@@ -8857,6 +9019,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 450.4254,
       "y": 14.686599,
       "z": 858.1279,
@@ -8878,6 +9041,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 452.22525,
       "y": 0.09997344,
       "z": 858.3487,
@@ -8914,6 +9078,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 457.93832,
       "y": -2.4199486E-05,
       "z": 865.2021,
@@ -8945,6 +9110,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 453.1447,
       "y": -2.360344E-05,
       "z": 863.83875,
@@ -8976,6 +9142,7 @@
       "communities": [
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 453.48465,
       "y": -2.4080276E-05,
       "z": 842.25867,
@@ -8997,6 +9164,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 439.17175,
       "y": 0.05832529,
       "z": 844.69653,
@@ -9020,6 +9188,7 @@
         "bandit",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 416.24908,
       "y": -2.3841858E-05,
       "z": 873.307,
@@ -9043,6 +9212,7 @@
         "ecolog",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 429.118,
       "y": -2.336502E-05,
       "z": 869.4873,
@@ -9064,6 +9234,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 448.83673,
       "y": 0.04289049,
       "z": 851.5758,
@@ -9090,6 +9261,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 453.22064,
       "y": 4.65166,
       "z": 856.89923,
@@ -9112,6 +9284,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 468.901,
       "y": 0.46187663,
       "z": 819.8494,
@@ -9185,6 +9358,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box",
       "x": 417.74466,
       "y": -2.9534101E-05,
       "z": 862.32465,
@@ -9213,6 +9387,7 @@
         "freedom",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 410.04535,
       "y": -0.0043396265,
       "z": 866.11584,
@@ -9237,6 +9412,7 @@
         "killer",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 382.39734,
       "y": 0.15800075,
       "z": 869.03015,
@@ -9268,6 +9444,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 381.45456,
       "y": 3.2098446,
       "z": 861.0311,
@@ -9299,6 +9476,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 376.41696,
       "y": -0.32804674,
       "z": 861.91583,
@@ -9335,6 +9513,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 367.19824,
       "y": -2.5711059E-05,
       "z": 860.1279,
@@ -9366,6 +9545,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 357.92004,
       "y": -2.5711059E-05,
       "z": 851.59973,
@@ -9403,6 +9583,7 @@
         "stalker",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 355.2743,
       "y": 0.5999999,
       "z": 854.30475,
@@ -9426,6 +9607,7 @@
         "killer",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 352.56958,
       "y": 0,
       "z": 859.69977,
@@ -9447,6 +9629,7 @@
       "communities": [
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 344.58295,
       "y": 1.89984,
       "z": 855.84607,
@@ -9466,6 +9649,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 344.4366,
       "y": 1.8447214,
       "z": 852.2209,
@@ -9489,6 +9673,7 @@
         "ecolog",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 332.8642,
       "y": 0.25282452,
       "z": 853.35297,
@@ -9512,6 +9697,7 @@
         "killer",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 324.08728,
       "y": 0,
       "z": 851.91736,
@@ -9548,6 +9734,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 338.86255,
       "y": -0.10000002,
       "z": 848.58093,
@@ -9579,6 +9766,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 344.82547,
       "y": 4.5581093,
       "z": 841.9842,
@@ -9602,6 +9790,7 @@
         "killer",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 347.68887,
       "y": 0.032865167,
       "z": 845.58057,
@@ -9630,6 +9819,7 @@
         "killer",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 338.3751,
       "y": -4.5061483,
       "z": 849.76605,
@@ -9656,6 +9846,7 @@
       "communities": [
         "ecolog"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 328.94766,
       "y": 0,
       "z": 859.59534,
@@ -9687,6 +9878,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 338.4049,
       "y": 8.373659,
       "z": 873.10767,
@@ -9708,6 +9900,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 325.43533,
       "y": -0.3999998,
       "z": 878.8407,
@@ -9744,6 +9937,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 356.1985,
       "y": 0.28526393,
       "z": 877.3156,
@@ -9771,6 +9965,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 362.53952,
       "y": 2.96034,
       "z": 869.3861,
@@ -9793,6 +9988,7 @@
         "stalker",
         "bandit"
       ],
+      "spawnName": "level_prefix_inventory_box_0022",
       "x": 341.83344,
       "y": -0.10000727,
       "z": 840.05597,
@@ -9824,6 +10020,7 @@
       "communities": [
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0023",
       "x": 398.91003,
       "y": -0.3880917,
       "z": 786.82715,
@@ -9847,6 +10044,7 @@
         "killer",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0024",
       "x": 348.7418,
       "y": 6.1392097,
       "z": 857.42865,
@@ -9873,6 +10071,7 @@
       "communities": [
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0025",
       "x": 331.695,
       "y": 4.799969,
       "z": 840.0978,
@@ -10087,6 +10286,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": 461.94006,
       "y": -17.684923,
       "z": 977.50824,
@@ -10120,6 +10320,7 @@
         "freedom",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 487.31897,
       "y": -11.575913,
       "z": 993.5049,
@@ -10143,6 +10344,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 492.82385,
       "y": -3.1584587,
       "z": 984.0619,
@@ -10171,6 +10373,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 473.44965,
       "y": -6.3694863,
       "z": 1017.18677,
@@ -10199,6 +10402,7 @@
         "freedom",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 480.52255,
       "y": -17.067934,
       "z": 1040.0327,
@@ -10227,6 +10431,7 @@
         "freedom",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 473.09418,
       "y": -6.402273,
       "z": 1053.4172,
@@ -10265,6 +10470,7 @@
         "freedom",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 465.3112,
       "y": -21.667517,
       "z": 1051.6626,
@@ -10288,6 +10494,7 @@
         "freedom",
         "killer"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 458.37857,
       "y": -22.099613,
       "z": 1044.7108,
@@ -10315,6 +10522,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 446.32346,
       "y": -22.045952,
       "z": 1033.9672,
@@ -10337,6 +10545,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 472.65475,
       "y": -1.205971,
       "z": 1084.0654,
@@ -10365,6 +10574,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 484.38342,
       "y": 5.645489,
       "z": 1088.8951,
@@ -10388,6 +10598,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 509.07104,
       "y": -15.016382,
       "z": 1071.1434,
@@ -10407,6 +10618,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 535.8819,
       "y": -20.366495,
       "z": 1069.1194,
@@ -10440,6 +10652,7 @@
         "freedom",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 542.23663,
       "y": -2.9113038,
       "z": 1088.1882,
@@ -10467,6 +10680,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 575.32135,
       "y": -3.2235906,
       "z": 1060.6954,
@@ -10494,6 +10708,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0014",
       "x": 574.8073,
       "y": -3.9189227,
       "z": 1049.6671,
@@ -10518,6 +10733,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0015",
       "x": 524.00916,
       "y": -17.948814,
       "z": 1042.1259,
@@ -10545,6 +10761,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0016",
       "x": 571.14825,
       "y": -11.111899,
       "z": 1039.2307,
@@ -10572,6 +10789,7 @@
         "stalker",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0017",
       "x": 573.41705,
       "y": -11.51286,
       "z": 1010.3831,
@@ -10603,6 +10821,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0018",
       "x": 555.88794,
       "y": -2.6280003,
       "z": 1005.47675,
@@ -10624,6 +10843,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0019",
       "x": 518.52356,
       "y": 1.9695342,
       "z": 1002.07776,
@@ -10655,6 +10875,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0020",
       "x": 569.4783,
       "y": -12.566817,
       "z": 997.78455,
@@ -10676,6 +10897,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0021",
       "x": 579.84216,
       "y": -9.336385,
       "z": 995.3133,
@@ -10702,6 +10924,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0022",
       "x": 576.1579,
       "y": -3.006149,
       "z": 1003.8387,
@@ -10733,6 +10956,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0023",
       "x": 563.0458,
       "y": -6.812568,
       "z": 968.4426,
@@ -10759,6 +10983,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0024",
       "x": 536.00684,
       "y": -3.3329756,
       "z": 971.3142,
@@ -10780,6 +11005,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0025",
       "x": 507.54596,
       "y": -11.548084,
       "z": 977.7511,
@@ -10806,6 +11032,7 @@
       "communities": [
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0026",
       "x": 567.36664,
       "y": -7.106713,
       "z": 988.07904,
@@ -10828,6 +11055,7 @@
         "stalker",
         "dolg"
       ],
+      "spawnName": "level_prefix_inventory_box_0027",
       "x": 526.7112,
       "y": -18.872488,
       "z": 1020.4279,
@@ -10852,6 +11080,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0033",
       "x": 537.761,
       "y": -5.4890985,
       "z": 980.13965,
@@ -10881,6 +11110,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0034",
       "x": 538.21375,
       "y": -5.4890995,
       "z": 980.5981,
@@ -11432,6 +11662,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 170.03407,
       "y": -9.066867,
       "z": 729.3767,
@@ -11457,6 +11688,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 157.36044,
       "y": -12.364481,
       "z": 742.13824,
@@ -11481,6 +11713,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 178.97662,
       "y": -3.3730378,
       "z": 755.2909,
@@ -11509,6 +11742,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 178.8934,
       "y": 0.61290705,
       "z": 773.14935,
@@ -11538,6 +11772,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 197.72003,
       "y": 1.5344738,
       "z": 769.60596,
@@ -11567,6 +11802,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 205.92242,
       "y": 1.4287739,
       "z": 765.7056,
@@ -11595,6 +11831,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0006",
       "x": 215.79552,
       "y": -5.776479,
       "z": 777.047,
@@ -11620,6 +11857,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0007",
       "x": 199.21971,
       "y": 0.0400424,
       "z": 785.5472,
@@ -11650,6 +11888,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0008",
       "x": 209.88895,
       "y": -3.1323657,
       "z": 810.7434,
@@ -11679,6 +11918,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0009",
       "x": 191.82396,
       "y": 1.5838304,
       "z": 808.5506,
@@ -11704,6 +11944,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0010",
       "x": 191.5714,
       "y": 9.916481,
       "z": 794.08673,
@@ -11723,6 +11964,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0011",
       "x": 188.04773,
       "y": 1.4680535,
       "z": 766.7593,
@@ -11747,6 +11989,7 @@
         "dolg",
         "freedom"
       ],
+      "spawnName": "level_prefix_inventory_box_0012",
       "x": 167.16971,
       "y": -13.130678,
       "z": 741.33685,
@@ -11772,6 +12015,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0013",
       "x": 189.09067,
       "y": -11.537548,
       "z": 743.9446,
@@ -11877,6 +12121,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 672.5973,
       "y": -50.869194,
       "z": 1171.3381,
@@ -11896,6 +12141,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 732.2074,
       "y": -51.87644,
       "z": 1123.453,
@@ -11921,6 +12167,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 733.98663,
       "y": -50.22308,
       "z": 1138.6254,
@@ -11956,6 +12203,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 703.8071,
       "y": -54.530987,
       "z": 1149.24,
@@ -11980,6 +12228,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 3",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0004",
       "x": 752.9614,
       "y": -43.877644,
       "z": 1248.9727,
@@ -12010,6 +12259,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0005",
       "x": 584.93805,
       "y": -1.0238669,
       "z": 1225.2065,
@@ -12245,6 +12495,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": 606.6518,
       "y": -2.2207828,
       "z": 1383.3816,
@@ -12275,6 +12526,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 614.5527,
       "y": 2.5824041,
       "z": 1365.7886,
@@ -12305,6 +12557,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 662.9352,
       "y": 3.939577,
       "z": 1395.52,
@@ -12331,6 +12584,7 @@
       "communities": [
         "stalker"
       ],
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 623.4484,
       "y": -2.2926683,
       "z": 1411.4023,
@@ -12360,6 +12614,7 @@
       ],
       "condlist": "{=npc_rank(master)} 5",
       "communities": [],
+      "spawnName": "level_prefix_inventory_box_0003",
       "x": 589.65247,
       "y": -2.5130274,
       "z": 1404.7778,
@@ -12868,6 +13123,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box",
       "x": 13.178866,
       "y": -4.519499,
       "z": 7.8353443,
@@ -12912,6 +13168,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box",
       "x": 110.96995,
       "y": 24.5388,
       "z": -20.385988,
@@ -12937,6 +13194,7 @@
         "freedom",
         "zombied"
       ],
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": -111.22672,
       "y": 20.80512,
       "z": -36.99248,
@@ -13056,6 +13314,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0027",
       "x": 460.58157,
       "y": 20.079391,
       "z": 328.27332,
@@ -13069,6 +13328,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0029",
       "x": 471.29916,
       "y": 0.42598283,
       "z": 328.99792,
@@ -13093,6 +13353,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0031",
       "x": 445.419,
       "y": 7.79,
       "z": 307.6015,
@@ -13112,6 +13373,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0038",
       "x": 377.5079,
       "y": -14.417822,
       "z": 286.845,
@@ -13131,6 +13393,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0039",
       "x": 375.14713,
       "y": -12.8705,
       "z": 284.56854,
@@ -13155,6 +13418,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_physic_destroyable_object_0071",
       "x": 389.21472,
       "y": -16.958,
       "z": 254.16837,
@@ -13200,6 +13464,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_007_0000",
       "x": 413.28455,
       "y": -29.150026,
       "z": 199.00761,
@@ -13243,6 +13508,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_011",
       "x": 485.3339,
       "y": -7.49428,
       "z": 294.12863,
@@ -13281,6 +13547,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_013",
       "x": 398.2568,
       "y": -19.220695,
       "z": 259.6972,
@@ -13300,6 +13567,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_013_0000",
       "x": 388.93167,
       "y": -36.45316,
       "z": 225.69562,
@@ -13361,6 +13629,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_014_0000",
       "x": 401.84952,
       "y": -16.8127,
       "z": 260.38107,
@@ -13380,6 +13649,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_022",
       "x": 377.9006,
       "y": -20.00439,
       "z": 255.1344,
@@ -13399,6 +13669,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_023",
       "x": 386.82935,
       "y": -22.738647,
       "z": 262.60617,
@@ -13433,6 +13704,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_026",
       "x": 427.28543,
       "y": -4.48195,
       "z": 275.12167,
@@ -13467,6 +13739,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_026_0000",
       "x": 496.25836,
       "y": 3.3068,
       "z": 371.62262,
@@ -13486,6 +13759,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_027",
       "x": 436.5012,
       "y": -8.614098,
       "z": 276.8985,
@@ -13510,6 +13784,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_027_0000",
       "x": 458.80176,
       "y": 10.806401,
       "z": 313.2231,
@@ -13529,6 +13804,7 @@
           "count": 1
         }
       ],
+      "spawnName": "esc_surprise_box_028",
       "x": 385.46036,
       "y": -22.150398,
       "z": 253.86183,
@@ -13542,6 +13818,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_0001",
       "x": 400.82898,
       "y": -6.701238,
       "z": 571.801,
@@ -13573,6 +13850,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_0009",
       "x": 497.22455,
       "y": -3.0002956,
       "z": 639.93854,
@@ -13621,6 +13899,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_0021",
       "x": 428.03925,
       "y": -0.8255654,
       "z": 557.5201,
@@ -13653,6 +13932,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_0026",
       "x": 498.2347,
       "y": 7.8732805,
       "z": 637.1089,
@@ -13709,6 +13989,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_0030",
       "x": 415.4168,
       "y": 4.56,
       "z": 602.9236,
@@ -13738,6 +14019,7 @@
           "count": 1
         }
       ],
+      "spawnName": "gar_surprise_box_100",
       "x": 543.74634,
       "y": -9.81246,
       "z": 570.1325,
@@ -13751,6 +14033,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_physic_destroyable_object_0019",
       "x": 234.48303,
       "y": 5.00004,
       "z": 574.035,
@@ -13764,6 +14047,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_physic_destroyable_object_0021",
       "x": 174.6726,
       "y": 6.624914,
       "z": 572.8461,
@@ -13777,6 +14061,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_physic_destroyable_object_0022",
       "x": 235.42068,
       "y": 7.694773,
       "z": 549.3599,
@@ -13803,6 +14088,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_physic_destroyable_object_0029",
       "x": 188.7702,
       "y": 0.77989197,
       "z": 530.75433,
@@ -13816,6 +14102,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_physic_destroyable_object_0030",
       "x": 199.83942,
       "y": 6.0400066,
       "z": 523.04736,
@@ -13860,6 +14147,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_surprise_box_0001",
       "x": 260.0663,
       "y": -0.18132305,
       "z": 568.4054,
@@ -13873,6 +14161,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agr_surprise_box_0002",
       "x": 252.11475,
       "y": 11.757,
       "z": 566.91583,
@@ -13905,6 +14194,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0000",
       "x": -45.413063,
       "y": -6.4863873,
       "z": 9.873293,
@@ -13924,6 +14214,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0001",
       "x": -111.72586,
       "y": -14.99707,
       "z": -12.9889345,
@@ -13943,6 +14234,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0002",
       "x": -120.210526,
       "y": -16.461416,
       "z": -49.09321,
@@ -13962,6 +14254,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0003",
       "x": -86.0603,
       "y": -16.433052,
       "z": -66.67094,
@@ -13981,6 +14274,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0004",
       "x": -67.55416,
       "y": -3.926113,
       "z": -129.44626,
@@ -13994,6 +14288,7 @@
           "count": 1
         }
       ],
+      "spawnName": "agru_surprise_box_0005",
       "x": -99.53602,
       "y": -3.7253876,
       "z": -141.92177,
@@ -14013,6 +14308,7 @@
           "count": 1
         }
       ],
+      "spawnName": "kat_surprise_box_001",
       "x": -79.78117,
       "y": -6.8732424,
       "z": -73.659904,
@@ -14045,6 +14341,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0000",
       "x": 839.0249,
       "y": 1.0549734,
       "z": 619.02106,
@@ -14058,6 +14355,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0002",
       "x": 801.9209,
       "y": 1.6867595,
       "z": 701.4503,
@@ -14077,6 +14375,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0003",
       "x": 793.7732,
       "y": 0.3827567,
       "z": 685.8564,
@@ -14103,6 +14402,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0009",
       "x": 796.13354,
       "y": 5.424198,
       "z": 682.87537,
@@ -14116,6 +14416,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0010",
       "x": 805.9251,
       "y": 10.494799,
       "z": 683.6584,
@@ -14172,6 +14473,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0014",
       "x": 848.48,
       "y": 4.248024,
       "z": 641.3639,
@@ -14191,6 +14493,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0015",
       "x": 862.6648,
       "y": 3.46979,
       "z": 613.88947,
@@ -14230,6 +14533,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0022",
       "x": 816.56287,
       "y": 0.30342436,
       "z": 705.19763,
@@ -14256,6 +14560,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0025",
       "x": 788.87494,
       "y": 3.19561,
       "z": 724.35254,
@@ -14269,6 +14574,7 @@
           "count": 1
         }
       ],
+      "spawnName": "val_surprise_box_0026",
       "x": 853.3607,
       "y": 0.7981553,
       "z": 623.71704,
@@ -14295,6 +14601,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_001",
       "x": 11.116093,
       "y": -14.118599,
       "z": 48.26302,
@@ -14321,6 +14628,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_002",
       "x": 23.402712,
       "y": -14.813683,
       "z": 74.11116,
@@ -14334,6 +14642,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_002_0000",
       "x": 13.9590845,
       "y": -16.343067,
       "z": 68.41451,
@@ -14360,6 +14669,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_002_0004",
       "x": 22.428009,
       "y": -14.227774,
       "z": 63.7073,
@@ -14386,6 +14696,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_002_0007",
       "x": -15.118634,
       "y": 5.3030434,
       "z": 3.851123,
@@ -14399,6 +14710,7 @@
           "count": 1
         }
       ],
+      "spawnName": "dar_surprise_box_002_0008",
       "x": -0.46417034,
       "y": -15.569067,
       "z": 48.75761,
@@ -14436,6 +14748,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bar_surprise_box_0000",
       "x": 455.30237,
       "y": 0.102636576,
       "z": 842.4231,
@@ -14449,6 +14762,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bar_surprise_box_0001",
       "x": 473.6891,
       "y": 1.4397016,
       "z": 824.8542,
@@ -14462,6 +14776,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bar_surprise_box_0002",
       "x": 451.69144,
       "y": 15.499922,
       "z": 858.8238,
@@ -14506,6 +14821,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bar_surprise_box_0009",
       "x": 487.42767,
       "y": 5.2166405,
       "z": 801.7475,
@@ -14519,6 +14835,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001",
       "x": 340.482,
       "y": 0.16546679,
       "z": 865.2906,
@@ -14532,6 +14849,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0000",
       "x": 335.8939,
       "y": 0.9086931,
       "z": 871.0973,
@@ -14545,6 +14863,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0001",
       "x": 329.12122,
       "y": 0.00027108192,
       "z": 868.09973,
@@ -14613,6 +14932,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0009",
       "x": 380.87512,
       "y": 4.08442,
       "z": 863.423,
@@ -14626,6 +14946,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0012",
       "x": 382.7042,
       "y": 2.7555406,
       "z": 868.65674,
@@ -14639,6 +14960,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0013",
       "x": 363.87042,
       "y": 15.185138,
       "z": 868.80554,
@@ -14652,6 +14974,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0014",
       "x": 358.08237,
       "y": 3.18655,
       "z": 856.33295,
@@ -14676,6 +14999,7 @@
           "count": 1
         }
       ],
+      "spawnName": "ros_surprise_box_001_0015",
       "x": 345.6276,
       "y": 1.8998404,
       "z": 857.42456,
@@ -14715,6 +15039,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0003",
       "x": 545.896,
       "y": 5.9891977,
       "z": 969.78235,
@@ -14728,6 +15053,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0004",
       "x": 540.67975,
       "y": 8.09382,
       "z": 991.82983,
@@ -14741,6 +15067,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0005",
       "x": 540.1988,
       "y": 8.624003,
       "z": 1000.9183,
@@ -14754,6 +15081,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0006",
       "x": 513.73975,
       "y": 10.705009,
       "z": 992.75305,
@@ -14767,6 +15095,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0007",
       "x": 524.9047,
       "y": 8.090696,
       "z": 976.90594,
@@ -14780,6 +15109,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0008",
       "x": 529.49835,
       "y": -5.998374,
       "z": 980.12866,
@@ -14799,6 +15129,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0009",
       "x": 566.36066,
       "y": -4.6610374,
       "z": 988.90594,
@@ -14812,6 +15143,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0010",
       "x": 534.19434,
       "y": -6.1826596,
       "z": 977.86945,
@@ -14875,6 +15207,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0022",
       "x": 522.89575,
       "y": -10.423887,
       "z": 993.3208,
@@ -14888,6 +15221,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0023",
       "x": 488.41406,
       "y": -14.601419,
       "z": 1070.9833,
@@ -14901,6 +15235,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0024",
       "x": 496.87405,
       "y": -12.439084,
       "z": 1072.4756,
@@ -14953,6 +15288,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0034",
       "x": 564.8993,
       "y": -15.060621,
       "z": 1066.8738,
@@ -14985,6 +15321,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mil_surprise_box_001_0037",
       "x": 437.96375,
       "y": -12.998069,
       "z": 1073.1663,
@@ -15011,6 +15348,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0001",
       "x": 180.70306,
       "y": -11.290987,
       "z": 733.388,
@@ -15079,6 +15417,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0008",
       "x": 177.96552,
       "y": 1.0948677,
       "z": 791.4081,
@@ -15105,6 +15444,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0011",
       "x": 171.47864,
       "y": 0.7354026,
       "z": 789.95764,
@@ -15124,6 +15464,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0012",
       "x": 173.50595,
       "y": 0.31848812,
       "z": 798.5118,
@@ -15137,6 +15478,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0013",
       "x": 179.40417,
       "y": 0.086161375,
       "z": 798.65594,
@@ -15150,6 +15492,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0014",
       "x": 187.41278,
       "y": 4.664463,
       "z": 788.82477,
@@ -15163,6 +15506,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0017",
       "x": 215.09055,
       "y": -8.863774,
       "z": 772.88525,
@@ -15176,6 +15520,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0018",
       "x": 179.51773,
       "y": 0.84620214,
       "z": 785.49365,
@@ -15189,6 +15534,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0019",
       "x": 179.68703,
       "y": 11.827648,
       "z": 800.5592,
@@ -15202,6 +15548,7 @@
           "count": 1
         }
       ],
+      "spawnName": "yan_surprise_box_001_0020",
       "x": 171.7785,
       "y": 0.85537076,
       "z": 795.263,
@@ -15251,6 +15598,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0009",
       "x": 722.9561,
       "y": -60.065693,
       "z": 1164.0715,
@@ -15282,6 +15630,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0011",
       "x": 731.8833,
       "y": -61.95084,
       "z": 1173.5068,
@@ -15308,6 +15657,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0017",
       "x": 735.1312,
       "y": -54.278175,
       "z": 1190.099,
@@ -15334,6 +15684,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0020",
       "x": 701.0768,
       "y": -48.642635,
       "z": 1211.7976,
@@ -15347,6 +15698,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0021",
       "x": 686.9613,
       "y": -49.998753,
       "z": 1215.3324,
@@ -15386,6 +15738,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0027",
       "x": 587.60406,
       "y": 1.3303633,
       "z": 1214.545,
@@ -15399,6 +15752,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0028",
       "x": 580.7201,
       "y": -2.866839,
       "z": 1199.5754,
@@ -15412,6 +15766,7 @@
           "count": 1
         }
       ],
+      "spawnName": "rad_surprise_box_0029",
       "x": 576.45355,
       "y": -2.8357825,
       "z": 1202.9508,
@@ -15425,6 +15780,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0000",
       "x": 629.3418,
       "y": -2.1568203,
       "z": 1390.1857,
@@ -15438,6 +15794,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0001",
       "x": 608.9409,
       "y": -1.1986694,
       "z": 1384.7742,
@@ -15451,6 +15808,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0002",
       "x": 609.1391,
       "y": -2.3907704,
       "z": 1374.5549,
@@ -15464,6 +15822,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0003",
       "x": 609.26855,
       "y": -0.89367676,
       "z": 1381.457,
@@ -15477,6 +15836,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0004",
       "x": 630.3922,
       "y": -2.220759,
       "z": 1418.9774,
@@ -15490,6 +15850,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0005",
       "x": 652.1915,
       "y": -2.1789002,
       "z": 1422.1417,
@@ -15503,6 +15864,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0006",
       "x": 648.2444,
       "y": -7.2820745,
       "z": 1410.311,
@@ -15516,6 +15878,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0007",
       "x": 620.189,
       "y": 3.4192176,
       "z": 1456.1578,
@@ -15529,6 +15892,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0008",
       "x": 651.72565,
       "y": -0.567451,
       "z": 1460.7141,
@@ -15542,6 +15906,7 @@
           "count": 1
         }
       ],
+      "spawnName": "pri_surprise_box_0009",
       "x": 615.0775,
       "y": 0.29904753,
       "z": 1455.971,
@@ -15612,6 +15977,7 @@
           "count": 1
         }
       ],
+      "spawnName": "aes2_surprise_box_0005",
       "x": 378.21405,
       "y": 26.509304,
       "z": 1834.017,
@@ -15669,6 +16035,7 @@
           "count": 1
         }
       ],
+      "spawnName": "aes2_surprise_box_0016",
       "x": 399.5326,
       "y": 4.5,
       "z": 1872.3724,
@@ -15708,6 +16075,7 @@
           "count": 1
         }
       ],
+      "spawnName": "aes2_surprise_box_0022",
       "x": 538.2092,
       "y": 23.12422,
       "z": 1820.5839,
@@ -15721,6 +16089,7 @@
           "count": 1
         }
       ],
+      "spawnName": "aes2_surprise_box_0023",
       "x": 543.73474,
       "y": 22.174791,
       "z": 1818.4391,
@@ -15765,6 +16134,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_physic_destroyable_object_0025",
       "x": -35.703926,
       "y": -34.481644,
       "z": 1.2080779,
@@ -15778,6 +16148,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_physic_destroyable_object_0026",
       "x": -40.05346,
       "y": -34.473976,
       "z": -38.14002,
@@ -15791,6 +16162,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0000",
       "x": -14.763252,
       "y": -34.4718,
       "z": 20.696074,
@@ -15804,6 +16176,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0001",
       "x": -43.200092,
       "y": -34.02652,
       "z": -22.787748,
@@ -15817,6 +16190,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0002",
       "x": -9.132847,
       "y": -34.354744,
       "z": -9.838371,
@@ -15830,6 +16204,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0003",
       "x": -19.50705,
       "y": -33.870586,
       "z": -20.875528,
@@ -15843,6 +16218,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0004",
       "x": -38.89285,
       "y": -34.305737,
       "z": 22.93471,
@@ -15856,6 +16232,7 @@
           "count": 1
         }
       ],
+      "spawnName": "mon_surprise_box_0005",
       "x": -34.53205,
       "y": -34.395344,
       "z": -13.791351,
@@ -15869,6 +16246,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_physic_destroyable_object_0110",
       "x": 47.675594,
       "y": 12.297731,
       "z": -19.053566,
@@ -15882,6 +16260,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_physic_destroyable_object_0116",
       "x": 7.671626,
       "y": 12.205197,
       "z": 20.15775,
@@ -15895,6 +16274,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0000",
       "x": 35.52044,
       "y": 13.465688,
       "z": -21.090721,
@@ -15908,6 +16288,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0001",
       "x": 1.7069092,
       "y": 12.702794,
       "z": 17.682549,
@@ -15921,6 +16302,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0002",
       "x": 29.976164,
       "y": 11.846818,
       "z": 30.064846,
@@ -15934,6 +16316,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0003",
       "x": 34.983376,
       "y": 18.238348,
       "z": 26.639996,
@@ -15947,6 +16330,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0004",
       "x": 50.87478,
       "y": 17.971012,
       "z": 27.14526,
@@ -15960,6 +16344,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0005",
       "x": 28.158348,
       "y": 1.0888321,
       "z": 42.10028,
@@ -15973,6 +16358,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0006",
       "x": -31.877352,
       "y": 0.23276448,
       "z": 41.441166,
@@ -16007,6 +16393,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0007",
       "x": 10.92084,
       "y": -0.43200803,
       "z": 7.316899,
@@ -16036,6 +16423,7 @@
           "count": 1
         }
       ],
+      "spawnName": "sar_surprise_box_0008",
       "x": 11.016094,
       "y": -4.494326,
       "z": 12.203196,
@@ -16049,6 +16437,7 @@
           "count": 1
         }
       ],
+      "spawnName": "level_prefix_physic_destroyable_object_0009",
       "x": -126.10878,
       "y": 21.56525,
       "z": -34.01688,
@@ -16068,6 +16457,7 @@
           "count": 1
         }
       ],
+      "spawnName": "level_prefix_physic_destroyable_object_0021",
       "x": -23.604391,
       "y": 3.4681685,
       "z": -9.959443,
@@ -16130,6 +16520,7 @@
           "count": 1
         }
       ],
+      "spawnName": "level_prefix_physic_destroyable_object_0040",
       "x": 81.00691,
       "y": 5.5723,
       "z": -20.90788,
@@ -16143,6 +16534,7 @@
           "count": 1
         }
       ],
+      "spawnName": "x16_surprise_box_001",
       "x": 4.458742,
       "y": 5.5896187,
       "z": 14.137579,
@@ -16156,6 +16548,7 @@
           "count": 1
         }
       ],
+      "spawnName": "x16_surprise_box_001_0001",
       "x": -98.427795,
       "y": 21.56523,
       "z": -22.209423,
@@ -16193,6 +16586,7 @@
           "count": 1
         }
       ],
+      "spawnName": "x16_surprise_box_001_0005",
       "x": 51.586708,
       "y": 5.584779,
       "z": 9.119322,
@@ -16219,6 +16613,7 @@
           "count": 1
         }
       ],
+      "spawnName": "x16_surprise_box_001_0009",
       "x": 32.47276,
       "y": 6.7685933,
       "z": 8.904882,
@@ -16245,6 +16640,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0001",
       "x": -3.3482354,
       "y": -7.4508953,
       "z": -59.704025,
@@ -16276,6 +16672,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0006",
       "x": -8.5638895,
       "y": -9.974054,
       "z": 18.294348,
@@ -16289,6 +16686,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0007",
       "x": -9.42045,
       "y": -9.05423,
       "z": -22.5126,
@@ -16302,6 +16700,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0010",
       "x": -2.7279296,
       "y": -9.287707,
       "z": -49.000336,
@@ -16315,6 +16714,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0012",
       "x": -22.719522,
       "y": -23.356241,
       "z": -11.879805,
@@ -16354,6 +16754,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0015",
       "x": -24.70923,
       "y": -17.43752,
       "z": 53.958275,
@@ -16367,6 +16768,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0016",
       "x": 6.307078,
       "y": -21.905703,
       "z": 39.861877,
@@ -16393,6 +16795,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0019",
       "x": 14.833851,
       "y": -7.633121,
       "z": 24.481548,
@@ -16406,6 +16809,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0020",
       "x": -7.469609,
       "y": -8.173013,
       "z": 37.823444,
@@ -16419,6 +16823,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0021",
       "x": 4.9398804,
       "y": -6.957285,
       "z": -55.48861,
@@ -16432,6 +16837,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0022",
       "x": -34.084557,
       "y": -23.517576,
       "z": -24.599184,
@@ -16445,6 +16851,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0023",
       "x": -39.276585,
       "y": -23.519785,
       "z": -17.587128,
@@ -16458,6 +16865,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0024",
       "x": -56.447315,
       "y": -23.593798,
       "z": -14.919933,
@@ -16471,6 +16879,7 @@
           "count": 1
         }
       ],
+      "spawnName": "bun_surprise_box_0026",
       "x": -67.0581,
       "y": -20.681602,
       "z": 33.82994,
@@ -17550,6 +17959,7 @@
         "faction": "trader"
       },
       "money": 100000,
+      "spawnName": "escape_trader",
       "x": 377.1817,
       "y": -24.957996,
       "z": 259.56158,
@@ -19112,6 +19522,7 @@
         "faction": "trader"
       },
       "money": 105000,
+      "spawnName": "bar_barman",
       "x": 445.49988,
       "y": -4.744858,
       "z": 837.3409,
@@ -20354,6 +20765,7 @@
         "faction": "dolg"
       },
       "money": 105000,
+      "spawnName": "bar_dolg_petrenko",
       "x": 467.40494,
       "y": 0.42997766,
       "z": 846.41266,
@@ -21826,6 +22238,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_member0021",
       "x": 540.04065,
       "y": -7.3627515,
       "z": 977.4585,
@@ -23008,6 +23421,7 @@
         "faction": "ecolog"
       },
       "money": 105000,
+      "spawnName": "yantar_ecolog_general",
       "x": 181.21866,
       "y": -11.716592,
       "z": 738.9253,
@@ -30661,6 +31075,7 @@
       "destinationLocationId": 2,
       "direction": "level_changer_up",
       "locale": "to_garbage",
+      "spawnName": "exit_to_garbage_01",
       "x": 461.05835,
       "y": 16.556196,
       "z": 454.58447,
@@ -30670,6 +31085,7 @@
       "destinationLocationId": 3,
       "direction": "level_changer_left",
       "locale": "to_agroprom",
+      "spawnName": "exit_to_agroprom_02",
       "x": 379.63907,
       "y": 11.196,
       "z": 596.35614,
@@ -30679,6 +31095,7 @@
       "destinationLocationId": 7,
       "direction": "level_changer_up",
       "locale": "to_bar",
+      "spawnName": "exit_to_bar_01",
       "x": 462.70654,
       "y": 9.863998,
       "z": 669.41724,
@@ -30688,6 +31105,7 @@
       "destinationLocationId": 5,
       "direction": "level_changer_right",
       "locale": "to_darkvalley",
+      "spawnName": "exit_to_darkvalley_01",
       "x": 554.28564,
       "y": 9.900001,
       "z": 634.08527,
@@ -30697,6 +31115,7 @@
       "destinationLocationId": 1,
       "direction": "level_changer_down",
       "locale": "to_escape",
+      "spawnName": "exit_to_escape_01",
       "x": 476.00015,
       "y": 0.48402405,
       "z": 530.05084,
@@ -30706,6 +31125,7 @@
       "destinationLocationId": 4,
       "direction": null,
       "locale": "l03u_agr_underground",
+      "spawnName": "exit_to_agr_underground_02",
       "x": 202.72351,
       "y": -2.9103417,
       "z": 538.0113,
@@ -30715,6 +31135,7 @@
       "destinationLocationId": 4,
       "direction": null,
       "locale": "l03u_agr_underground",
+      "spawnName": "exit_to_agr_underground_03",
       "x": 210.14781,
       "y": -2.5933397,
       "z": 536.9494,
@@ -30724,6 +31145,7 @@
       "destinationLocationId": 4,
       "direction": null,
       "locale": "l03u_agr_underground",
+      "spawnName": "exit_to_agr_underground_05",
       "x": 219.03708,
       "y": -1.5466086,
       "z": 574.14307,
@@ -30733,6 +31155,7 @@
       "destinationLocationId": 2,
       "direction": "level_changer_right",
       "locale": "to_garbage",
+      "spawnName": "exit_to_garbage_02",
       "x": 330.20508,
       "y": 0.3266495,
       "z": 573.81934,
@@ -30742,6 +31165,7 @@
       "destinationLocationId": 3,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_agroprom_02",
       "x": -130.0939,
       "y": -0.03237635,
       "z": -139.03525,
@@ -30751,6 +31175,7 @@
       "destinationLocationId": 3,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_agroprom_06",
       "x": -38.978718,
       "y": 1.7262505,
       "z": 39.849224,
@@ -30760,6 +31185,7 @@
       "destinationLocationId": 1,
       "direction": "level_changer_down",
       "locale": "to_escape",
+      "spawnName": "exit_to_escape",
       "x": 762.1592,
       "y": 0.43477154,
       "z": 502.0958,
@@ -30769,6 +31195,7 @@
       "destinationLocationId": 2,
       "direction": "level_changer_left",
       "locale": "to_garbage",
+      "spawnName": "exit_to_garbage_02",
       "x": 689.4071,
       "y": 1.3640585,
       "z": 637.93915,
@@ -30778,6 +31205,7 @@
       "destinationLocationId": 6,
       "direction": null,
       "locale": "l04u_labx18",
+      "spawnName": "exit_to_labx18_01",
       "x": 841.9709,
       "y": -2.6538844,
       "z": 613.1121,
@@ -30787,6 +31215,7 @@
       "destinationLocationId": 5,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_darkvalley_01",
       "x": -2.1274056,
       "y": 10.560664,
       "z": -13.889828,
@@ -30796,6 +31225,7 @@
       "destinationLocationId": 2,
       "direction": "level_changer_down",
       "locale": "to_garbage",
+      "spawnName": "exit_to_garbage_01",
       "x": 509.12213,
       "y": 8.641159,
       "z": 795.88043,
@@ -30805,6 +31235,7 @@
       "destinationLocationId": 9,
       "direction": "level_changer_up",
       "locale": "to_military",
+      "spawnName": "exit_to_military_01",
       "x": 423.3523,
       "y": -0.19793892,
       "z": 881.3898,
@@ -30814,6 +31245,7 @@
       "destinationLocationId": 8,
       "direction": "level_changer_rostok",
       "locale": "bar_rostok",
+      "spawnName": "exit_to_rostok_01",
       "x": 419.7826,
       "y": -0.43654633,
       "z": 864.89514,
@@ -30823,6 +31255,7 @@
       "destinationLocationId": 10,
       "direction": "level_changer_down_left",
       "locale": "to_yantar",
+      "spawnName": "exit_to_yantar_01",
       "x": 382.9143,
       "y": -15.755406,
       "z": 782.7406,
@@ -30832,6 +31265,7 @@
       "destinationLocationId": 7,
       "direction": "level_changer_down",
       "locale": "to_bar",
+      "spawnName": "exit_to_bar_01",
       "x": 435.06128,
       "y": -21.69933,
       "z": 983.02856,
@@ -30841,6 +31275,7 @@
       "destinationLocationId": 11,
       "direction": "level_changer_up_right",
       "locale": "to_radar",
+      "spawnName": "exit_to_radar_01",
       "x": 576.1317,
       "y": -13.809427,
       "z": 1077.4235,
@@ -30850,6 +31285,7 @@
       "destinationLocationId": 17,
       "direction": null,
       "locale": "l08u_brainlab",
+      "spawnName": "exit_to_brainlab_01",
       "x": 174.84283,
       "y": -5.5929523,
       "z": 796.8767,
@@ -30859,6 +31295,7 @@
       "destinationLocationId": 8,
       "direction": "level_changer_right",
       "locale": "to_rostok",
+      "spawnName": "exit_to_rostok_01",
       "x": 235.73189,
       "y": 6.5478134,
       "z": 743.99207,
@@ -30868,6 +31305,7 @@
       "destinationLocationId": 18,
       "direction": null,
       "locale": "l10u_bunker",
+      "spawnName": "exit_to_bunker_01",
       "x": 607.7631,
       "y": -9.269529,
       "z": 1204.4901,
@@ -30877,6 +31315,7 @@
       "destinationLocationId": 9,
       "direction": "level_changer_down_left",
       "locale": "to_military",
+      "spawnName": "exit_to_military_01",
       "x": 725.76917,
       "y": -53.76309,
       "z": 1118.4205,
@@ -30886,6 +31325,7 @@
       "destinationLocationId": 12,
       "direction": "level_changer_up",
       "locale": "to_pripyat",
+      "spawnName": "exit_to_pripyat_01",
       "x": 674.5238,
       "y": -33.28724,
       "z": 1247.5878,
@@ -30895,6 +31335,7 @@
       "destinationLocationId": 11,
       "direction": "level_changer_down",
       "locale": "to_radar",
+      "spawnName": "exit_to_radar_01",
       "x": 624.587,
       "y": -2.3906355,
       "z": 1336.3375,
@@ -30904,6 +31345,7 @@
       "destinationLocationId": 13,
       "direction": "level_changer_up",
       "locale": "to_aes",
+      "spawnName": "exit_to_stancia_01",
       "x": 630.03235,
       "y": -0.6813431,
       "z": 1517.4242,
@@ -30913,6 +31355,7 @@
       "destinationLocationId": 16,
       "direction": null,
       "locale": "l12u_sarcofag",
+      "spawnName": "exit_to_sarcofag_01",
       "x": 435.66132,
       "y": 0.4436283,
       "z": 1805.5189,
@@ -30922,6 +31365,7 @@
       "destinationLocationId": 15,
       "direction": null,
       "locale": "l12u_control_monolith",
+      "spawnName": "exit_to_control_monolith_01",
       "x": 330.8612,
       "y": 3.5779915,
       "z": 1811.8767,
@@ -30931,6 +31375,7 @@
       "destinationLocationId": 16,
       "direction": null,
       "locale": "l12u_sarcofag",
+      "spawnName": "exit_to_sarcofag_01",
       "x": -17.95043,
       "y": -34.57341,
       "z": -0.8782527,
@@ -30940,6 +31385,7 @@
       "destinationLocationId": 14,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_stancia2_01",
       "x": 36.634968,
       "y": -30.73563,
       "z": 27.204744,
@@ -30949,6 +31395,7 @@
       "destinationLocationId": 15,
       "direction": null,
       "locale": "l12u_control_monolith",
+      "spawnName": "exit_to_control_monolith_01",
       "x": 68.76104,
       "y": 16.685278,
       "z": 28.516146,
@@ -30958,6 +31405,7 @@
       "destinationLocationId": 10,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_yantar_tunnel_01",
       "x": -122.48158,
       "y": 15.213863,
       "z": -17.249409,
@@ -30967,6 +31415,7 @@
       "destinationLocationId": 10,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_yantarl_01",
       "x": 151.061,
       "y": 39.93321,
       "z": -14.88694,
@@ -30976,6 +31425,7 @@
       "destinationLocationId": 11,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "exit_to_radar_01",
       "x": -0.24346176,
       "y": -7.45012,
       "z": -88.20115,
@@ -31021,6 +31471,7 @@
         "faction": "military"
       },
       "money": 5000,
+      "spawnName": "esc_blokpost_commander",
       "x": 404.81644,
       "y": -29.444897,
       "z": 200.64328,
@@ -31064,6 +31515,7 @@
         "faction": "military"
       },
       "money": 5000,
+      "spawnName": "esc_bridge_soldier5",
       "x": 468.8922,
       "y": 1.2817136,
       "z": 333.38342,
@@ -31107,6 +31559,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "esc_fox",
       "x": 493.00323,
       "y": -0.40598965,
       "z": 366.2965,
@@ -31140,6 +31593,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "esc_novice_attacker1",
       "x": 456.06845,
       "y": -1.8431578,
       "z": 275.0147,
@@ -31183,6 +31637,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "esc_provodnik",
       "x": 493.14294,
       "y": -0.4060018,
       "z": 365.2362,
@@ -31221,6 +31676,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "esc_shustryi",
       "x": 488.40396,
       "y": -7.49428,
       "z": 293.23364,
@@ -31264,6 +31720,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "esc_stalker_fanat",
       "x": 388.95013,
       "y": -20.066502,
       "z": 257.63553,
@@ -31297,6 +31754,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "esc_tutorial_dead_novice",
       "x": 426.35828,
       "y": 0,
       "z": 317.71503,
@@ -31330,6 +31788,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "esc_vagon_wounded",
       "x": 424.57886,
       "y": -4.780039,
       "z": 274.58685,
@@ -31373,6 +31832,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "esc_wolf",
       "x": 387.60666,
       "y": -20.050709,
       "z": 257.54022,
@@ -31416,6 +31876,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "gar_bandit_agr_6",
       "x": 412.4597,
       "y": -4.273858,
       "z": 565.89923,
@@ -31449,6 +31910,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "gar_dm_novice",
       "x": 475.53998,
       "y": 0.5399998,
       "z": 540.5984,
@@ -31492,6 +31954,7 @@
         "faction": "dolg"
       },
       "money": 1300,
+      "spawnName": "gar_dolg_blokpost_4",
       "x": 474.71783,
       "y": 0.48844528,
       "z": 654.6985,
@@ -31535,6 +31998,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "gar_hellcar",
       "x": 447.5124,
       "y": -2.5844245,
       "z": 552.27606,
@@ -31573,6 +32037,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "gar_seryi",
       "x": 446.9783,
       "y": 0.8999999,
       "z": 603.3709,
@@ -31621,6 +32086,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "gar_stalker",
       "x": 383.96423,
       "y": 0.37123346,
       "z": 607.0297,
@@ -31654,6 +32120,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "gar_stalker_0006",
       "x": 455.311,
       "y": -0.34334373,
       "z": 553.0476,
@@ -31697,6 +32164,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "gar_stalker_0007",
       "x": 424.17728,
       "y": 0.3923893,
       "z": 616.7419,
@@ -31725,6 +32193,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "gar_wounded_bandit",
       "x": 509.29218,
       "y": -3.4204373,
       "z": 634.95593,
@@ -31768,6 +32237,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "agr_krot",
       "x": 253.69556,
       "y": 2.5000334,
       "z": 567.68256,
@@ -31811,6 +32281,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "agr_ratcatcher",
       "x": 182.21396,
       "y": 2.5706885,
       "z": 591.7943,
@@ -31854,6 +32325,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_fraer",
       "x": 786.89404,
       "y": 0.08187485,
       "z": 686.04877,
@@ -31902,6 +32374,7 @@
         "faction": "dolg"
       },
       "money": 1300,
+      "spawnName": "val_escort_nap1",
       "x": 709.43,
       "y": 1.1091044,
       "z": 640.3384,
@@ -31950,6 +32423,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "val_kocherga",
       "x": 774.245,
       "y": 0.04872513,
       "z": 700.0499,
@@ -31993,6 +32467,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "val_lager_bandits_borov",
       "x": 802.9389,
       "y": 4.54276,
       "z": 677.6651,
@@ -32015,6 +32490,7 @@
         "faction": "dolg"
       },
       "money": 1300,
+      "spawnName": "val_prisoner_captive",
       "x": 807.0731,
       "y": -2.4291124,
       "z": 688.0434,
@@ -32048,6 +32524,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "val_sos_wounded",
       "x": 830.8618,
       "y": 4.223022,
       "z": 705.0377,
@@ -32081,6 +32558,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "bar_arena_man",
       "x": 450.4917,
       "y": 0.4299748,
       "z": 848.407,
@@ -32109,6 +32587,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "bar_bar_drunk_dolg",
       "x": 446.085,
       "y": -4.839762,
       "z": 838.74,
@@ -32142,6 +32621,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "bar_bar_lisiy",
       "x": 447.37646,
       "y": -4.8240156,
       "z": 837.90894,
@@ -32175,6 +32655,7 @@
         "faction": "stalker"
       },
       "money": 1300,
+      "spawnName": "bar_bar_osvedomitel",
       "x": 446.3186,
       "y": -4.824006,
       "z": 837.19135,
@@ -32203,6 +32684,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "bar_bar_visitor_hunter",
       "x": 444.8016,
       "y": -4.844016,
       "z": 839.09503,
@@ -32246,6 +32728,7 @@
         "faction": "dolg"
       },
       "money": 3500,
+      "spawnName": "bar_dolg_ivancov",
       "x": 463.13947,
       "y": -2.2888184E-05,
       "z": 859.2546,
@@ -32289,6 +32772,7 @@
         "faction": "dolg"
       },
       "money": 1300,
+      "spawnName": "bar_dolg_regular_5",
       "x": 462.8378,
       "y": 0,
       "z": 856.3842,
@@ -32337,6 +32821,7 @@
         "faction": "dolg"
       },
       "money": 5000,
+      "spawnName": "bar_stalker_0001",
       "x": 464.62866,
       "y": -2.4795532E-05,
       "z": 856.79114,
@@ -32380,6 +32865,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "bar_stalker_0004",
       "x": 441.61234,
       "y": -1.7000408,
       "z": 854.203,
@@ -32428,6 +32914,7 @@
         "faction": "dolg"
       },
       "money": 1300,
+      "spawnName": "bar_zastava_guard_3",
       "x": 471.88458,
       "y": -0.010017581,
       "z": 833.0911,
@@ -32471,6 +32958,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_gusarov",
       "x": 457.14185,
       "y": -2.2888184E-05,
       "z": 855.7159,
@@ -32524,6 +33012,7 @@
         "faction": "dolg"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_prapor",
       "x": 456.9641,
       "y": -2.002716E-05,
       "z": 860.3077,
@@ -32567,6 +33056,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_umnik",
       "x": 455.19217,
       "y": -4.196167E-05,
       "z": 847.2081,
@@ -32610,6 +33100,7 @@
         "faction": "dolg"
       },
       "money": 7500,
+      "spawnName": "bar_dolg_leader",
       "x": 472.58997,
       "y": -5.248183,
       "z": 862.5127,
@@ -32648,6 +33139,7 @@
         "faction": "ecolog"
       },
       "money": 1300,
+      "spawnName": "bar_ecolog_professor",
       "x": 321.283,
       "y": 9.059906E-05,
       "z": 863.9511,
@@ -32691,6 +33183,7 @@
         "faction": "killer"
       },
       "money": 1300,
+      "spawnName": "bar_freedom_attacker_commander",
       "x": 344.85773,
       "y": -2.193451E-05,
       "z": 870.1093,
@@ -32724,6 +33217,7 @@
         "faction": "stalker"
       },
       "money": 400,
+      "spawnName": "rostok_stalker",
       "x": 331.61356,
       "y": -5.9999995,
       "z": 853.2115,
@@ -32752,6 +33246,7 @@
         "faction": "killer"
       },
       "money": 5000,
+      "spawnName": "mil_ara",
       "x": 434.37988,
       "y": -13.985144,
       "z": 1076.0647,
@@ -32795,6 +33290,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_blockpost_freedomstalker001",
       "x": 570.53735,
       "y": -8.3295555,
       "z": 1064.8792,
@@ -32833,6 +33329,7 @@
         "faction": "dolg"
       },
       "money": 5000,
+      "spawnName": "mil_dolg_stalker0000",
       "x": 476.98672,
       "y": -12.653139,
       "z": 994.36694,
@@ -32866,6 +33363,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_member0001",
       "x": 492.69043,
       "y": -16.965956,
       "z": 1065.4608,
@@ -32914,6 +33412,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_member0002",
       "x": 533.353,
       "y": -6.7730803,
       "z": 979.00714,
@@ -32947,6 +33446,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_member0018",
       "x": 529.17535,
       "y": -10.430101,
       "z": 990.9627,
@@ -32985,6 +33485,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_stalker0026",
       "x": 522.93384,
       "y": -11.34603,
       "z": 990.59955,
@@ -33013,6 +33514,7 @@
         "faction": "bandit"
       },
       "money": 5000,
+      "spawnName": "mil_stalker0012",
       "x": 576.2254,
       "y": -8.38547,
       "z": 1021.96423,
@@ -33056,6 +33558,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_stalker0023",
       "x": 481.5428,
       "y": -21.881788,
       "z": 1031.2972,
@@ -33099,6 +33602,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_stalker_0003",
       "x": 572.7884,
       "y": -3.9456334,
       "z": 996.5084,
@@ -33142,6 +33646,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_master_chuchelo",
       "x": 516.0602,
       "y": -19.508024,
       "z": 1036.2582,
@@ -33185,6 +33690,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_master_diador",
       "x": 543.3389,
       "y": -19.397053,
       "z": 1027.5642,
@@ -33228,6 +33734,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_master_master",
       "x": 515.6957,
       "y": -19.06125,
       "z": 1035.5261,
@@ -33271,6 +33778,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "sim_stalker_prut",
       "x": 554.3803,
       "y": -8.871397,
       "z": 984.5469,
@@ -33304,6 +33812,7 @@
         "faction": "freedom"
       },
       "money": 5000,
+      "spawnName": "mil_freedom_member0012",
       "x": 538.2646,
       "y": -4.1127524,
       "z": 980.19934,
@@ -33332,6 +33841,7 @@
         "faction": "military"
       },
       "money": 5000,
+      "spawnName": "yan_specnaz_dead",
       "x": 177.33252,
       "y": 0.040094376,
       "z": 791.13403,
@@ -33365,6 +33875,7 @@
         "faction": "ecolog"
       },
       "money": 5000,
+      "spawnName": "yantar_dead_scientist_01",
       "x": 147.43501,
       "y": -11.457275,
       "z": 737.8558,
@@ -33408,6 +33919,7 @@
         "faction": "military"
       },
       "money": 5000,
+      "spawnName": "aes_soldier_commander",
       "x": 408.0617,
       "y": 0.00024604797,
       "z": 1747.7014,
@@ -33451,6 +33963,7 @@
         "faction": "military"
       },
       "money": 5000,
+      "spawnName": "aes_stalker_0000",
       "x": 596.91675,
       "y": -0.0975647,
       "z": 1747.6965,
@@ -33494,6 +34007,7 @@
         "faction": "stalker"
       },
       "money": 5000,
+      "spawnName": "x16_stalker_ghost",
       "x": -122.665665,
       "y": 21.589912,
       "z": -31.512575,

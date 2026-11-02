@@ -7,6 +7,7 @@
       "name": "st_zat_a2_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_a2_spot",
       "x": 561.02637,
       "y": -2.586868,
       "z": 797.3273,
@@ -16,6 +17,7 @@
       "name": "st_zat_b100_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b100_spot",
       "x": 383.317,
       "y": 39.816605,
       "z": 613.2978,
@@ -25,6 +27,7 @@
       "name": "st_zat_b101_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b101_spot",
       "x": 363.71707,
       "y": -6.701874,
       "z": 792.80383,
@@ -34,6 +37,7 @@
       "name": "st_zat_b103_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b103_spot",
       "x": 467.80136,
       "y": 24.158802,
       "z": 597.02594,
@@ -43,6 +47,7 @@
       "name": "st_zat_b104_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b104_spot",
       "x": 396.85327,
       "y": 9.234135,
       "z": 865.8717,
@@ -52,6 +57,7 @@
       "name": "st_zat_b106_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b106_spot",
       "x": 453.43835,
       "y": 7.265869,
       "z": 770.9121,
@@ -61,6 +67,7 @@
       "name": "st_zat_b12_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b12_spot",
       "x": 658.7195,
       "y": 39.98378,
       "z": 657.83246,
@@ -70,6 +77,7 @@
       "name": "st_zat_b14_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b14_spot",
       "x": 649.4769,
       "y": -5.735779,
       "z": 812.4858,
@@ -79,6 +87,7 @@
       "name": "st_zat_b18_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b18_spot",
       "x": 563.74554,
       "y": 2.510297,
       "z": 686.84375,
@@ -88,6 +97,7 @@
       "name": "st_zat_b20_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b20_spot",
       "x": 501.85962,
       "y": 23.292591,
       "z": 848.433,
@@ -97,6 +107,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_b20_sr_actor_cross_the_teleport",
       "x": 503.62677,
       "y": 30.948023,
       "z": 583.20715,
@@ -106,6 +117,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_b20_sr_teleport_mapspot",
       "x": 507.982,
       "y": 20.88,
       "z": 830.87476,
@@ -115,6 +127,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_b20_teleport",
       "x": 507.98083,
       "y": 20.877878,
       "z": 830.87585,
@@ -124,6 +137,7 @@
       "name": "st_zat_b28_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b28_spot",
       "x": 541.20123,
       "y": 42.128143,
       "z": 589.1476,
@@ -133,6 +147,7 @@
       "name": "st_zat_b33_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b33_spot",
       "x": 456.96286,
       "y": 26.512573,
       "z": 673.15405,
@@ -142,6 +157,7 @@
       "name": "st_zat_b38_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b38_spot",
       "x": 375.33902,
       "y": 25.126514,
       "z": 729.0097,
@@ -151,6 +167,7 @@
       "name": "st_zat_b39_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b39_spot",
       "x": 407.43787,
       "y": 36.825348,
       "z": 678.55286,
@@ -160,6 +177,7 @@
       "name": "st_zat_b40_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b40_spot",
       "x": 622.8834,
       "y": 33.242775,
       "z": 603.23193,
@@ -169,6 +187,7 @@
       "name": "st_zat_b52_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b52_spot",
       "x": 586.42426,
       "y": 7.331444,
       "z": 732.28046,
@@ -178,6 +197,7 @@
       "name": "st_zat_b53_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b53_spot",
       "x": 647.369,
       "y": -4.665146,
       "z": 883.5071,
@@ -187,6 +207,7 @@
       "name": "st_zat_b54_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b54_spot",
       "x": 608.58966,
       "y": 4.008667,
       "z": 644.2,
@@ -196,6 +217,7 @@
       "name": "st_zat_b55_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b55_spot",
       "x": 488.98978,
       "y": 0.752623,
       "z": 676.80145,
@@ -205,6 +227,7 @@
       "name": "st_zat_b56_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b56_spot",
       "x": 515.89087,
       "y": 9.170811,
       "z": 599.1495,
@@ -214,6 +237,7 @@
       "name": "st_zat_b5_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b5_spot",
       "x": 657.892,
       "y": 36.263344,
       "z": 733.94836,
@@ -223,6 +247,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_b5_sr_spawn_teleport",
       "x": 663.1134,
       "y": 36.872105,
       "z": 735.70526,
@@ -232,6 +257,7 @@
       "name": "st_zat_b7_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "zat_b7_spot",
       "x": 524.23846,
       "y": -5.213918,
       "z": 746.58984,
@@ -241,6 +267,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_garik_from_pripyat_teleport",
       "x": 559.8342,
       "y": -6.893998,
       "z": 806.3221,
@@ -250,6 +277,7 @@
       "name": null,
       "description": null,
       "typeId": 200,
+      "spawnName": "zat_b20_teleport_horiz",
       "x": 507.982,
       "y": 22.42801,
       "z": 830.87476,
@@ -259,6 +287,7 @@
       "name": "st_jup_a10_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_a10_spot",
       "x": 287.88885,
       "y": 23.77816,
       "z": 192.08118,
@@ -268,6 +297,7 @@
       "name": "st_jup_a12_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_a12_spot",
       "x": 131.5607,
       "y": 0.007401,
       "z": 135.42984,
@@ -277,6 +307,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_a12_sr_teleport_actor",
       "x": 268.33466,
       "y": 3.440113,
       "z": 322.51617,
@@ -286,6 +317,7 @@
       "name": "st_jup_a6_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_a6_spot",
       "x": 261.1831,
       "y": 3.559986,
       "z": 323.63913,
@@ -295,6 +327,7 @@
       "name": "st_jup_a9_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_a9_spot",
       "x": 395.07794,
       "y": 37.894745,
       "z": 136.28828,
@@ -304,6 +337,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_b16_teleport",
       "x": 253.29196,
       "y": 18.184788,
       "z": 147.66919,
@@ -313,6 +347,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_b16_teleport_logic_sr",
       "x": 229.85538,
       "y": 17.085705,
       "z": 146.33032,
@@ -322,6 +357,7 @@
       "name": "st_jup_b19_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b19_spot",
       "x": 156.39041,
       "y": -4.103607,
       "z": 332.4247,
@@ -331,6 +367,7 @@
       "name": "st_jup_b1_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b1_spot",
       "x": 138.4953,
       "y": 14.492844,
       "z": 373.4889,
@@ -340,6 +377,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_b1_teleport",
       "x": 203.45647,
       "y": -3.711806,
       "z": 278.70474,
@@ -349,6 +387,7 @@
       "name": "st_jup_b200_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b200_spot",
       "x": 403.88922,
       "y": 3.350235,
       "z": 371.58438,
@@ -358,6 +397,7 @@
       "name": "st_jup_b201_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b201_spot",
       "x": 353.00107,
       "y": 15.171013,
       "z": 147.79694,
@@ -367,6 +407,7 @@
       "name": "st_jup_b202_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b202_spot",
       "x": 299.80045,
       "y": 4.638961,
       "z": 368.68817,
@@ -376,6 +417,7 @@
       "name": "st_jup_b205_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b205_spot",
       "x": 152.7496,
       "y": 11.049515,
       "z": 255.49979,
@@ -385,6 +427,7 @@
       "name": "st_jup_b206_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b206_spot",
       "x": 301.94452,
       "y": 5.163366,
       "z": 264.70697,
@@ -394,6 +437,7 @@
       "name": "st_jup_b208_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b208_spot",
       "x": 410.2097,
       "y": 4.315815,
       "z": 228.47551,
@@ -403,6 +447,7 @@
       "name": "st_jup_b209_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b209_spot",
       "x": 351.50558,
       "y": 8.08062,
       "z": 217.27608,
@@ -412,6 +457,7 @@
       "name": "st_jup_b211_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b211_spot",
       "x": 353.9987,
       "y": -5.550003,
       "z": 406.0871,
@@ -421,6 +467,7 @@
       "name": "st_jup_b212_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b212_spot",
       "x": 246.1698,
       "y": 23.894829,
       "z": 147.54138,
@@ -430,6 +477,7 @@
       "name": "st_jup_b25_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b25_spot",
       "x": 353.94214,
       "y": -29.63514,
       "z": 288.07724,
@@ -439,6 +487,7 @@
       "name": "st_jup_b32_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b32_spot",
       "x": 240.5077,
       "y": -0.38876,
       "z": 205.06125,
@@ -448,6 +497,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_b43_actor_teleport_restrictor",
       "x": 203.66731,
       "y": -3.722699,
       "z": 277.91354,
@@ -457,6 +507,7 @@
       "name": "st_jup_b46_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b46_spot",
       "x": 215.18913,
       "y": -16.551025,
       "z": 376.8844,
@@ -466,6 +517,7 @@
       "name": "st_jup_b6_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b6_spot",
       "x": 197.68617,
       "y": 6.253242,
       "z": 281.42413,
@@ -475,6 +527,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "jup_b6_teleport",
       "x": 204.37895,
       "y": -3.734575,
       "z": 278.46564,
@@ -484,6 +537,7 @@
       "name": "st_jup_b9_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "jup_b9_spot",
       "x": 225.36177,
       "y": 26.802643,
       "z": 95.74956,
@@ -493,6 +547,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field",
       "x": 228.40663,
       "y": 26.787813,
       "z": 117.00372,
@@ -502,6 +557,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0000",
       "x": 230.75961,
       "y": 26.914597,
       "z": 108.58109,
@@ -511,6 +567,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0001",
       "x": 238.8384,
       "y": 27.092043,
       "z": 107.01857,
@@ -520,6 +577,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0002",
       "x": 221.15047,
       "y": 26.85071,
       "z": 110.90173,
@@ -529,6 +587,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0004",
       "x": 221.92227,
       "y": 27.13021,
       "z": 120.041306,
@@ -538,6 +597,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0005",
       "x": 217.42787,
       "y": 26.800444,
       "z": 109.5815,
@@ -547,6 +607,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0006",
       "x": 222.65205,
       "y": 26.74994,
       "z": 111.80334,
@@ -556,6 +617,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0007",
       "x": 218.16212,
       "y": 26.979618,
       "z": 107.6985,
@@ -565,6 +627,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0009",
       "x": 224.35513,
       "y": 26.676785,
       "z": 110.9811,
@@ -574,6 +637,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0010",
       "x": 219.45201,
       "y": 26.945398,
       "z": 113.70294,
@@ -583,6 +647,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0011",
       "x": 219.60149,
       "y": 26.800438,
       "z": 116.46271,
@@ -592,6 +657,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0012",
       "x": 228.15965,
       "y": 26.820164,
       "z": 119.54253,
@@ -601,6 +667,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0013",
       "x": 218.22066,
       "y": 26.972183,
       "z": 115.19849,
@@ -610,6 +677,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0015",
       "x": 226.70616,
       "y": 26.85188,
       "z": 110.563034,
@@ -619,6 +687,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0016",
       "x": 220.80289,
       "y": 26.957666,
       "z": 115.001015,
@@ -628,6 +697,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0017",
       "x": 224.20238,
       "y": 26.845398,
       "z": 113.87938,
@@ -637,6 +707,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0018",
       "x": 217.76765,
       "y": 26.800468,
       "z": 112.67256,
@@ -646,6 +717,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0019",
       "x": 224.94899,
       "y": 27.008413,
       "z": 115.948654,
@@ -655,6 +727,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0020",
       "x": 226.5603,
       "y": 26.94167,
       "z": 117.81181,
@@ -664,6 +737,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0021",
       "x": 224.22368,
       "y": 26.867657,
       "z": 120.15694,
@@ -673,6 +747,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0024",
       "x": 231.75784,
       "y": 26.816872,
       "z": 117.63526,
@@ -682,6 +757,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0025",
       "x": 225.59305,
       "y": 26.696714,
       "z": 112.38068,
@@ -691,6 +767,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0026",
       "x": 218.28656,
       "y": 26.800497,
       "z": 117.84535,
@@ -700,6 +777,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0027",
       "x": 225.32889,
       "y": 26.822105,
       "z": 109.14249,
@@ -709,6 +787,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0031",
       "x": 224.65576,
       "y": 26.880026,
       "z": 107.42573,
@@ -718,6 +797,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0033",
       "x": 224.09543,
       "y": 26.9506,
       "z": 117.62914,
@@ -727,6 +807,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0036",
       "x": 231.38368,
       "y": 26.755558,
       "z": 120.67471,
@@ -736,6 +817,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0037",
       "x": 232.39964,
       "y": 26.7793,
       "z": 115.035,
@@ -745,6 +827,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0038",
       "x": 230.21957,
       "y": 26.789173,
       "z": 115.82339,
@@ -754,6 +837,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0039",
       "x": 230.25648,
       "y": 26.804623,
       "z": 119.20144,
@@ -763,6 +847,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0040",
       "x": 226.82834,
       "y": 26.923283,
       "z": 115.02228,
@@ -772,6 +857,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0041",
       "x": 236.80945,
       "y": 26.962912,
       "z": 108.92792,
@@ -781,6 +867,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0042",
       "x": 229.22482,
       "y": 26.787815,
       "z": 113.394,
@@ -790,6 +877,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0043",
       "x": 232.09465,
       "y": 26.787811,
       "z": 112.43994,
@@ -799,6 +887,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0044",
       "x": 234.93182,
       "y": 26.841587,
       "z": 111.744415,
@@ -808,6 +897,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0045",
       "x": 235.45526,
       "y": 26.787598,
       "z": 106.51883,
@@ -817,6 +907,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0046",
       "x": 226.43051,
       "y": 26.967606,
       "z": 120.10806,
@@ -826,6 +917,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0047",
       "x": 231.96756,
       "y": 26.980331,
       "z": 107.00232,
@@ -835,6 +927,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0048",
       "x": 233.80977,
       "y": 26.80046,
       "z": 109.00398,
@@ -844,6 +937,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0049",
       "x": 222.83432,
       "y": 26.85802,
       "z": 109.08336,
@@ -853,6 +947,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0050",
       "x": 228.35101,
       "y": 26.81923,
       "z": 107.682175,
@@ -862,6 +957,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0051",
       "x": 228.53128,
       "y": 26.486778,
       "z": 110.2666,
@@ -871,6 +967,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0052",
       "x": 230.84059,
       "y": 26.785286,
       "z": 110.63544,
@@ -880,6 +977,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0053",
       "x": 226.42416,
       "y": 26.877071,
       "z": 106.599594,
@@ -889,6 +987,7 @@
       "name": null,
       "description": null,
       "typeId": 201,
+      "spawnName": "level_prefix_zone_mine_field_0054",
       "x": 220.36493,
       "y": 26.94415,
       "z": 106.75194,
@@ -898,6 +997,7 @@
       "name": "st_pri_a16_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a16_spot",
       "x": 815.1739,
       "y": 11.409023,
       "z": 209.74362,
@@ -907,6 +1007,7 @@
       "name": "st_pri_a17_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a17_spot",
       "x": 836.07556,
       "y": -0.706955,
       "z": 281.96414,
@@ -916,6 +1017,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "pri_a17_teleport",
       "x": 804.7124,
       "y": -0.093644,
       "z": 207.86359,
@@ -925,6 +1027,7 @@
       "name": "st_pri_a18_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a18_spot",
       "x": 705.79224,
       "y": 8.148033,
       "z": 151.68417,
@@ -934,6 +1037,7 @@
       "name": "st_pri_a21_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a21_spot",
       "x": 701.1074,
       "y": 5.369312,
       "z": 204.66321,
@@ -943,6 +1047,7 @@
       "name": "st_pri_a25_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a25_spot",
       "x": 740.20374,
       "y": 8.688965,
       "z": 241.15031,
@@ -952,6 +1057,7 @@
       "name": "st_pri_a28_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_a28_spot",
       "x": 788.8913,
       "y": 0.179013,
       "z": 398.01184,
@@ -961,6 +1067,7 @@
       "name": "st_pri_b301_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b301_spot",
       "x": 780.4006,
       "y": 9.059399,
       "z": 323.13904,
@@ -970,6 +1077,7 @@
       "name": "st_pri_b303_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b303_spot",
       "x": 769.72784,
       "y": 9.332054,
       "z": 365.74567,
@@ -979,6 +1087,7 @@
       "name": "st_pri_b304_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b304_spot",
       "x": 730.0812,
       "y": 5.8432,
       "z": 187.2897,
@@ -988,6 +1097,7 @@
       "name": "st_pri_b306_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b306_spot",
       "x": 746.2364,
       "y": 20.902199,
       "z": 305.1068,
@@ -997,6 +1107,7 @@
       "name": "st_pri_b35_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b35_spot",
       "x": 781.7651,
       "y": -0.506813,
       "z": 197.20953,
@@ -1006,6 +1117,7 @@
       "name": "st_pri_b36_name",
       "description": null,
       "typeId": 1,
+      "spawnName": "pri_b36_spot",
       "x": 859.6035,
       "y": 5.851868,
       "z": 366.01257,
@@ -1015,6 +1127,7 @@
       "name": "st_name_teleport",
       "description": null,
       "typeId": 200,
+      "spawnName": "pri_garic_provodnik_talk_teleport_actor",
       "x": 801.2068,
       "y": -0.288,
       "z": 207.27602,
@@ -1029,560 +1142,560 @@
         {
           "x": 415.21,
           "z": 675.71,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 406.47,
           "z": 678.47,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 400.46,
           "z": 685.63,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 469.77,
           "z": 803.2,
-          "radius": 1.3469995,
+          "radius": 1.84,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 480.22,
           "z": 806.38,
-          "radius": 1.103999,
+          "radius": 1.51,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 477.77,
           "z": 813.75,
-          "radius": 0.93524927,
+          "radius": 1.28,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 479.76,
           "z": 830.35,
-          "radius": 1.103999,
+          "radius": 1.51,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 474.29,
           "z": 830.04,
-          "radius": 1.164749,
+          "radius": 1.59,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 497.22,
           "z": 821.42,
-          "radius": 0.901499,
+          "radius": 1.23,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 351.83,
           "z": 801.24,
-          "radius": 5.2716,
+          "radius": 7.2,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 356.71,
           "z": 780,
-          "radius": 9.002398,
+          "radius": 12.3,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 378.46,
           "z": 787.07,
-          "radius": 7.9322987,
+          "radius": 10.84,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 372.84,
           "z": 806.25,
-          "radius": 6.732935,
+          "radius": 9.2,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 382.77,
           "z": 799.75,
-          "radius": 2.0355,
+          "radius": 2.78,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 360.78,
           "z": 799.85,
-          "radius": 1.32,
+          "radius": 1.8,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 365.01,
           "z": 794.77,
-          "radius": 3.5475,
+          "radius": 4.85,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 363.78,
           "z": 800.94,
-          "radius": 1.0365,
+          "radius": 1.42,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 361.25,
           "z": 804.23,
-          "radius": 2.0207496,
+          "radius": 2.76,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 357.94,
           "z": 814.08,
-          "radius": 5.5798497,
+          "radius": 7.63,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 370.83,
           "z": 796.16,
-          "radius": 0.8904025,
+          "radius": 1.22,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 366.54,
           "z": 789.02,
-          "radius": 0.9520525,
+          "radius": 1.3,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 399.61,
           "z": 672.05,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 353.69,
           "z": 156.2,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.49,
           "z": 154.4,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.35,
           "z": 151.14,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.31,
           "z": 153.07,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.36,
           "z": 149.46,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.94,
           "z": 152.49,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.09,
           "z": 153.27,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.43,
           "z": 150.14,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.27,
           "z": 154.9,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.34,
           "z": 153.82,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 352.55,
           "z": 154.94,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.08,
           "z": 151.59,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.37,
           "z": 152.02,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 352.9,
           "z": 149.44,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.54,
           "z": 149.19,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.7,
           "z": 150.76,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 355.44,
           "z": 147.72,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.29,
           "z": 147.73,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.48,
           "z": 148.25,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.52,
           "z": 145.88,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.87,
           "z": 146.23,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.36,
           "z": 145.99,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.42,
           "z": 146.57,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.16,
           "z": 143.7,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.33,
           "z": 144.12,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 352.35,
           "z": 144.72,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.43,
           "z": 144.74,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.13,
           "z": 141.74,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.22,
           "z": 142.35,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 352.55,
           "z": 142.69,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.4,
           "z": 142.94,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.5,
           "z": 140.2,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.65,
           "z": 140.64,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 352.57,
           "z": 140.52,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.4,
           "z": 141.52,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.88,
           "z": 139.07,
-          "radius": 0.8039498,
+          "radius": 1.1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 302.01,
           "z": 264.19,
-          "radius": 8.171249,
+          "radius": 11.17,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 354.18,
           "z": 407.08,
-          "radius": 6.48375,
+          "radius": 8.86,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 362.95,
           "z": 276.75,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 377.08,
           "z": 294.68,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 358.11,
           "z": 307.3,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 347.2,
           "z": 287.45,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 361.83,
           "z": 292.02,
-          "radius": 7.7932425,
+          "radius": 10.65,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 719.25,
           "z": 201.3,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 719.46,
           "z": 199.48,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 719.16,
           "z": 197.46,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 721.35,
           "z": 196.49,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 719.97,
           "z": 195.71,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 723.08,
           "z": 196.12,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 724.88,
           "z": 196.23,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 725.84,
           "z": 194.51,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 727.94,
           "z": 194.5,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 728.12,
           "z": 196.27,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 729.6,
           "z": 196.58,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 726.62,
           "z": 196.31,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 719.89,
           "z": 203.13,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 720.94,
           "z": 198.23,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 718.06,
           "z": 202.79,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         }
@@ -1613,84 +1726,70 @@
         {
           "x": 602.69,
           "z": 629.85,
-          "radius": 2.73075,
+          "radius": 3.73,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 605.87,
           "z": 637.35,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 609.14,
           "z": 646.68,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 613.03,
           "z": 655.11,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 609.08,
           "z": 652.59,
-          "radius": 1.07025,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 613.77,
           "z": 650.88,
-          "radius": 1.07025,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 605.54,
           "z": 643.49,
-          "radius": 1.07025,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 609.96,
           "z": 641.9,
-          "radius": 1.07025,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 606.32,
           "z": 633.05,
-          "radius": 1.07025,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 602.64,
           "z": 634.7,
-          "radius": 1.07025,
-          "locationId": 1,
-          "effectId": 1
-        },
-        {
-          "x": 607.89,
-          "z": 641.41,
-          "radius": 0.36825,
-          "locationId": 1,
-          "effectId": 1
-        },
-        {
-          "x": 606.9,
-          "z": 641.64,
-          "radius": 0.36825,
+          "radius": 1.46,
           "locationId": 1,
           "effectId": 1
         }
@@ -1721,2142 +1820,2114 @@
         {
           "x": 396.03,
           "z": 606.1,
-          "radius": 5.478113,
+          "radius": 7.49,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 488.75,
           "z": 676.69,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 460.9,
           "z": 662.94,
-          "radius": 0.89475,
+          "radius": 1.22,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 453.66,
           "z": 682.12,
-          "radius": 1.31325,
+          "radius": 1.79,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 388.39,
           "z": 628.8,
-          "radius": 2.00175,
+          "radius": 2.74,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 387.99,
           "z": 608.56,
-          "radius": 0.77325,
+          "radius": 1.06,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 639.34,
           "z": 621.05,
-          "radius": 1.88025,
+          "radius": 2.57,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 458.28,
           "z": 681.15,
-          "radius": 0.8205,
+          "radius": 1.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 614.84,
           "z": 612.36,
-          "radius": 0.89475,
+          "radius": 1.22,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 606,
           "z": 611.09,
-          "radius": 2.97375,
+          "radius": 4.06,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 616.45,
           "z": 606.2,
-          "radius": 2.1435,
+          "radius": 2.93,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 619.55,
           "z": 613.68,
-          "radius": 1.5225,
+          "radius": 2.08,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 611.3,
           "z": 613.76,
-          "radius": 1.38075,
+          "radius": 1.89,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 627.17,
           "z": 612.11,
-          "radius": 0.942,
+          "radius": 1.29,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 625.14,
           "z": 614.37,
-          "radius": 0.942,
+          "radius": 1.29,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 633.01,
           "z": 610.26,
-          "radius": 3.237,
+          "radius": 4.42,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 639.29,
           "z": 614.45,
-          "radius": 1.88025,
+          "radius": 2.57,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 570.39,
           "z": 740.44,
-          "radius": 1.81275,
+          "radius": 2.48,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 652.7,
           "z": 801.64,
-          "radius": 4.6612425,
+          "radius": 6.37,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 649.11,
           "z": 819.06,
-          "radius": 1.63725,
+          "radius": 2.24,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 654.92,
           "z": 820.6,
-          "radius": 4.802996,
+          "radius": 6.56,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 655.47,
           "z": 813.6,
-          "radius": 1.0095,
+          "radius": 1.38,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 656.87,
           "z": 809.7,
-          "radius": 2.346,
+          "radius": 3.21,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 653.07,
           "z": 808.98,
-          "radius": 0.888,
+          "radius": 1.21,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 653.14,
           "z": 811.03,
-          "radius": 0.888,
+          "radius": 1.21,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 641.25,
           "z": 803.21,
-          "radius": 3.8647537,
+          "radius": 5.28,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 637.15,
           "z": 816.6,
-          "radius": 5.9842386,
+          "radius": 8.18,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 643.27,
           "z": 827.06,
-          "radius": 1.59675,
+          "radius": 2.18,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 393.31,
           "z": 785.8,
-          "radius": 0.7395,
+          "radius": 1.01,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 383.33,
           "z": 730,
-          "radius": 0.8205,
+          "radius": 1.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 382.03,
           "z": 727.29,
-          "radius": 0.5602875,
+          "radius": 0.77,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 401.72,
           "z": 621.58,
-          "radius": 1.23225,
+          "radius": 1.68,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 401.55,
           "z": 613.3,
-          "radius": 1.23225,
+          "radius": 1.68,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 388.2,
           "z": 617.68,
-          "radius": 0.8205,
+          "radius": 1.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 400.86,
           "z": 848.72,
-          "radius": 0.7125,
+          "radius": 0.97,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 397.46,
           "z": 849.59,
-          "radius": 0.5505,
+          "radius": 0.75,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 411.99,
           "z": 855.63,
-          "radius": 0.807,
+          "radius": 1.1,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 404.6,
           "z": 870.22,
-          "radius": 0.90825,
+          "radius": 1.24,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 439.95,
           "z": 630.08,
-          "radius": 0.70575,
+          "radius": 0.96,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 372.78,
           "z": 625.14,
-          "radius": 0.7395,
+          "radius": 1.01,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 405.36,
           "z": 594.34,
-          "radius": 2.42025,
+          "radius": 3.31,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 403.63,
           "z": 598.1,
-          "radius": 0.618,
+          "radius": 0.84,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 410.74,
           "z": 585.62,
-          "radius": 0.618,
+          "radius": 0.84,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 451.99,
           "z": 672,
-          "radius": 0.4695,
+          "radius": 0.64,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 456.27,
           "z": 668.42,
-          "radius": 2.74425,
+          "radius": 3.75,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 458.83,
           "z": 672.87,
-          "radius": 0.86099625,
+          "radius": 1.18,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 456.46,
           "z": 673.44,
-          "radius": 0.86099625,
+          "radius": 1.18,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 453.94,
           "z": 672.81,
-          "radius": 0.84075,
+          "radius": 1.15,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 481.93,
           "z": 697.22,
-          "radius": 0.93525,
+          "radius": 1.28,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 647.86,
           "z": 734.29,
-          "radius": 0.81375,
+          "radius": 1.11,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 651.17,
           "z": 739.19,
-          "radius": 0.6315,
+          "radius": 0.86,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 659.08,
           "z": 750.84,
-          "radius": 0.78,
+          "radius": 1.07,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 394.74,
           "z": 635.08,
-          "radius": 1.3875,
+          "radius": 1.9,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 396.58,
           "z": 630.5,
-          "radius": 0.58425,
+          "radius": 0.8,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 607.8,
           "z": 780.33,
-          "radius": 1.131,
+          "radius": 1.55,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 448.08,
           "z": 738.52,
-          "radius": 1.62375,
+          "radius": 2.22,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 457.33,
           "z": 724.85,
-          "radius": 0.7665,
+          "radius": 1.05,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 241.07,
           "z": 202,
-          "radius": 0.86775,
+          "radius": 1.19,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 237.28,
           "z": 208.27,
-          "radius": 0.75975,
+          "radius": 1.04,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 146.25,
           "z": 328.09,
-          "radius": 2.8455,
+          "radius": 3.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 149.34,
           "z": 313.79,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 165.39,
           "z": 329.64,
-          "radius": 2.63625,
+          "radius": 3.6,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 156.94,
           "z": 325.73,
-          "radius": 2.5755,
+          "radius": 3.52,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 152.58,
           "z": 333.17,
-          "radius": 1.82625,
+          "radius": 2.5,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 154.58,
           "z": 337.42,
-          "radius": 0.81375,
+          "radius": 1.11,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 163.55,
           "z": 339.08,
-          "radius": 0.5501815,
+          "radius": 0.75,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 161.03,
           "z": 340.6,
-          "radius": 0.55725,
+          "radius": 0.76,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 169.01,
           "z": 343.02,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 153.19,
           "z": 322.1,
-          "radius": 1.24575,
+          "radius": 1.7,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 159.77,
           "z": 260.56,
-          "radius": 1.6305,
+          "radius": 2.23,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 159.38,
           "z": 263.88,
-          "radius": 0.753,
+          "radius": 1.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 203.42,
           "z": 158.52,
-          "radius": 0.8745,
+          "radius": 1.2,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 326.58,
           "z": 279.72,
-          "radius": 0.8475,
+          "radius": 1.16,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 358.98,
           "z": 263.17,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.53,
           "z": 268.43,
-          "radius": 0.753,
+          "radius": 1.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 356.69,
           "z": 272.69,
-          "radius": 0.61125,
+          "radius": 0.84,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 363.6,
           "z": 173.82,
-          "radius": 0.6855,
+          "radius": 0.94,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 373.58,
           "z": 191.13,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.08,
           "z": 321.37,
-          "radius": 0.74625,
+          "radius": 1.02,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 350.17,
           "z": 113.52,
-          "radius": 2.00175,
+          "radius": 2.74,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 349.87,
           "z": 108.2,
-          "radius": 1.1715,
+          "radius": 1.6,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 345.61,
           "z": 109.57,
-          "radius": 1.69125,
+          "radius": 2.31,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 304.77,
           "z": 122.52,
-          "radius": 1.34025,
+          "radius": 1.83,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 314.03,
           "z": 105.87,
-          "radius": 1.3875,
+          "radius": 1.9,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 414.01,
           "z": 102.44,
-          "radius": 1.374,
+          "radius": 1.88,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.29,
           "z": 100.7,
-          "radius": 0.5505,
+          "radius": 0.75,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.05,
           "z": 98.7,
-          "radius": 0.90825,
+          "radius": 1.24,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.14,
           "z": 96.48,
-          "radius": 1.3065,
+          "radius": 1.79,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 420.54,
           "z": 99.05,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 419.32,
           "z": 100.87,
-          "radius": 1.05675,
+          "radius": 1.44,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.77,
           "z": 109.62,
-          "radius": 0.5505,
+          "radius": 0.75,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 418.16,
           "z": 107.2,
-          "radius": 0.74625,
+          "radius": 1.02,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411,
           "z": 103.35,
-          "radius": 0.699,
+          "radius": 0.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.4,
           "z": 101.61,
-          "radius": 0.699,
+          "radius": 0.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.13,
           "z": 105.3,
-          "radius": 0.699,
+          "radius": 0.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 413.7,
           "z": 110.15,
-          "radius": 0.5505,
+          "radius": 0.75,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 424.91,
           "z": 105.1,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 421.58,
           "z": 119.65,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 410.3,
           "z": 97.43,
-          "radius": 0.9825,
+          "radius": 1.34,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 388.97,
           "z": 171.6,
-          "radius": 1.17825,
+          "radius": 1.61,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 404.98,
           "z": 167.68,
-          "radius": 0.996,
+          "radius": 1.36,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 435.41,
           "z": 126.18,
-          "radius": 0.97575,
+          "radius": 1.33,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 442.34,
           "z": 120.64,
-          "radius": 1.98825,
+          "radius": 2.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 444.49,
           "z": 115.94,
-          "radius": 1.98825,
+          "radius": 2.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 437.39,
           "z": 117.01,
-          "radius": 1.59,
+          "radius": 2.17,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 433.05,
           "z": 117.02,
-          "radius": 1.74525,
+          "radius": 2.39,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 441.35,
           "z": 107.44,
-          "radius": 1.48875,
+          "radius": 2.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 433.28,
           "z": 103.68,
-          "radius": 2.42025,
+          "radius": 3.31,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 429.19,
           "z": 124.89,
-          "radius": 0.81375,
+          "radius": 1.11,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 431.71,
           "z": 124.68,
-          "radius": 1.09725,
+          "radius": 1.5,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 427.83,
           "z": 138.58,
-          "radius": 0.81375,
+          "radius": 1.11,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 312.03,
           "z": 142.97,
-          "radius": 0.9156588,
+          "radius": 1.25,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 249.04,
           "z": 205.65,
-          "radius": 5.7095237,
+          "radius": 7.8,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 143.7,
           "z": 336.61,
-          "radius": 3.21,
+          "radius": 4.39,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 306.96,
           "z": 120.73,
-          "radius": 1.4145,
+          "radius": 1.93,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 319.91,
           "z": 96.22,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 315.06,
           "z": 96.62,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 309.94,
           "z": 96.55,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 305.28,
           "z": 96.62,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 323.32,
           "z": 96.93,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 328.3,
           "z": 96.76,
-          "radius": 2.02875,
+          "radius": 2.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 332.15,
           "z": 96.28,
-          "radius": 1.5495,
+          "radius": 2.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.56,
           "z": 92.5,
-          "radius": 1.90725,
+          "radius": 2.61,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 415.37,
           "z": 92.54,
-          "radius": 0.94875,
+          "radius": 1.3,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 420.07,
           "z": 92.45,
-          "radius": 1.90725,
+          "radius": 2.61,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 423.11,
           "z": 96.75,
-          "radius": 1.90725,
+          "radius": 2.61,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 235.37,
           "z": 208.73,
-          "radius": 0.59775,
+          "radius": 0.82,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 143.16,
           "z": 321.08,
-          "radius": 2.8792498,
+          "radius": 3.93,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 148.85,
           "z": 320.99,
-          "radius": 1.44825,
+          "radius": 1.98,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 163.69,
           "z": 314.45,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 156.71,
           "z": 307.13,
-          "radius": 3.45975,
+          "radius": 4.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 146.26,
           "z": 305.78,
-          "radius": 2.7037501,
+          "radius": 3.7,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 141.2,
           "z": 314.16,
-          "radius": 2.2919998,
+          "radius": 3.13,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 147.66,
           "z": 345.66,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 158.53,
           "z": 333.97,
-          "radius": 1.25925,
+          "radius": 1.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 182.42,
           "z": 325.18,
-          "radius": 2.3392498,
+          "radius": 3.2,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 176.33,
           "z": 329.79,
-          "radius": 2.4134998,
+          "radius": 3.3,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 176.93,
           "z": 319.97,
-          "radius": 2.2515,
+          "radius": 3.08,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 172.82,
           "z": 310.61,
-          "radius": 2.50125,
+          "radius": 3.42,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 161.13,
           "z": 321.27,
-          "radius": 1.58325,
+          "radius": 2.16,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 161.87,
           "z": 325.79,
-          "radius": 0.65175,
+          "radius": 0.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 168.82,
           "z": 302.29,
-          "radius": 1.58325,
+          "radius": 2.16,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 176.02,
           "z": 302.56,
-          "radius": 1.79925,
+          "radius": 2.46,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 180.57,
           "z": 313.36,
-          "radius": 1.78575,
+          "radius": 2.44,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 192.3,
           "z": 322.89,
-          "radius": 1.94775,
+          "radius": 2.66,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 140.02,
           "z": 329.9,
-          "radius": 1.70475,
+          "radius": 2.33,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 181.6,
           "z": 348.06,
-          "radius": 0.591,
+          "radius": 0.81,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 176.91,
           "z": 335.11,
-          "radius": 1.43475,
+          "radius": 1.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 158.97,
           "z": 255.54,
-          "radius": 0.73275,
+          "radius": 1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 162.76,
           "z": 263.79,
-          "radius": 0.8205,
+          "radius": 1.12,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 161.52,
           "z": 247.69,
-          "radius": 1.40775,
+          "radius": 1.92,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 151.12,
           "z": 198.5,
-          "radius": 0.753,
+          "radius": 1.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 165.16,
           "z": 124.98,
-          "radius": 0.6855,
+          "radius": 0.94,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 158.96,
           "z": 137.32,
-          "radius": 0.537,
+          "radius": 0.73,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 207.44,
           "z": 165.89,
-          "radius": 0.8475,
+          "radius": 1.16,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 405.66,
           "z": 368.65,
-          "radius": 1.3875,
+          "radius": 1.9,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 400.84,
           "z": 367.77,
-          "radius": 0.6585,
+          "radius": 0.9,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 411.33,
           "z": 368.57,
-          "radius": 1.38075,
+          "radius": 1.89,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 323.04,
           "z": 323.7,
-          "radius": 0.432456,
+          "radius": 0.59,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 286.95,
           "z": 256.72,
-          "radius": 0.50325,
+          "radius": 0.69,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 291.38,
           "z": 198.39,
-          "radius": 0.70575,
+          "radius": 0.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 286.42,
           "z": 187.04,
-          "radius": 0.84075,
+          "radius": 1.15,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 315.85,
           "z": 170.48,
-          "radius": 0.8475,
+          "radius": 1.16,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 284.62,
           "z": 184.91,
-          "radius": 0.564,
+          "radius": 0.77,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 295.88,
           "z": 197.24,
-          "radius": 1.1715,
+          "radius": 1.6,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 323.03,
           "z": 170.31,
-          "radius": 1.20525,
+          "radius": 1.65,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 342.3,
           "z": 168.32,
-          "radius": 0.7125,
+          "radius": 0.97,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 342.92,
           "z": 144.25,
-          "radius": 0.86775,
+          "radius": 1.19,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 374.84,
           "z": 191.46,
-          "radius": 0.6585,
+          "radius": 0.9,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 347.11,
           "z": 113.77,
-          "radius": 0.86775,
+          "radius": 1.19,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 353.27,
           "z": 114.14,
-          "radius": 0.86775,
+          "radius": 1.19,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 312.55,
           "z": 125.87,
-          "radius": 0.58425,
+          "radius": 0.8,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 308.74,
           "z": 136.56,
-          "radius": 0.753,
+          "radius": 1.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 315.69,
           "z": 132.26,
-          "radius": 0.53025,
+          "radius": 0.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 311.33,
           "z": 130.43,
-          "radius": 0.53025,
+          "radius": 0.72,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 140.09,
           "z": 179.84,
-          "radius": 1.09725,
+          "radius": 1.5,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 135.7,
           "z": 178.18,
-          "radius": 0.753,
+          "radius": 1.03,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 164.46,
           "z": 176.45,
-          "radius": 0.591,
+          "radius": 0.81,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 401.87,
           "z": 386.02,
-          "radius": 0.70575,
+          "radius": 0.96,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 416.82,
           "z": 93.81,
-          "radius": 0.73275,
+          "radius": 1,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 419.44,
           "z": 105.07,
-          "radius": 0.4695,
+          "radius": 0.64,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 416.26,
           "z": 105.44,
-          "radius": 0.4695,
+          "radius": 0.64,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 197.75,
           "z": 131.11,
-          "radius": 0.726,
+          "radius": 0.99,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 273.82,
           "z": 324.73,
-          "radius": 0.861,
+          "radius": 1.18,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 259.9,
           "z": 287.78,
-          "radius": 2.15025,
+          "radius": 2.94,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 262.08,
           "z": 291.64,
-          "radius": 1.16475,
+          "radius": 1.59,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 264.27,
           "z": 293.63,
-          "radius": 0.81375,
+          "radius": 1.11,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": -45.75,
           "z": 429.38,
-          "radius": 0.61800003,
+          "radius": 2.47,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 16.12,
           "z": 393.9,
-          "radius": 1.1445,
+          "radius": 4.58,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": -5.12,
           "z": 366.98,
-          "radius": 1.1445,
+          "radius": 4.58,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": -5.06,
           "z": 340.73,
-          "radius": 1.1445,
+          "radius": 4.58,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 10.57,
           "z": 378.01,
-          "radius": 0.75975,
+          "radius": 3.04,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 5.54,
           "z": 397.95,
-          "radius": 0.6315,
+          "radius": 2.53,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 18.19,
           "z": 191.58,
-          "radius": 0.57075,
+          "radius": 2.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": -30.52,
           "z": 394.77,
-          "radius": 1.55625,
+          "radius": 6.22,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 17.82,
           "z": 276,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": -3.29,
           "z": 267.2,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 7.08,
           "z": 262.61,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 51.33,
           "z": 257.81,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 42.25,
           "z": 265.23,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 22.97,
           "z": 266.8,
-          "radius": 1.56975,
+          "radius": 6.28,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 20.52,
           "z": 254.64,
-          "radius": 1.09725,
+          "radius": 4.39,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 12.92,
           "z": 253,
-          "radius": 1.09725,
+          "radius": 4.39,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 31.52,
           "z": -143.42,
-          "radius": 0.53024995,
+          "radius": 2.12,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 50.39,
           "z": -164.84,
-          "radius": 0.64500004,
+          "radius": 2.58,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 56.88,
           "z": -145.35,
-          "radius": 0.564,
+          "radius": 2.26,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 55.24,
           "z": -150.82,
-          "radius": 0.7935,
+          "radius": 3.17,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 51.87,
           "z": -142.31,
-          "radius": 0.7935,
+          "radius": 3.17,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 59.21,
           "z": -194.62,
-          "radius": 0.7935,
+          "radius": 3.17,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 52.12,
           "z": -200.4,
-          "radius": 0.7935,
+          "radius": 3.17,
           "locationId": 3,
           "effectId": 1
         },
         {
           "x": 818.33,
           "z": 264.1,
-          "radius": 0.64260775,
+          "radius": 0.87,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 810.92,
           "z": 328.23,
-          "radius": 0.7935,
+          "radius": 1.08,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 810.91,
           "z": 245.39,
-          "radius": 0.294,
+          "radius": 0.4,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 858.49,
           "z": 363.84,
-          "radius": 0.46275,
+          "radius": 0.63,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 848.68,
           "z": 365.2,
-          "radius": 0.36825,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 827.16,
           "z": 245.62,
-          "radius": 0.4155,
+          "radius": 0.57,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 810.72,
           "z": 225.39,
-          "radius": 0.348,
+          "radius": 0.47,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 809.52,
           "z": 227.41,
-          "radius": 0.39525,
+          "radius": 0.54,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 809.48,
           "z": 226.71,
-          "radius": 0.39525,
+          "radius": 0.54,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 826.58,
           "z": 208.27,
-          "radius": 0.34125,
+          "radius": 0.46,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 824.77,
           "z": 200.45,
-          "radius": 0.402,
+          "radius": 0.55,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 830.01,
           "z": 193.89,
-          "radius": 0.61125,
+          "radius": 0.83,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 831.51,
           "z": 193.32,
-          "radius": 0.61125,
+          "radius": 0.83,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 831.3,
           "z": 194.95,
-          "radius": 0.429,
+          "radius": 0.58,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 833.26,
           "z": 193.76,
-          "radius": 0.429,
+          "radius": 0.58,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 828.41,
           "z": 193.46,
-          "radius": 0.35475,
+          "radius": 0.48,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 826.04,
           "z": 201.13,
-          "radius": 0.402,
+          "radius": 0.55,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 801.97,
           "z": 246.83,
-          "radius": 0.7665,
+          "radius": 1.04,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 803.11,
           "z": 247.78,
-          "radius": 0.59775,
+          "radius": 0.81,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 804.87,
           "z": 244.42,
-          "radius": 0.4695,
+          "radius": 0.64,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.59,
           "z": 176.26,
-          "radius": 0.44925,
+          "radius": 0.61,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 768.38,
           "z": 156.81,
-          "radius": 0.50325,
+          "radius": 0.68,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 813.41,
           "z": 253.42,
-          "radius": 0.71925,
+          "radius": 0.98,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 797.68,
           "z": 256.91,
-          "radius": 0.69225,
+          "radius": 0.94,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 732,
           "z": 308.34,
-          "radius": 1.19175,
+          "radius": 1.62,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 759.45,
           "z": 324.05,
-          "radius": 0.77325,
+          "radius": 1.05,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 848.8,
           "z": 376.94,
-          "radius": 0.36825,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 775.43,
           "z": 257.1,
-          "radius": 0.8475,
+          "radius": 1.15,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 777.18,
           "z": 257.82,
-          "radius": 0.78,
+          "radius": 1.06,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 778.96,
           "z": 259.37,
-          "radius": 0.78,
+          "radius": 1.06,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 781.14,
           "z": 259.32,
-          "radius": 1.0095,
+          "radius": 1.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 758.41,
           "z": 157.64,
-          "radius": 0.483,
+          "radius": 0.66,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 767.12,
           "z": 157.57,
-          "radius": 0.73275,
+          "radius": 1,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 775.49,
           "z": 366.39,
-          "radius": 0.741485,
+          "radius": 1.01,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 774.41,
           "z": 369.19,
-          "radius": 0.741485,
+          "radius": 1.01,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 773.1,
           "z": 370.75,
-          "radius": 0.741485,
+          "radius": 1.01,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.98,
           "z": 370.76,
-          "radius": 0.741485,
+          "radius": 1.01,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.52,
           "z": 369.71,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 766.44,
           "z": 363.32,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 765.05,
           "z": 363.36,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 765.88,
           "z": 365.57,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 765.17,
           "z": 367.16,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 765,
           "z": 370.23,
-          "radius": 0.260217,
+          "radius": 0.35,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.13,
           "z": 367.56,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.08,
           "z": 363.52,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 772.29,
           "z": 365.16,
-          "radius": 0.5463765,
+          "radius": 0.74,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 774.45,
           "z": 362.38,
-          "radius": 0.3902895,
+          "radius": 0.53,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.74,
           "z": 360.94,
-          "radius": 0.35126776,
+          "radius": 0.48,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.08,
           "z": 360.91,
-          "radius": 0.312246,
+          "radius": 0.42,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 768.4,
           "z": 362.62,
-          "radius": 0.3382605,
+          "radius": 0.46,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 773.22,
           "z": 360.67,
-          "radius": 0.3902895,
+          "radius": 0.53,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 766.11,
           "z": 360.73,
-          "radius": 0.3902895,
-          "locationId": 4,
-          "effectId": 1
-        },
-        {
-          "x": 770.68,
-          "z": 360.92,
-          "radius": 0.260217,
-          "locationId": 4,
-          "effectId": 1
-        },
-        {
-          "x": 770.04,
-          "z": 360.9,
-          "radius": 0.260217,
+          "radius": 0.53,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.4,
           "z": 366.73,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.37,
           "z": 366.74,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 772.05,
           "z": 368.51,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 772.04,
           "z": 369.1,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 772.04,
           "z": 369.06,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 772.01,
           "z": 368.48,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.62,
           "z": 368.48,
-          "radius": 0.2732245,
-          "locationId": 4,
-          "effectId": 1
-        },
-        {
-          "x": 769.62,
-          "z": 368.48,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.54,
           "z": 369.11,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.65,
           "z": 369.05,
-          "radius": 0.2732245,
-          "locationId": 4,
-          "effectId": 1
-        },
-        {
-          "x": 765.64,
-          "z": 370.26,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 764.95,
           "z": 370.3,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 775.6,
           "z": 368.22,
-          "radius": 0.2732245,
+          "radius": 0.37,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 765.69,
           "z": 370.28,
-          "radius": 0.312246,
+          "radius": 0.42,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 771.62,
           "z": 359.73,
-          "radius": 0.676449,
+          "radius": 0.92,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 770.18,
           "z": 359.63,
-          "radius": 0.416304,
+          "radius": 0.57,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 769.45,
           "z": 359.76,
-          "radius": 0.728478,
+          "radius": 0.99,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 782.86,
           "z": 356.69,
-          "radius": 0.364275,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 783.03,
           "z": 357.62,
-          "radius": 0.364275,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 783.07,
           "z": 358.59,
-          "radius": 0.364275,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 788.03,
           "z": 369.7,
-          "radius": 0.364275,
+          "radius": 0.5,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 799.18,
           "z": 272.32,
-          "radius": 0.75975,
+          "radius": 1.03,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 803.71,
           "z": 275.77,
-          "radius": 0.67875,
+          "radius": 0.92,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 801.36,
           "z": 243.05,
-          "radius": 0.57075,
+          "radius": 0.78,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 785.79,
           "z": 222.24,
-          "radius": 0.51675,
+          "radius": 0.7,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 738.27,
           "z": 299.53,
-          "radius": 0.4657875,
+          "radius": 0.63,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 849.91,
           "z": 375.25,
-          "radius": 0.6045,
+          "radius": 0.82,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 863.29,
           "z": 359.8,
-          "radius": 0.57075,
+          "radius": 0.78,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 861.16,
           "z": 368.99,
-          "radius": 0.57075,
+          "radius": 0.78,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 836.3,
           "z": 338.78,
-          "radius": 0.618,
+          "radius": 0.84,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 709.7,
           "z": 174.96,
-          "radius": 0.7665,
+          "radius": 1.04,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 811.77,
           "z": 373.16,
-          "radius": 0.537,
+          "radius": 0.73,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 809.6,
           "z": 373.85,
-          "radius": 0.537,
+          "radius": 0.73,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 816.08,
           "z": 378.91,
-          "radius": 0.537,
+          "radius": 0.73,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 723.48,
           "z": 222.82,
-          "radius": 1.96125,
+          "radius": 2.67,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": 763.2,
           "z": 272.96,
-          "radius": 0.40875,
+          "radius": 0.56,
           "locationId": 4,
           "effectId": 1
         },
         {
           "x": -80.29,
           "z": 114.17,
-          "radius": 0.74625003,
+          "radius": 2.98,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": -76.36,
           "z": 104.73,
-          "radius": 0.52349997,
+          "radius": 2.09,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": -78.06,
           "z": 108.55,
-          "radius": 0.52349997,
+          "radius": 2.09,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": -72.34,
           "z": 105.83,
-          "radius": 0.52349997,
+          "radius": 2.09,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": -101.67,
           "z": 81.2,
-          "radius": 1.50225,
+          "radius": 6.01,
           "locationId": 5,
           "effectId": 1
         },
         {
           "x": -93.99,
           "z": 89.02,
-          "radius": 0.78000003,
+          "radius": 3.12,
           "locationId": 5,
           "effectId": 1
         }
@@ -3870,56 +3941,56 @@
         {
           "x": 515.5,
           "z": 599.89,
-          "radius": 7.2795653,
+          "radius": 9.95,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 504.17,
           "z": 835.15,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 505.43,
           "z": 844.67,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 495.13,
           "z": 846.26,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 498.75,
           "z": 855.53,
-          "radius": 3.75,
+          "radius": 5.12,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 646.01,
           "z": 883.82,
-          "radius": 9.059995,
+          "radius": 12.38,
           "locationId": 1,
           "effectId": 1
         },
         {
           "x": 137.49,
           "z": 373.58,
-          "radius": 7.0709925,
+          "radius": 9.66,
           "locationId": 2,
           "effectId": 1
         },
         {
           "x": 351.6,
           "z": 216.09,
-          "radius": 8.698477,
+          "radius": 11.89,
           "locationId": 2,
           "effectId": 1
         }
@@ -3957,6 +4028,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 359.23743,
       "y": -6.13,
       "z": 796.86865,
@@ -8177,6 +8249,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0000",
       "x": 27.997793,
       "y": 1.094023,
       "z": 91.66361,
@@ -8206,6 +8279,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0001",
       "x": 58.83109,
       "y": 1.898806,
       "z": 7.902828,
@@ -8240,6 +8314,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "spawnName": "level_prefix_inventory_box_0002",
       "x": 40.94407,
       "y": 4.49347,
       "z": -172.96805,
@@ -11496,6 +11571,7 @@
         "faction": "stalker"
       },
       "money": 480000,
+      "spawnName": "zat_a2_sc_barmen",
       "x": 554.55457,
       "y": -7.34,
       "z": 794.88354,
@@ -11689,6 +11765,7 @@
         "faction": "stalker"
       },
       "money": 480000,
+      "spawnName": "zat_a2_sc_medic",
       "x": 552.4926,
       "y": -3.934826,
       "z": 799.1826,
@@ -18572,6 +18649,7 @@
         "faction": "stalker"
       },
       "money": 480000,
+      "spawnName": "zat_a2_sc_trader",
       "x": 549.5492,
       "y": -3.93,
       "z": 798.46423,
@@ -23985,6 +24063,7 @@
         "faction": "stalker"
       },
       "money": 480000,
+      "spawnName": "jup_a6_animpoint_barmen",
       "x": 253.75392,
       "y": 3.49,
       "z": 326.0246,
@@ -24493,6 +24572,7 @@
         "faction": "stalker"
       },
       "money": 480000,
+      "spawnName": "jup_a6_animpoint_medic",
       "x": 252.92488,
       "y": 3.488476,
       "z": 330.26035,
@@ -25014,6 +25094,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b100_anomal_zone",
       "x": 389.11765,
       "y": 39.98621,
       "z": 613.48193,
@@ -25062,6 +25143,7 @@
       ],
       "anomalies": null,
       "artefactWays": [],
+      "spawnName": "zat_b101_anomal_zone",
       "x": 392.92914,
       "y": 5.038158,
       "z": 788.6361,
@@ -25191,6 +25273,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b14_anomal_zone",
       "x": 649.78204,
       "y": -5.73583,
       "z": 813.08777,
@@ -25320,6 +25403,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b20_anomal_zone",
       "x": 499.47095,
       "y": 24.300348,
       "z": 839.4569,
@@ -25464,6 +25548,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b39_anomal_zone",
       "x": 410.57745,
       "y": 20.69913,
       "z": 685.2915,
@@ -25605,6 +25690,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b44_anomal_zone_acid",
       "x": 486.26733,
       "y": 6.929241,
       "z": 817.5475,
@@ -25648,6 +25734,7 @@
       ],
       "anomalies": null,
       "artefactWays": [],
+      "spawnName": "zat_b53_anomal_zone",
       "x": 655.4852,
       "y": -4.510916,
       "z": 874.63684,
@@ -25696,6 +25783,7 @@
       ],
       "anomalies": null,
       "artefactWays": [],
+      "spawnName": "zat_b54_anomal_zone",
       "x": 605.2286,
       "y": 10.859612,
       "z": 636.101,
@@ -25790,6 +25878,7 @@
           ]
         }
       ],
+      "spawnName": "zat_b55_anomal_zone",
       "x": 494.5666,
       "y": 1.623243,
       "z": 671.241,
@@ -26589,6 +26678,7 @@
           ]
         }
       ],
+      "spawnName": "zat_wa_anomal_zone",
       "x": 529.77576,
       "y": -6.918304,
       "z": 736.84753,
@@ -26718,6 +26808,7 @@
           ]
         }
       ],
+      "spawnName": "zaton_b56_anomal_zone",
       "x": 515.86127,
       "y": 10.293056,
       "z": 604.69324,
@@ -27095,6 +27186,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b10_anomal_zone",
       "x": 140.67474,
       "y": 11.545892,
       "z": 363.8991,
@@ -27154,6 +27246,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b200_anomal_zone",
       "x": 408.27652,
       "y": 3.569617,
       "z": 377.97574,
@@ -27202,6 +27295,7 @@
       ],
       "anomalies": null,
       "artefactWays": [],
+      "spawnName": "jup_b201_anomal_zone",
       "x": 349.46228,
       "y": 16.36942,
       "z": 152.01248,
@@ -27326,6 +27420,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b206_anomal_zone",
       "x": 290.9333,
       "y": 6.895769,
       "z": 263.06903,
@@ -27470,6 +27565,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b209_anomal_zone",
       "x": 348.56396,
       "y": 5.716388,
       "z": 224.80823,
@@ -27589,6 +27685,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b211_anomal_zone",
       "x": 362.6459,
       "y": -5.269504,
       "z": 412.95053,
@@ -27658,6 +27755,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b214_anomal_zone",
       "x": 356.2863,
       "y": 35.694443,
       "z": 107.10122,
@@ -27782,6 +27880,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b25_anomal_zone",
       "x": 363.70105,
       "y": -33.74888,
       "z": 284.7853,
@@ -27886,6 +27985,7 @@
           ]
         }
       ],
+      "spawnName": "jup_b32_anomal_zone",
       "x": 248.06459,
       "y": -0.388752,
       "z": 206.55629,
@@ -28600,6 +28700,7 @@
           ]
         }
       ],
+      "spawnName": "jup_wa_anomal_zone",
       "x": 268.6971,
       "y": 2.657898,
       "z": 250.79233,
@@ -29242,6 +29343,7 @@
           ]
         }
       ],
+      "spawnName": "pri_b301_anomal_zone",
       "x": 788.43225,
       "y": 13.139473,
       "z": 315.34494,
@@ -29290,6 +29392,7 @@
       ],
       "anomalies": null,
       "artefactWays": [],
+      "spawnName": "pri_b302_anomal_zone",
       "x": 813.26404,
       "y": 28.908287,
       "z": 353.67947,
@@ -29394,6 +29497,7 @@
           ]
         }
       ],
+      "spawnName": "pri_b303_anomal_zone",
       "x": 776.8143,
       "y": -0.487028,
       "z": 371.61996,
@@ -29483,6 +29587,7 @@
           ]
         }
       ],
+      "spawnName": "pri_b304_anomal_zone",
       "x": 720.0053,
       "y": -11.177805,
       "z": 196.94467,
@@ -29607,6 +29712,7 @@
           ]
         }
       ],
+      "spawnName": "pri_b306_anomal_zone",
       "x": 745.2597,
       "y": 20.902199,
       "z": 304.96722,
@@ -29701,6 +29807,7 @@
           ]
         }
       ],
+      "spawnName": "pri_b307_anomal_zone",
       "x": 709.5502,
       "y": -0.506596,
       "z": 256.2223,
@@ -30200,6 +30307,7 @@
           ]
         }
       ],
+      "spawnName": "pri_wa_anomal_zone",
       "x": 775.56,
       "y": -0.506866,
       "z": 296.33527,
@@ -30468,6 +30576,7 @@
       "destinationLocationId": 3,
       "direction": null,
       "locale": "jupiter_underground",
+      "spawnName": "jup_level_changer_0001",
       "x": 430.16864,
       "y": 46.06889,
       "z": 155.0509,
@@ -30477,6 +30586,7 @@
       "destinationLocationId": 4,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "pas_b400_level_changer",
       "x": 82.2065,
       "y": 35.31701,
       "z": -222.36333,
@@ -30486,6 +30596,7 @@
       "destinationLocationId": 5,
       "direction": null,
       "locale": "labx8",
+      "spawnName": "pripyat_level_changer_0001",
       "x": 740.4678,
       "y": -7.041134,
       "z": 307.23288,
@@ -30495,6 +30606,7 @@
       "destinationLocationId": 4,
       "direction": null,
       "locale": "level-changer-to-up",
+      "spawnName": "labx8_level_changer",
       "x": -78.062874,
       "y": 23.804554,
       "z": 100.718994,
@@ -30881,6 +30993,7 @@
         "faction": "stalker"
       },
       "money": 10000,
+      "spawnName": "zat_a2_sc_zat_a2_stalker_nimble",
       "x": 548.26526,
       "y": -1.338761,
       "z": 797.89526,
@@ -30924,6 +31037,7 @@
         "faction": "stalker"
       },
       "money": 1000,
+      "spawnName": "zat_a2_sc_zat_b106_crab_wounded",
       "x": 552.40356,
       "y": -3.402002,
       "z": 797.4857,
@@ -30972,6 +31086,7 @@
         "faction": "stalker"
       },
       "money": 1000,
+      "spawnName": "zat_a2_sc_zat_b106_stalker_garmata",
       "x": 553.8576,
       "y": -7.34,
       "z": 797.7296,
@@ -31020,6 +31135,7 @@
         "faction": "stalker"
       },
       "money": 1000,
+      "spawnName": "zat_a2_sc_zat_b106_stalker_gonta",
       "x": 554.20605,
       "y": -7.34,
       "z": 798.2969,
@@ -31068,6 +31184,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "zat_a2_sc_zat_b215_stalker_guide_zaton",
       "x": 556.3962,
       "y": -7.34,
       "z": 797.70917,
@@ -31111,6 +31228,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "zat_a2_sc_zat_b33_stalker_snag",
       "x": 558.38464,
       "y": -7.34,
       "z": 798.1909,
@@ -31154,6 +31272,7 @@
         "faction": "stalker"
       },
       "money": 8000,
+      "spawnName": "zat_a2_sc_zat_b38_stalker_cop",
       "x": 554.722,
       "y": -7.32,
       "z": 798.9733,
@@ -31187,6 +31306,7 @@
         "faction": "bandit"
       },
       "money": 0,
+      "spawnName": "zat_a2_sc_zat_b7_sultan",
       "x": 559.601,
       "y": -7.34,
       "z": 795.1501,
@@ -31341,6 +31461,7 @@
         "faction": "bandit"
       },
       "money": 10000,
+      "spawnName": "jup_a10_bandit_leader_sit_animpoint",
       "x": 277.79138,
       "y": 24.616806,
       "z": 191.81389,
@@ -31389,6 +31510,7 @@
         "faction": "stalker"
       },
       "money": 3000,
+      "spawnName": "jup_a6_animp_assaulter",
       "x": 258.36377,
       "y": 3.488537,
       "z": 319.933,
@@ -31437,6 +31559,7 @@
         "faction": "stalker"
       },
       "money": 3000,
+      "spawnName": "jup_a6_animp_diplomat",
       "x": 257.7241,
       "y": 3.49,
       "z": 320.10352,
@@ -31475,6 +31598,7 @@
         "faction": "dolg"
       },
       "money": 1550,
+      "spawnName": "jup_a6_animpint_duty_leader",
       "x": 253.46107,
       "y": 3.488694,
       "z": 316.35736,
@@ -31513,6 +31637,7 @@
         "faction": "freedom"
       },
       "money": 750,
+      "spawnName": "jup_a6_animpint_freedom_leader",
       "x": 257.19482,
       "y": 3.488365,
       "z": 330.99286,
@@ -31556,6 +31681,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "jup_a6_animpoint_drunk",
       "x": 258.9609,
       "y": 3.49,
       "z": 317.26083,
@@ -31604,6 +31730,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "jup_a6_animpoint_garick",
       "x": 253.63092,
       "y": 3.49,
       "z": 322.4781,
@@ -31652,6 +31779,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "jup_a6_animpoint_guider_start",
       "x": 256.7367,
       "y": 3.488476,
       "z": 323.1648,
@@ -31695,6 +31823,7 @@
         "faction": "stalker"
       },
       "money": 100000,
+      "spawnName": "jup_a6_animpoint_trapper",
       "x": 253.14844,
       "y": -0.619068,
       "z": 324.88437,
@@ -31753,6 +31882,7 @@
         "faction": "stalker"
       },
       "money": 10000,
+      "spawnName": "jup_a6_animpoint_vano",
       "x": 258.0965,
       "y": 3.488392,
       "z": 325.02826,
@@ -31801,6 +31931,7 @@
         "faction": "freedom"
       },
       "money": 3750,
+      "spawnName": "jup_a6_animpoint_yar",
       "x": 257.41656,
       "y": 3.46,
       "z": 326.94708,
@@ -31854,6 +31985,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "jup_b15_sc_zulus",
       "x": 270.36234,
       "y": 23.28,
       "z": 339.32568,
@@ -31902,6 +32034,7 @@
         "faction": "freedom"
       },
       "money": 750,
+      "spawnName": "jup_b221_freedom_02",
       "x": 256.272,
       "y": 3.49,
       "z": 325.1704,
@@ -32101,6 +32234,7 @@
         "faction": "army"
       },
       "money": 0,
+      "spawnName": "pri_a16_animp_4",
       "x": 817.558,
       "y": -0.1,
       "z": 206.785,
@@ -32149,6 +32283,7 @@
         "faction": "army"
       },
       "money": 0,
+      "spawnName": "pri_a16_animp_8",
       "x": 820.4676,
       "y": -0.095597,
       "z": 208.65344,
@@ -32197,6 +32332,7 @@
         "faction": "army"
       },
       "money": 0,
+      "spawnName": "pri_a17_sc_ice_climb",
       "x": 821.7536,
       "y": -0.32,
       "z": 260.8722,
@@ -34973,6 +35109,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "zat_a2_sc_tech",
       "x": 546.46484,
       "y": -3.934742,
       "z": 796.467,
@@ -37831,6 +37968,7 @@
         "faction": "stalker"
       },
       "money": 0,
+      "spawnName": "jup_a6_animpoint_tech_start",
       "x": 256.47256,
       "y": 3.488477,
       "z": 321.9888,
@@ -40374,6 +40512,7 @@
         "faction": "ecolog"
       },
       "money": 0,
+      "spawnName": "jup_b41_animp_novikov",
       "x": 197.83638,
       "y": -3.565013,
       "z": 281.43436,

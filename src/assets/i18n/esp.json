@@ -56,6 +56,7 @@
     "markLink": "Marcar enlace",
     "shareLinkCopied": "Enlace copiado al portapapeles.",
     "sidCopied": "SID copiado al portapapeles.",
+    "nameCopied": "Name copiado al portapapeles.",
     "search": "Buscar",
     "default_description": "Sin datos.",
     "anomaliesCount": "Número de anomalías: {{count}}",

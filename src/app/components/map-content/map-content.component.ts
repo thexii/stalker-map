@@ -83,6 +83,18 @@ export class MapContentComponent implements OnInit {
     }
 
     this.stuffs = [];
+    this.shareLinks.indexSpawnNames([
+      gamedata.marks,
+      gamedata.stuffs,
+      gamedata.lootBoxes,
+      gamedata.traders,
+      gamedata.anomalyZones,
+      gamedata.levelChangers,
+      gamedata.stalkers,
+      gamedata.mechanics,
+      gamedata.smartTerrains,
+      gamedata.monsterLairs,
+    ]);
 
     for (const stuff of gamedata.stuffs) {
       const view = new StuffContent();
@@ -100,7 +112,7 @@ export class MapContentComponent implements OnInit {
           stuff.z,
           stuff.x,
           this.stuffTypes[stuff.typeId] || 'stuff',
-          { isUnderground: view.isUnderground, locationId: stuff.locationId }
+          { isUnderground: view.isUnderground, locationId: stuff.locationId, name: stuff.spawnName }
         );
       }
 

@@ -82,6 +82,8 @@ export class UndergroundComponent {
                 lat: this.markerToSearch.lat,
                 lng: this.markerToSearch.lng,
                 type: this.markerToSearch.type,
+                sid: this.markerToSearch.sid,
+                name: this.markerToSearch.name,
             },
             { zShift: this.zShift, xShift: this.xShift }
         );

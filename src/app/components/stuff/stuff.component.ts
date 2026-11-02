@@ -109,7 +109,7 @@ export class StuffComponent {
             this.stuff.z,
             this.stuff.x,
             this.stuffType,
-            { isUnderground: this.isUnderground, locationId: this.stuff.locationId }
+            { isUnderground: this.isUnderground, locationId: this.stuff.locationId, name: this.stuff.spawnName }
         );
         this.hiddenMarker = new HiddenMarker();
         this.hiddenMarker.game = this.game.uniqueName;

@@ -49,6 +49,7 @@
     "markLink": "Mark link",
     "shareLinkCopied": "A link a vágólapra másolva.",
     "sidCopied": "A SID a vágólapra másolva.",
+    "nameCopied": "A Name a vágólapra másolva.",
     "search": "Search",
     "default_description": "No data.",
     "anomaliesCount": "Number of anomalies: {{count}}",

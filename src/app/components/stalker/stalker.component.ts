@@ -66,7 +66,7 @@ export class StalkerComponent {
             this.stalker.z,
             this.stalker.x,
             'stalkers',
-            { isUnderground: this.isUnderground, locationId: this.stalker.locationId }
+            { isUnderground: this.isUnderground, locationId: this.stalker.locationId, name: this.stalker.spawnName }
         );
         
         this.hiddenMarker = new HiddenMarker();

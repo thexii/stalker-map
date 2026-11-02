@@ -33,6 +33,8 @@ export interface StalkerSearchLocation {
     lng: number;
     type?: string;
     layer?: StalkerMarker;
+    sid?: string;
+    name?: string;
 }
 
 export interface StalkerMarker extends Marker {

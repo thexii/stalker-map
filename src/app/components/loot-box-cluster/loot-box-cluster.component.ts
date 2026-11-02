@@ -108,7 +108,7 @@ export class LootBoxClusterComponent {
             this.cluster.z,
             this.cluster.x,
             'destroyable-box',
-            { isUnderground: this.isUnderground, locationId: this.cluster.locationId }
+            { isUnderground: this.isUnderground, locationId: this.cluster.locationId, name: this.cluster.spawnName }
         );
         
         this.hiddenMarker = new HiddenMarker();

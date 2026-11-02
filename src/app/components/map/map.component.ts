@@ -410,6 +410,18 @@ export class MapComponent {
 
         this.gamedata = gameData;
         this.mapConfig = gameConfig;
+        this.shareLinks.indexSpawnNames([
+            gameData.marks,
+            gameData.stuffs,
+            gameData.lootBoxes,
+            gameData.traders,
+            gameData.anomalyZones,
+            gameData.levelChangers,
+            gameData.stalkers,
+            gameData.mechanics,
+            gameData.smartTerrains,
+            gameData.monsterLairs,
+        ]);
 
         let customCrs = L.extend({}, L.CRS.Simple, {
             transformation: new L.Transformation(gameConfig.kx ?? 1, 0, -1, 0),
@@ -648,9 +660,11 @@ export class MapComponent {
                     this.map.flyTo(levelChanger.getLatLng(), this.map.getMaxZoom());
 
                     levelChanger.properties.markerToSearch = {
-                        lat: link.lat,
-                        lng: link.lng,
+                        lat: link.lat ?? 0,
+                        lng: link.lng ?? 0,
                         type: link.type,
+                        sid: link.sid,
+                        name: link.name,
                     };
 
                     levelChanger.fire('click');
@@ -687,7 +701,7 @@ export class MapComponent {
                     game: this.gamedata.uniqueName,
                     language: this.translate.currentLang(),
                     markType: link.type,
-                    coordinates: link.sid || `${link.lat} ${link.lng}`,
+                    coordinates: link.sid || link.name || `${link.lat} ${link.lng}`,
                 });
             }
         });
@@ -844,6 +858,8 @@ export class MapComponent {
                         this.openedUndergroundPopup.component.markerToSearch.lng = markerToSearch.lng;
                         this.openedUndergroundPopup.component.markerToSearch.type =
                             markerToSearch.layer.properties.typeUniqueName ?? '';
+                        this.openedUndergroundPopup.component.markerToSearch.sid = markerToSearch.sid;
+                        this.openedUndergroundPopup.component.markerToSearch.name = markerToSearch.name;
                         levelChangerProperties.markerToSearch = undefined;
                         this.openedUndergroundPopup.component.goToMarker();
                         return;
@@ -1737,29 +1753,6 @@ export class MapComponent {
         return markersToHide;
     }
 
-    private createProperty(
-        object: any,
-        propertyName: string,
-        value: any
-    ): void {
-        Object.defineProperty(object, propertyName, {
-            get: function () {
-                try {
-                    return this.value;
-                } catch (ex) {
-                    console.error(this.value);
-                    throw ex;
-                }
-            },
-            set: function (value) {
-                console.warn(value)
-                this.value = value;
-            },
-        });
-
-        object[propertyName] = value;
-    }
-
     private addTraders() {
         let traderIcon = {
             name: this.translate.instant('traders'),
@@ -2236,61 +2229,70 @@ export class MapComponent {
 
             this.mapService.setSearchText(this, canvasMarker.feature.properties, propertiesToSearch);
 
+            const smartName = smart.spawnName || smart.name;
+
             if (smart.targets && smart.targets.length > 0) {
                 for (let target of smart.targets) {
-                    let targetSmart: SmartTerrain = this.gamedata.smartTerrains.find(x => x.name == target) as SmartTerrain;
+                    const targetSmart = this.gamedata.smartTerrains.find(
+                        (x) => (x.spawnName || x.name) == target
+                    );
 
-                    if (target) {
-                        let targetLocation: Location = this.gamedata.locations.find((x: { id: any; }) => x.id == targetSmart.locationId) as Location;
-
-                        let notSameLocation = location !== targetLocation;
-
-                        if (targetLocation.isUnderground) {
-                            continue;
-                        }
-
-                        let latlngs: any[] = [];
-
-                        latlngs.push([smart.z, smart.x]);
-                        latlngs.push([targetSmart.z, targetSmart.x]);
-
-                        let color = 'blue';
-
-                        if (targetSmart.targets?.includes(smart.name)) {
-                            color = 'red';
-                        }
-
-                        if (targetSmart.targets?.includes(smart.name) && handledSmartTerrains.includes(target)) {
-                            continue;
-                        }
-
-                        if (smart.name == "mil_smart_terrain_2_2" && targetSmart.name == "red_smart_terrain_3_1") {
-                            latlngs = [];
-                            latlngs.push([smart.z, smart.x]);
-
-                            latlngs.push([1091.7000007629395, 433.02499997615814]);
-                            latlngs.push([1194.9500007629395, 428.27499997615814]);
-                            latlngs.push([1259.900001525879, 389.7999999523163]);
-                            latlngs.push([1261.650001525879, 277.7999999523163]);
-                            latlngs.push([1246.150001525879, 271.0499999523163]);
-                            latlngs.push([1236.900001525879, 274.2999999523163]);
-                            latlngs.push([1230.900001525879, 260.0499999523163]);
-
-                            latlngs.push([targetSmart.z, targetSmart.x]);
-                        }
-
-                        var polyline = L.polyline(latlngs, { color: color, weight: 2, dashArray: notSameLocation ? '20, 20' : undefined });
-
-                        if (color == 'blue') {
-                            polyline.arrowheads({ size: '20px', fill: true, proportionalToTotal: false });
-                            polyline.bringToFront();
-                        }
-
-                        smartTerrainPaths.push(polyline);
+                    if (!targetSmart) {
+                        continue;
                     }
+
+                    const targetLocation = this.gamedata.locations.find(
+                        (x: { id: number }) => x.id == targetSmart.locationId
+                    );
+
+                    if (!targetLocation || targetLocation.isUnderground) {
+                        continue;
+                    }
+
+                    let notSameLocation = location !== targetLocation;
+
+                    let latlngs: any[] = [];
+
+                    latlngs.push([smart.z, smart.x]);
+                    latlngs.push([targetSmart.z, targetSmart.x]);
+
+                    let color = 'blue';
+
+                    if (targetSmart.targets?.includes(smartName)) {
+                        color = 'red';
+                    }
+
+                    if (targetSmart.targets?.includes(smartName) && handledSmartTerrains.includes(target)) {
+                        continue;
+                    }
+
+                    const targetName = targetSmart.spawnName || targetSmart.name;
+                    if (smartName == "mil_smart_terrain_2_2" && targetName == "red_smart_terrain_3_1") {
+                        latlngs = [];
+                        latlngs.push([smart.z, smart.x]);
+
+                        latlngs.push([1091.7000007629395, 433.02499997615814]);
+                        latlngs.push([1194.9500007629395, 428.27499997615814]);
+                        latlngs.push([1259.900001525879, 389.7999999523163]);
+                        latlngs.push([1261.650001525879, 277.7999999523163]);
+                        latlngs.push([1246.150001525879, 271.0499999523163]);
+                        latlngs.push([1236.900001525879, 274.2999999523163]);
+                        latlngs.push([1230.900001525879, 260.0499999523163]);
+
+                        latlngs.push([targetSmart.z, targetSmart.x]);
+                    }
+
+                    var polyline = L.polyline(latlngs, { color: color, weight: 2, dashArray: notSameLocation ? '20, 20' : undefined });
+
+                    if (color == 'blue') {
+                        polyline.arrowheads({ size: '20px', fill: true, proportionalToTotal: false });
+                        polyline.bringToFront();
+                    }
+
+                    smartTerrainPaths.push(polyline);
                 }
 
-                handledSmartTerrains.push(smart.name);
+                handledSmartTerrains.push(smartName);
             }
 
             canvasMarker.properties.locationUniqueName = location.uniqueName;
@@ -2458,8 +2460,10 @@ export class MapComponent {
                 this.openedUndergroundPopup.component.markerToSearch.lat = marker.properties.markerToSearch.lat;
                 this.openedUndergroundPopup.component.markerToSearch.lng = marker.properties.markerToSearch.lng;
                 this.openedUndergroundPopup.component.markerToSearch.type = marker.properties.markerToSearch.type
-                    ? marker.properties.markerToSearch.type
-                    : marker.properties.markerToSearch.layer.properties.typeUniqueName;
+                    || marker.properties.markerToSearch.layer?.properties?.typeUniqueName
+                    || '';
+                this.openedUndergroundPopup.component.markerToSearch.sid = marker.properties.markerToSearch.sid;
+                this.openedUndergroundPopup.component.markerToSearch.name = marker.properties.markerToSearch.name;
                 marker.properties.markerToSearch = undefined;
                 this.openedUndergroundPopup.component.goToMarker();
                 return;

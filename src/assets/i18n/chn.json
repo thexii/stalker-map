@@ -49,6 +49,7 @@
     "markLink": "Mark link",
     "shareLinkCopied": "链接已复制到剪贴板。",
     "sidCopied": "SID 已复制到剪贴板。",
+    "nameCopied": "Name 已复制到剪贴板。",
     "search": "Search",
     "default_description": "No data.",
     "anomaliesCount": "Number of anomalies: {{count}}",

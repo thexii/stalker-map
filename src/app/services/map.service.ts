@@ -282,8 +282,10 @@ export class MapService {
             componentRef.instance.markerToSearch.lat = marker.properties.markerToSearch.lat;
             componentRef.instance.markerToSearch.lng = marker.properties.markerToSearch.lng;
             componentRef.instance.markerToSearch.type = marker.properties.markerToSearch.type
-                ? marker.properties.markerToSearch.type
-                : marker.properties.markerToSearch.layer.properties.typeUniqueName;
+                || marker.properties.markerToSearch.layer?.properties?.typeUniqueName
+                || '';
+            componentRef.instance.markerToSearch.sid = marker.properties.markerToSearch.sid;
+            componentRef.instance.markerToSearch.name = marker.properties.markerToSearch.name;
             marker.properties.markerToSearch = undefined;
         }
 
@@ -353,6 +355,25 @@ export class MapService {
         return typeof sid === 'string' && sid ? sid : undefined;
     }
 
+    private readSpawnName(instance: any): string | undefined {
+        const candidates = [
+            instance?.stalker?.spawnName,
+            instance?.stuff?.spawnName,
+            instance?.trader?.spawnName,
+            instance?.mechanic?.spawnName,
+            instance?.anomalZone?.spawnName,
+            instance?.cluster?.spawnName,
+        ];
+
+        for (const value of candidates) {
+            if (typeof value === 'string' && value) {
+                return value;
+            }
+        }
+
+        return undefined;
+    }
+
     private preparePopup(innerContentRef: ComponentRef<any>): { popupComponentRef: ComponentRef<PopupComponent>, calculatedWidth: number } {
         const popupComponentRef = createComponent(PopupComponent, {
             environmentInjector: this.environmentInjector,
@@ -366,6 +387,11 @@ export class MapService {
         const sid = this.readEntitySid(innerContentRef.instance);
         if (sid) {
             popupComponentRef.setInput('sid', sid);
+        }
+
+        const spawnName = this.readSpawnName(innerContentRef.instance);
+        if (spawnName) {
+            popupComponentRef.setInput('spawnName', spawnName);
         }
         
         // 2. Тепер передаємо дані через setInput (це надійніше в Angular 21)
@@ -454,6 +480,7 @@ export class MapService {
             bottomSheetContainer.contentContainer.clear();
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
+            bottomSheetContainer.spawnName = this.readSpawnName(contentRef?.instance) ?? '';
             bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;
@@ -475,6 +502,7 @@ export class MapService {
             bottomSheetContainer.contentContainer.clear();
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
+            bottomSheetContainer.spawnName = this.readSpawnName(contentRef?.instance) ?? '';
             bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;

@@ -18,6 +18,7 @@ export class BottomSheetWrapperComponent {
     private toast = inject(ToastService);
     public isVisible: boolean = false;
     public sid = '';
+    public spawnName = '';
     public shareUrl = '';
 
     private parentStyles: CSSStyleDeclaration;
@@ -130,9 +131,23 @@ export class BottomSheetWrapperComponent {
         }
     }
 
+    public async copyName(): Promise<void> {
+        if (!this.spawnName) {
+            return;
+        }
+
+        try {
+            await navigator.clipboard.writeText(this.spawnName);
+            this.toast.show(this.translate.instant('nameCopied'));
+        } catch {
+            // Clipboard may be unavailable (non-secure context, permissions).
+        }
+    }
+
     public closeSheet(): void {
         this.isVisible = false;
         this.sid = '';
+        this.spawnName = '';
         this.shareUrl = '';
         this.close.emit();
         this.contentContainer.clear();

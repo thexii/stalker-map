@@ -68,7 +68,7 @@ export class AnomalyZoneComponent {
             this.anomalZone.z,
             this.anomalZone.x,
             this.stuffType || 'anomaly-zone',
-            { isUnderground: this.isUnderground, locationId: this.anomalZone.locationId }
+            { isUnderground: this.isUnderground, locationId: this.anomalZone.locationId, name: this.anomalZone.spawnName }
         );
         this.hiddenMarker = HiddenMarker.anomalZone(
             this.anomalZone,

@@ -17,6 +17,7 @@ export class PopupComponent {
     @Input() public marker: HiddenMarker;
     @Input() public shareUrl: string;
     @Input() public sid: string;
+    @Input() public spawnName = '';
 
     public popup: any;
 
@@ -61,6 +62,19 @@ export class PopupComponent {
         try {
             await navigator.clipboard.writeText(this.sid);
             this.toast.show(this.translate.instant('sidCopied'));
+        } catch {
+            // Clipboard may be unavailable (non-secure context, permissions).
+        }
+    }
+
+    public async copyName(): Promise<void> {
+        if (!this.spawnName) {
+            return;
+        }
+
+        try {
+            await navigator.clipboard.writeText(this.spawnName);
+            this.toast.show(this.translate.instant('nameCopied'));
         } catch {
             // Clipboard may be unavailable (non-secure context, permissions).
         }

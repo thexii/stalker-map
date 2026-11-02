@@ -871,7 +871,7 @@ export class MapHocComponent {
                     game: this.game,
                     language: this.translate.currentLang(),
                     markType: link.type,
-                    coordinates: link.sid || `${latlng.lat} ${latlng.lng}`,
+                    coordinates: link.sid || link.name || `${latlng.lat} ${latlng.lng}`,
                 });
             }
         });

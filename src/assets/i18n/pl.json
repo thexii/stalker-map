@@ -49,6 +49,7 @@
     "markLink": "Skopiuj link",
     "shareLinkCopied": "Link skopiowany do schowka.",
     "sidCopied": "SID skopiowany do schowka.",
+    "nameCopied": "Name skopiowany do schowka.",
     "search": "Wyszukaj",
     "default_description": "Brak szczegółowych informacji.",
     "anomaliesCount": "Ilość anomalii: {{count}}",

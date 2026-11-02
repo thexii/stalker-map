@@ -13,11 +13,14 @@
 
     <div class="popup-buttons">
         @if (sid) {
-            <div class="button" (click)="copySid()"><div class="sid">SID</div></div>
+            <div class="button" [title]="sid" (click)="copySid()"><div class="sid">SID</div></div>
+        }
+        @if (spawnName) {
+            <div class="button" [title]="spawnName" (click)="copyName()"><div class="sid">name</div></div>
         }
         <div class="button"><div class="hide"></div></div>
         @if (shareUrl) {
-            <div class="button" (click)="share()"><div class="share"></div></div>
+            <div class="button" [title]="shareUrl" (click)="share()"><div class="share"></div></div>
         }
         <div class="button" (click)="closeSheet()"><div class="close"></div></div>
     </div>

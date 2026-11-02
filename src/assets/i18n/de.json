@@ -56,6 +56,7 @@
     "markLink": "Link markieren",
     "shareLinkCopied": "Link in die Zwischenablage kopiert.",
     "sidCopied": "SID in die Zwischenablage kopiert.",
+    "nameCopied": "Name in die Zwischenablage kopiert.",
     "search": "Suche",
     "default_description": "Keine Daten.",
     "anomaliesCount": "Anzahl der Anomalien: {{count}}",

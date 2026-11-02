@@ -49,6 +49,7 @@
     "markLink": "Mark link",
     "shareLinkCopied": "リンクをクリップボードにコピーしました。",
     "sidCopied": "SIDをクリップボードにコピーしました。",
+    "nameCopied": "Nameをクリップボードにコピーしました。",
     "search": "Search",
     "default_description": "No data.",
     "anomaliesCount": "Number of anomalies: {{count}}",

@@ -87,7 +87,8 @@ export class TraderComponent implements OnInit {
       this.game.uniqueName,
       this.trader.z,
       this.trader.x,
-      'traders'
+      'traders',
+      { name: this.trader.spawnName }
     );
 
     this.traderBuySections = this.sectionBuilder.buildBuySections(this.trader, this.allItems);

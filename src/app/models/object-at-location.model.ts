@@ -3,4 +3,5 @@ export class ObjectAtLocation {
     public y: number;
     public z: number;
     public locationId: number;
+    public spawnName: string;
 }

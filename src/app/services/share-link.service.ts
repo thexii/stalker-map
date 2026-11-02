@@ -5,16 +5,21 @@ import { findLayerMarker, getLayerMarkers, hasLevelChangerProperties } from '../
 
 /** Deep-link query contract used across trilogy and HoC maps. */
 export interface MapDeepLink {
-    /** Game world Z (Leaflet lat). Omitted when the link is addressed by sid. */
+    /** Game world Z (Leaflet lat). Omitted when the link is addressed by sid or a unique spawn name. */
     lat?: number;
-    /** Game world X (Leaflet lng). Omitted when the link is addressed by sid. */
+    /** Game world X (Leaflet lng). Omitted when the link is addressed by sid or a unique spawn name. */
     lng?: number;
-    /** Layer unique name, e.g. `stash`, `anomaly-zone-no-art`, `rich-stuff`. */
+    /**
+     * Layer unique name, e.g. `stash`, `anomaly-zone-no-art`, `rich-stuff`.
+     * Omitted from the URL when the marker is addressed by sid or a unique spawn name.
+     */
     type: string;
     /** Underground location id when the marker is below ground. */
     underground?: number;
-    /** Stable entity id. Preferred over coordinates when the object has one. */
+    /** HoC entity sid. Preferred over coordinates when the object has one. */
     sid?: string;
+    /** Trilogy spawn section name. Used instead of coordinates only when it is unique on the map. */
+    name?: string;
 }
 
 export interface MapDeepLinkLayers {
@@ -28,7 +33,27 @@ export class ShareLinkService {
     public static readonly undergroundTolerance = 1;
     public static readonly hiddenLayerName = 'hidden-markers';
 
+    /** How many map entities use each spawn name. Empty until a map indexes its data. */
+    private spawnNameCounts = new Map<string, number>();
+
     constructor(private readonly locale: LocaleService) {}
+
+    /** Rebuild the uniqueness index from every entity list on the loaded map. */
+    public indexSpawnNames(groups: Array<Iterable<{ spawnName?: string | null }> | null | undefined>): void {
+        this.spawnNameCounts.clear();
+        for (const group of groups) {
+            if (!group) {
+                continue;
+            }
+            for (const entity of group) {
+                const name = this.toSpawnName(entity?.spawnName);
+                if (!name) {
+                    continue;
+                }
+                this.spawnNameCounts.set(name, (this.spawnNameCounts.get(name) ?? 0) + 1);
+            }
+        }
+    }
 
     /**
      * Share / deep-link URL without language prefix, e.g.
@@ -49,7 +74,7 @@ export class ShareLinkService {
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null; name?: string | null } = {}
     ): string {
         return this.build(game, this.markerDeepLink(z, x, type, options));
     }
@@ -63,7 +88,7 @@ export class ShareLinkService {
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null; name?: string | null } = {}
     ): string {
         const link = this.markerDeepLink(z, x, type, options);
         return this.locale.absoluteLocalizedMapUrl(game, this.queryFromLink(link));
@@ -73,18 +98,19 @@ export class ShareLinkService {
         z: number,
         x: number,
         type: string,
-        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null } = {}
+        options: { isUnderground?: boolean; locationId?: number | null; sid?: string | null; name?: string | null } = {}
     ): MapDeepLink {
         const sid = typeof options.sid === 'string' && options.sid ? options.sid : undefined;
+        const name = this.addressableSpawnName(options.name);
         const underground =
             options.isUnderground && options.locationId != null && options.locationId > 0
                 ? options.locationId
                 : undefined;
 
-        // A sid is enough to find a surface marker. Underground still needs coordinates,
-        // because the marker is opened after the level changer shifts the map.
-        if (sid && !underground) {
-            return { sid, type };
+        // A sid or a unique spawn name is enough to find a surface marker. Underground still
+        // needs coordinates, because the marker is opened after the level changer shifts the map.
+        if ((sid || name) && !underground) {
+            return { sid, name, type: '' };
         }
 
         return {
@@ -92,6 +118,7 @@ export class ShareLinkService {
             lng: x,
             type,
             sid,
+            name,
             underground,
         };
     }
@@ -99,6 +126,7 @@ export class ShareLinkService {
     public parse(params: Params | Record<string, unknown>): MapDeepLink | null {
         const rawSid = params['sid'];
         const sid = rawSid == null || rawSid === '' ? undefined : String(rawSid);
+        const name = this.toSpawnName(params['name']);
         const lat = this.toNumber(params['lat']);
         const lng = this.toNumber(params['lng']);
         const rawType = params['type'];
@@ -106,8 +134,8 @@ export class ShareLinkService {
         const underground = this.toNumber(params['underground']);
         const undergroundId = underground != null && underground > 0 ? underground : undefined;
 
-        if (sid && !undergroundId) {
-            return { sid, type };
+        if ((sid || name) && !undergroundId) {
+            return { sid, name, type };
         }
 
         if (lat == null || lng == null) {
@@ -119,6 +147,7 @@ export class ShareLinkService {
             lng,
             type,
             sid,
+            name,
             underground: undergroundId,
         };
     }
@@ -135,8 +164,12 @@ export class ShareLinkService {
             layerNames.push(ShareLinkService.hiddenLayerName);
         }
 
+        if (link.name) {
+            return this.findMarker(layers, (candidate) => this.markerSpawnName(candidate) === link.name, link.type, includeHidden);
+        }
+
         if (link.sid) {
-            return this.findMarkerBySid(layers, link.sid, link.type, includeHidden);
+            return this.findMarker(layers, (candidate) => this.markerSid(candidate) === link.sid, link.type, includeHidden);
         }
 
         for (const name of layerNames) {
@@ -191,6 +224,20 @@ export class ShareLinkService {
         link: MapDeepLink,
         shift: { zShift: number; xShift: number }
     ): any | null {
+        if (link.name || link.sid) {
+            const matched = this.findMarker(
+                layers,
+                (candidate) =>
+                    (!!link.name && this.markerSpawnName(candidate) === link.name) ||
+                    (!link.name && !!link.sid && this.markerSid(candidate) === link.sid),
+                link.type,
+                true
+            );
+            if (matched) {
+                return matched;
+            }
+        }
+
         if (!link.type) {
             return null;
         }
@@ -198,14 +245,6 @@ export class ShareLinkService {
         const layer = layers.find((item) => item.name === link.type);
         if (!layer) {
             return null;
-        }
-
-        if (link.sid) {
-            for (const marker of getLayerMarkers(layer)) {
-                if (this.markerSid(marker) === link.sid) {
-                    return marker;
-                }
-            }
         }
 
         if (link.lat == null || link.lng == null) {
@@ -233,6 +272,10 @@ export class ShareLinkService {
     }
 
     public markerMatchesLink(marker: any, link: MapDeepLink): boolean {
+        if (link.name) {
+            return this.markerSpawnName(marker) === link.name;
+        }
+
         if (link.sid) {
             return this.markerSid(marker) === link.sid;
         }
@@ -253,25 +296,27 @@ export class ShareLinkService {
     }
 
     private queryFromLink(link: MapDeepLink): Record<string, string | number | undefined> {
-        if (link.sid && !link.underground) {
+        const addressed = !!(link.sid || link.name);
+        if (addressed && !link.underground) {
             return {
                 sid: link.sid,
-                type: link.type || undefined,
+                name: link.name,
             };
         }
 
         return {
             lat: link.lat,
             lng: link.lng,
-            type: link.type || undefined,
+            type: addressed ? undefined : link.type || undefined,
             sid: link.sid,
+            name: link.name,
             underground: link.underground,
         };
     }
 
-    private findMarkerBySid(
+    private findMarker(
         layers: MapDeepLinkLayers[],
-        sid: string,
+        predicate: (marker: any) => boolean,
         type: string,
         includeHidden: boolean
     ): any | null {
@@ -296,19 +341,51 @@ export class ShareLinkService {
         }
 
         for (const layer of ordered) {
-            const marker = findLayerMarker(layer, (candidate) => this.markerSid(candidate) === sid);
+            const marker = findLayerMarker(layer, predicate);
             if (marker) {
                 return marker;
             }
 
             for (const candidate of Object.values(layer._layers ?? {}) as any[]) {
-                if (this.markerSid(candidate) === sid) {
+                if (predicate(candidate)) {
                     return candidate;
                 }
             }
         }
 
         return null;
+    }
+
+    private markerSpawnName(marker: any): string | undefined {
+        const candidates = [
+            marker?.properties?.spawnName,
+            marker?.data?.spawnName,
+            marker?.properties?.stuff?.spawnName,
+            marker?.properties?.stalker?.spawnName,
+            marker?.properties?.traderConfig?.spawnName,
+            marker?.properties?.mechanic?.spawnName,
+            marker?.properties?.zoneModel?.spawnName,
+            marker?.properties?.lootBox?.spawnName,
+        ];
+
+        for (const value of candidates) {
+            const name = this.toSpawnName(value);
+            if (name) {
+                return name;
+            }
+        }
+
+        return undefined;
+    }
+
+    /** A repeated spawn name cannot address a link on its own. */
+    private addressableSpawnName(value: unknown): string | undefined {
+        const name = this.toSpawnName(value);
+        return name && this.spawnNameCounts.get(name) === 1 ? name : undefined;
+    }
+
+    private toSpawnName(value: unknown): string | undefined {
+        return typeof value === 'string' && value ? value : undefined;
     }
 
     private markerSid(marker: any): string | undefined {
@@ -343,4 +420,5 @@ export class ShareLinkService {
         const parsed = Number(value);
         return Number.isFinite(parsed) ? parsed : null;
     }
+
 }

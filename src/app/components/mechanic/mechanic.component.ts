@@ -133,7 +133,8 @@ export class MechanicComponent {
             this.game.uniqueName,
             this.mechanic.z,
             this.mechanic.x,
-            'mechanics'
+            'mechanics',
+            { name: this.mechanic.spawnName }
         );
 
         if (this.mechanic.itemsForUpgrader?.length > 0) {

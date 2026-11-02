@@ -49,6 +49,7 @@
     "markLink": "Mark link",
     "shareLinkCopied": "تم نسخ الرابط إلى الحافظة.",
     "sidCopied": "تم نسخ SID إلى الحافظة.",
+    "nameCopied": "تم نسخ Name إلى الحافظة.",
     "search": "Search",
     "default_description": "No data.",
     "anomaliesCount": "Number of anomalies: {{count}}",
