@@ -374,6 +374,25 @@ export class MapService {
         return undefined;
     }
 
+    private readFakeSpawnName(instance: any): string | undefined {
+        const candidates = [
+            instance?.stalker?.fakeSpawnName,
+            instance?.stuff?.fakeSpawnName,
+            instance?.trader?.fakeSpawnName,
+            instance?.mechanic?.fakeSpawnName,
+            instance?.anomalZone?.fakeSpawnName,
+            instance?.cluster?.fakeSpawnName,
+        ];
+
+        for (const value of candidates) {
+            if (typeof value === 'string' && value) {
+                return value;
+            }
+        }
+
+        return undefined;
+    }
+
     private preparePopup(innerContentRef: ComponentRef<any>): { popupComponentRef: ComponentRef<PopupComponent>, calculatedWidth: number } {
         const popupComponentRef = createComponent(PopupComponent, {
             environmentInjector: this.environmentInjector,
@@ -481,6 +500,7 @@ export class MapService {
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
             bottomSheetContainer.spawnName = this.readSpawnName(contentRef?.instance) ?? '';
+            bottomSheetContainer.fakeSpawnName = this.readFakeSpawnName(contentRef?.instance) ?? '';
             bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;
@@ -493,7 +513,6 @@ export class MapService {
         const mapWrapperWidth = this.getMapWrapperWidth();
 
         if (canUseSheet && calculatedWidth > mapWrapperWidth) {
-            // Якщо popup виходить за ширину контейнера карти - замінюємо на sheet.
             this.appRef.detachView(popupComponentRef.hostView);
             popupComponentRef.destroy();
 
@@ -503,6 +522,7 @@ export class MapService {
             const contentRef = contentMaker(bottomSheetContainer.contentContainer, false) as ComponentRef<any>;
             bottomSheetContainer.sid = this.readEntitySid(contentRef?.instance) ?? '';
             bottomSheetContainer.spawnName = this.readSpawnName(contentRef?.instance) ?? '';
+            bottomSheetContainer.fakeSpawnName = this.readFakeSpawnName(contentRef?.instance) ?? '';
             bottomSheetContainer.shareUrl = contentRef?.instance?.shareUrl ?? '';
             bottomSheetContainer.show();
             return;

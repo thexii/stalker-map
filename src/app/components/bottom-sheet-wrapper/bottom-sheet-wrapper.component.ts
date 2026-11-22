@@ -19,6 +19,7 @@ export class BottomSheetWrapperComponent {
     public isVisible: boolean = false;
     public sid = '';
     public spawnName = '';
+    public fakeSpawnName = '';
     public shareUrl = '';
 
     private parentStyles: CSSStyleDeclaration;
@@ -148,6 +149,7 @@ export class BottomSheetWrapperComponent {
         this.isVisible = false;
         this.sid = '';
         this.spawnName = '';
+        this.fakeSpawnName = '';
         this.shareUrl = '';
         this.close.emit();
         this.contentContainer.clear();

@@ -4480,6 +4480,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 544.41785,
       "y": -8.157509,
@@ -4502,6 +4503,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 444.6956,
       "y": -1.8175246,
@@ -4534,6 +4536,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 448.53708,
       "y": 2.5135498,
@@ -4566,6 +4569,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 403.98923,
       "y": 0.2634549,
@@ -4588,6 +4592,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 444.7474,
       "y": 8.856633,
@@ -4621,6 +4626,7 @@
         "stalker",
         "dolg"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 461.99606,
       "y": 8.606337,
@@ -4658,6 +4664,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 483.01157,
       "y": 4.79549,
@@ -4700,6 +4707,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 494.61108,
       "y": 5.7472167,
@@ -4727,6 +4735,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 501.9055,
       "y": 0.039913654,
@@ -4749,6 +4758,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 520.4813,
       "y": -1.4513674,
@@ -4771,6 +4781,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 544.7438,
       "y": -9.588938,
@@ -4803,6 +4814,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 496.80966,
       "y": -2.8645093,
@@ -4865,6 +4877,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 441.68127,
       "y": -1.954479,
@@ -4892,6 +4905,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 429.45465,
       "y": 0.40516114,
@@ -4919,6 +4933,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 466.77307,
       "y": 6.7222843,
@@ -4941,6 +4956,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 453.32578,
       "y": 9.482691,
@@ -4978,6 +4994,7 @@
       "communities": [
         "military"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 453.03662,
       "y": 0.539999,
@@ -5000,6 +5017,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 473.82483,
       "y": 0.016326722,
@@ -5033,6 +5051,7 @@
         "stalker",
         "dolg"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0022",
       "spawnName": "level_prefix_inventory_box_0022",
       "x": 497.58856,
       "y": 7.6,
@@ -5055,6 +5074,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0023",
       "spawnName": "level_prefix_inventory_box_0023",
       "x": 479.3615,
       "y": 0.91349936,
@@ -5087,6 +5107,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0024",
       "spawnName": "level_prefix_inventory_box_0024",
       "x": 508.08423,
       "y": -2.7074523,
@@ -5114,6 +5135,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0025",
       "spawnName": "level_prefix_inventory_box_0025",
       "x": 443.81097,
       "y": -3.797424,
@@ -5141,6 +5163,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0026",
       "spawnName": "level_prefix_inventory_box_0026",
       "x": 410.95612,
       "y": -3.7967567,
@@ -5168,6 +5191,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "garbage_inventory_box_0027",
       "spawnName": "level_prefix_inventory_box_0027",
       "x": 494.83682,
       "y": -2.7130344,
@@ -5747,6 +5771,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 322.88638,
       "y": -0.29997346,
@@ -5774,6 +5799,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 281.36423,
       "y": 7.511001,
@@ -5796,6 +5822,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 238.16449,
       "y": 7.3085184,
@@ -5829,6 +5856,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 257.5678,
       "y": 1.4303229,
@@ -5856,6 +5884,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 267.4187,
       "y": 0.22131133,
@@ -5883,6 +5912,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 255.53171,
       "y": 4.825009,
@@ -5916,6 +5946,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 246.9978,
       "y": -0.04998088,
@@ -5943,6 +5974,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 243.43239,
       "y": 5.84931,
@@ -5971,6 +6003,7 @@
         "dolg",
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 240.70593,
       "y": 2.50001,
@@ -6013,6 +6046,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 228.02116,
       "y": 4.7683716E-07,
@@ -6040,6 +6074,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 249.07565,
       "y": -2.5203102,
@@ -6062,6 +6097,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 243.12814,
       "y": 8.05293,
@@ -6084,6 +6120,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 236.42812,
       "y": 5,
@@ -6111,6 +6148,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 244.82245,
       "y": -0.04563284,
@@ -6138,6 +6176,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 207.4834,
       "y": 5.5852995,
@@ -6165,6 +6204,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0015",
       "spawnName": "level_prefix_inventory_box_0015",
       "x": 188.2505,
       "y": 1.7938406,
@@ -6192,6 +6232,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 207.46973,
       "y": 0.50499296,
@@ -6219,6 +6260,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 236.10696,
       "y": 7.419851,
@@ -6246,6 +6288,7 @@
       "communities": [
         "military"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 268.44165,
       "y": 0.4542153,
@@ -6273,6 +6316,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 185.3557,
       "y": 1.063716,
@@ -6301,6 +6345,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 196.83148,
       "y": 2.4749146,
@@ -6323,6 +6368,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 186.81969,
       "y": -0.00019067526,
@@ -6350,6 +6396,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0022",
       "spawnName": "level_prefix_inventory_box_0022",
       "x": 205.93579,
       "y": 1.3723242,
@@ -6377,6 +6424,7 @@
       "communities": [
         "military"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0023",
       "spawnName": "level_prefix_inventory_box_0023",
       "x": 228.14682,
       "y": -0.4951942,
@@ -6399,6 +6447,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0024",
       "spawnName": "level_prefix_inventory_box_0024",
       "x": 195.60947,
       "y": 1.1030215,
@@ -6421,6 +6470,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0025",
       "spawnName": "level_prefix_inventory_box_0025",
       "x": 216.20497,
       "y": 4.188077,
@@ -6443,6 +6493,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0026",
       "spawnName": "level_prefix_inventory_box_0026",
       "x": 201.4823,
       "y": -0.00016307831,
@@ -6470,6 +6521,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agroprom_inventory_box_0027",
       "spawnName": "level_prefix_inventory_box_0027",
       "x": 196.70325,
       "y": 6.4828296,
@@ -6611,6 +6663,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agr_underground_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": -115.23913,
       "y": -14.598963,
@@ -6643,6 +6696,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agr_underground_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": -40.63336,
       "y": -3.8568487,
@@ -6675,6 +6729,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "agr_underground_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": -40.650246,
       "y": -5.623809,
@@ -6697,6 +6752,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agr_underground_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": -112.31246,
       "y": -16.638184,
@@ -6724,6 +6780,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "agr_underground_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": -73.984245,
       "y": 1.2624223,
@@ -6957,6 +7014,7 @@
         "stalker",
         "dolg"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 704.2436,
       "y": 6.7961583,
@@ -6989,6 +7047,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 775.6232,
       "y": -3.9576442,
@@ -7011,6 +7070,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 786.8456,
       "y": -0.14400226,
@@ -7048,6 +7108,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 814.10016,
       "y": -4.3293347,
@@ -7076,6 +7137,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 837.84607,
       "y": 3.5948615,
@@ -7113,6 +7175,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 737.621,
       "y": 0.9781678,
@@ -7146,6 +7209,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 720.8407,
       "y": 0.96748817,
@@ -7184,6 +7248,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 714.5874,
       "y": -1.385626,
@@ -7206,6 +7271,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 767.5072,
       "y": -0.87108576,
@@ -7238,6 +7304,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 780.7124,
       "y": 5.61407,
@@ -7270,6 +7337,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 774.01337,
       "y": -0.36937565,
@@ -7302,6 +7370,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 789.09485,
       "y": 2.1153283,
@@ -7329,6 +7398,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 834.0951,
       "y": -0.72567177,
@@ -7366,6 +7436,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 871.9579,
       "y": 3.8584468,
@@ -7413,6 +7484,7 @@
       "communities": [
         "military"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 846.80615,
       "y": 1.6466949,
@@ -7435,6 +7507,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 825.75244,
       "y": -3.1129699,
@@ -7467,6 +7540,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0015",
       "spawnName": "level_prefix_inventory_box_0015",
       "x": 843.1721,
       "y": 0.15276384,
@@ -7494,6 +7568,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 866.7937,
       "y": 5.8316,
@@ -7526,6 +7601,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 855.9013,
       "y": 7.841399,
@@ -7553,6 +7629,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 857.30347,
       "y": 0.23350334,
@@ -7580,6 +7657,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 841.82544,
       "y": -4.5665,
@@ -7622,6 +7700,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 802.92975,
       "y": 1.5300825,
@@ -7654,6 +7733,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 830.61975,
       "y": 0.174963,
@@ -7686,6 +7766,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0022",
       "spawnName": "level_prefix_inventory_box_0022",
       "x": 842.9569,
       "y": 8.003735,
@@ -7723,6 +7804,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0023",
       "spawnName": "level_prefix_inventory_box_0023",
       "x": 829.97345,
       "y": 4.22302,
@@ -7750,6 +7832,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0024",
       "spawnName": "level_prefix_inventory_box_0024",
       "x": 784.92975,
       "y": -1.9960215,
@@ -7782,6 +7865,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0025",
       "spawnName": "level_prefix_inventory_box_0025",
       "x": 778.58716,
       "y": -3.0489664,
@@ -7815,6 +7899,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0026",
       "spawnName": "level_prefix_inventory_box_0026",
       "x": 796.19556,
       "y": 5.1244297,
@@ -7842,6 +7927,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0027",
       "spawnName": "level_prefix_inventory_box_0027",
       "x": 763.593,
       "y": -3.2485242,
@@ -7874,6 +7960,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0028",
       "spawnName": "level_prefix_inventory_box_0028",
       "x": 777.35376,
       "y": 0.07814479,
@@ -7901,6 +7988,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0029",
       "spawnName": "level_prefix_inventory_box_0029",
       "x": 798.6516,
       "y": -0.5772412,
@@ -7928,6 +8016,7 @@
       "communities": [
         "bandit"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0030",
       "spawnName": "level_prefix_inventory_box_0030",
       "x": 802.3843,
       "y": -2.91854,
@@ -7965,6 +8054,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "darkvalley_inventory_box_0031",
       "spawnName": "level_prefix_inventory_box_0031",
       "x": 790.8799,
       "y": -2.0730672,
@@ -7995,6 +8085,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "darkvalley_inventory_box_0034",
       "spawnName": "level_prefix_inventory_box_0034",
       "x": 799.8363,
       "y": 2.060771,
@@ -8020,6 +8111,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "darkvalley_inventory_box_0035",
       "spawnName": "level_prefix_inventory_box_0035",
       "x": 799.5641,
       "y": 1.0227599,
@@ -8045,6 +8137,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "darkvalley_inventory_box_0036",
       "spawnName": "level_prefix_inventory_box_0036",
       "x": 799.2976,
       "y": 0.9719997,
@@ -8353,6 +8446,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "LabX18_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": -50.322456,
       "y": -12.860178,
@@ -8390,6 +8484,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "LabX18_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 42.41241,
       "y": -5.1999254,
@@ -8425,6 +8520,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "LabX18_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 28.27998,
       "y": -12.495129,
@@ -8452,6 +8548,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "LabX18_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 6.794335,
       "y": -12.428187,
@@ -8695,6 +8792,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 460.96295,
       "y": 4.85119,
@@ -8737,6 +8835,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 504.54968,
       "y": 3.2509167,
@@ -8770,6 +8869,7 @@
         "stalker",
         "dolg"
       ],
+      "fakeSpawnName": "bar_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 468.02722,
       "y": 1.3649302,
@@ -8812,6 +8912,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 478.53293,
       "y": 0.11877847,
@@ -8859,6 +8960,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 469.93225,
       "y": 0.05084431,
@@ -8881,6 +8983,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 475.82056,
       "y": -0.010018349,
@@ -8923,6 +9026,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 474.1826,
       "y": -0.1260229,
@@ -8965,6 +9069,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 455.391,
       "y": 3.7166202,
@@ -8992,6 +9097,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 461.26202,
       "y": 0.09865451,
@@ -9019,6 +9125,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 450.4254,
       "y": 14.686599,
@@ -9041,6 +9148,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 452.22525,
       "y": 0.09997344,
@@ -9078,6 +9186,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 457.93832,
       "y": -2.4199486E-05,
@@ -9110,6 +9219,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 453.1447,
       "y": -2.360344E-05,
@@ -9142,6 +9252,7 @@
       "communities": [
         "dolg"
       ],
+      "fakeSpawnName": "bar_inventory_box_0015",
       "spawnName": "level_prefix_inventory_box_0015",
       "x": 453.48465,
       "y": -2.4080276E-05,
@@ -9164,6 +9275,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 439.17175,
       "y": 0.05832529,
@@ -9188,6 +9300,7 @@
         "bandit",
         "killer"
       ],
+      "fakeSpawnName": "bar_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 416.24908,
       "y": -2.3841858E-05,
@@ -9212,6 +9325,7 @@
         "ecolog",
         "dolg"
       ],
+      "fakeSpawnName": "bar_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 429.118,
       "y": -2.336502E-05,
@@ -9234,6 +9348,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 448.83673,
       "y": 0.04289049,
@@ -9261,6 +9376,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "bar_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 453.22064,
       "y": 4.65166,
@@ -9284,6 +9400,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "bar_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 468.901,
       "y": 0.46187663,
@@ -9358,6 +9475,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5",
       "communities": [],
+      "fakeSpawnName": "rostok_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 417.74466,
       "y": -2.9534101E-05,
@@ -9387,6 +9505,7 @@
         "freedom",
         "bandit"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 410.04535,
       "y": -0.0043396265,
@@ -9412,6 +9531,7 @@
         "killer",
         "bandit"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 382.39734,
       "y": 0.15800075,
@@ -9444,6 +9564,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 381.45456,
       "y": 3.2098446,
@@ -9476,6 +9597,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 376.41696,
       "y": -0.32804674,
@@ -9513,6 +9635,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 367.19824,
       "y": -2.5711059E-05,
@@ -9545,6 +9668,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 357.92004,
       "y": -2.5711059E-05,
@@ -9583,6 +9707,7 @@
         "stalker",
         "zombied"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 355.2743,
       "y": 0.5999999,
@@ -9607,6 +9732,7 @@
         "killer",
         "zombied"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 352.56958,
       "y": 0,
@@ -9629,6 +9755,7 @@
       "communities": [
         "zombied"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 344.58295,
       "y": 1.89984,
@@ -9649,6 +9776,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5",
       "communities": [],
+      "fakeSpawnName": "rostok_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 344.4366,
       "y": 1.8447214,
@@ -9673,6 +9801,7 @@
         "ecolog",
         "freedom"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 332.8642,
       "y": 0.25282452,
@@ -9697,6 +9826,7 @@
         "killer",
         "bandit"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 324.08728,
       "y": 0,
@@ -9734,6 +9864,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 338.86255,
       "y": -0.10000002,
@@ -9766,6 +9897,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 344.82547,
       "y": 4.5581093,
@@ -9790,6 +9922,7 @@
         "killer",
         "bandit"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0015",
       "spawnName": "level_prefix_inventory_box_0015",
       "x": 347.68887,
       "y": 0.032865167,
@@ -9819,6 +9952,7 @@
         "killer",
         "freedom"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 338.3751,
       "y": -4.5061483,
@@ -9846,6 +9980,7 @@
       "communities": [
         "ecolog"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 328.94766,
       "y": 0,
@@ -9878,6 +10013,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 338.4049,
       "y": 8.373659,
@@ -9900,6 +10036,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 325.43533,
       "y": -0.3999998,
@@ -9937,6 +10074,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 356.1985,
       "y": 0.28526393,
@@ -9965,6 +10103,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 362.53952,
       "y": 2.96034,
@@ -9988,6 +10127,7 @@
         "stalker",
         "bandit"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0022",
       "spawnName": "level_prefix_inventory_box_0022",
       "x": 341.83344,
       "y": -0.10000727,
@@ -10020,6 +10160,7 @@
       "communities": [
         "zombied"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0023",
       "spawnName": "level_prefix_inventory_box_0023",
       "x": 398.91003,
       "y": -0.3880917,
@@ -10044,6 +10185,7 @@
         "killer",
         "zombied"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0024",
       "spawnName": "level_prefix_inventory_box_0024",
       "x": 348.7418,
       "y": 6.1392097,
@@ -10071,6 +10213,7 @@
       "communities": [
         "killer"
       ],
+      "fakeSpawnName": "rostok_inventory_box_0025",
       "spawnName": "level_prefix_inventory_box_0025",
       "x": 331.695,
       "y": 4.799969,
@@ -10286,6 +10429,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 461.94006,
       "y": -17.684923,
@@ -10320,6 +10464,7 @@
         "freedom",
         "killer"
       ],
+      "fakeSpawnName": "military_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 487.31897,
       "y": -11.575913,
@@ -10344,6 +10489,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 492.82385,
       "y": -3.1584587,
@@ -10373,6 +10519,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 473.44965,
       "y": -6.3694863,
@@ -10402,6 +10549,7 @@
         "freedom",
         "killer"
       ],
+      "fakeSpawnName": "military_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 480.52255,
       "y": -17.067934,
@@ -10431,6 +10579,7 @@
         "freedom",
         "killer"
       ],
+      "fakeSpawnName": "military_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 473.09418,
       "y": -6.402273,
@@ -10470,6 +10619,7 @@
         "freedom",
         "killer"
       ],
+      "fakeSpawnName": "military_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 465.3112,
       "y": -21.667517,
@@ -10494,6 +10644,7 @@
         "freedom",
         "killer"
       ],
+      "fakeSpawnName": "military_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 458.37857,
       "y": -22.099613,
@@ -10522,6 +10673,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 446.32346,
       "y": -22.045952,
@@ -10545,6 +10697,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 472.65475,
       "y": -1.205971,
@@ -10574,6 +10727,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 484.38342,
       "y": 5.645489,
@@ -10598,6 +10752,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 509.07104,
       "y": -15.016382,
@@ -10618,6 +10773,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "fakeSpawnName": "military_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 535.8819,
       "y": -20.366495,
@@ -10652,6 +10808,7 @@
         "freedom",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 542.23663,
       "y": -2.9113038,
@@ -10680,6 +10837,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 575.32135,
       "y": -3.2235906,
@@ -10708,6 +10866,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0014",
       "spawnName": "level_prefix_inventory_box_0014",
       "x": 574.8073,
       "y": -3.9189227,
@@ -10733,6 +10892,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "fakeSpawnName": "military_inventory_box_0015",
       "spawnName": "level_prefix_inventory_box_0015",
       "x": 524.00916,
       "y": -17.948814,
@@ -10761,6 +10921,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0016",
       "spawnName": "level_prefix_inventory_box_0016",
       "x": 571.14825,
       "y": -11.111899,
@@ -10789,6 +10950,7 @@
         "stalker",
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0017",
       "spawnName": "level_prefix_inventory_box_0017",
       "x": 573.41705,
       "y": -11.51286,
@@ -10821,6 +10983,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0018",
       "spawnName": "level_prefix_inventory_box_0018",
       "x": 555.88794,
       "y": -2.6280003,
@@ -10843,6 +11006,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0019",
       "spawnName": "level_prefix_inventory_box_0019",
       "x": 518.52356,
       "y": 1.9695342,
@@ -10875,6 +11039,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0020",
       "spawnName": "level_prefix_inventory_box_0020",
       "x": 569.4783,
       "y": -12.566817,
@@ -10897,6 +11062,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0021",
       "spawnName": "level_prefix_inventory_box_0021",
       "x": 579.84216,
       "y": -9.336385,
@@ -10924,6 +11090,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0022",
       "spawnName": "level_prefix_inventory_box_0022",
       "x": 576.1579,
       "y": -3.006149,
@@ -10956,6 +11123,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0023",
       "spawnName": "level_prefix_inventory_box_0023",
       "x": 563.0458,
       "y": -6.812568,
@@ -10983,6 +11151,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0024",
       "spawnName": "level_prefix_inventory_box_0024",
       "x": 536.00684,
       "y": -3.3329756,
@@ -11005,6 +11174,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0025",
       "spawnName": "level_prefix_inventory_box_0025",
       "x": 507.54596,
       "y": -11.548084,
@@ -11032,6 +11202,7 @@
       "communities": [
         "freedom"
       ],
+      "fakeSpawnName": "military_inventory_box_0026",
       "spawnName": "level_prefix_inventory_box_0026",
       "x": 567.36664,
       "y": -7.106713,
@@ -11055,6 +11226,7 @@
         "stalker",
         "dolg"
       ],
+      "fakeSpawnName": "military_inventory_box_0027",
       "spawnName": "level_prefix_inventory_box_0027",
       "x": 526.7112,
       "y": -18.872488,
@@ -11080,6 +11252,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "military_inventory_box_0033",
       "spawnName": "level_prefix_inventory_box_0033",
       "x": 537.761,
       "y": -5.4890985,
@@ -11110,6 +11283,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "military_inventory_box_0034",
       "spawnName": "level_prefix_inventory_box_0034",
       "x": 538.21375,
       "y": -5.4890995,
@@ -11662,6 +11836,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 170.03407,
       "y": -9.066867,
@@ -11688,6 +11863,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 157.36044,
       "y": -12.364481,
@@ -11713,6 +11889,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 178.97662,
       "y": -3.3730378,
@@ -11742,6 +11919,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 178.8934,
       "y": 0.61290705,
@@ -11772,6 +11950,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 197.72003,
       "y": 1.5344738,
@@ -11802,6 +11981,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 205.92242,
       "y": 1.4287739,
@@ -11831,6 +12011,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0006",
       "spawnName": "level_prefix_inventory_box_0006",
       "x": 215.79552,
       "y": -5.776479,
@@ -11857,6 +12038,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0007",
       "spawnName": "level_prefix_inventory_box_0007",
       "x": 199.21971,
       "y": 0.0400424,
@@ -11888,6 +12070,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0008",
       "spawnName": "level_prefix_inventory_box_0008",
       "x": 209.88895,
       "y": -3.1323657,
@@ -11918,6 +12101,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "fakeSpawnName": "yantar_inventory_box_0009",
       "spawnName": "level_prefix_inventory_box_0009",
       "x": 191.82396,
       "y": 1.5838304,
@@ -11944,6 +12128,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0010",
       "spawnName": "level_prefix_inventory_box_0010",
       "x": 191.5714,
       "y": 9.916481,
@@ -11964,6 +12149,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "fakeSpawnName": "yantar_inventory_box_0011",
       "spawnName": "level_prefix_inventory_box_0011",
       "x": 188.04773,
       "y": 1.4680535,
@@ -11989,6 +12175,7 @@
         "dolg",
         "freedom"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0012",
       "spawnName": "level_prefix_inventory_box_0012",
       "x": 167.16971,
       "y": -13.130678,
@@ -12015,6 +12202,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "yantar_inventory_box_0013",
       "spawnName": "level_prefix_inventory_box_0013",
       "x": 189.09067,
       "y": -11.537548,
@@ -12121,6 +12309,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 4",
       "communities": [],
+      "fakeSpawnName": "radar_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 672.5973,
       "y": -50.869194,
@@ -12141,6 +12330,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 5",
       "communities": [],
+      "fakeSpawnName": "radar_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 732.2074,
       "y": -51.87644,
@@ -12167,6 +12357,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "radar_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 733.98663,
       "y": -50.22308,
@@ -12203,6 +12394,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "radar_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 703.8071,
       "y": -54.530987,
@@ -12228,6 +12420,7 @@
       ],
       "condlist": "{=npc_rank(veteran)} 5, {=npc_rank(master)} 3",
       "communities": [],
+      "fakeSpawnName": "radar_inventory_box_0004",
       "spawnName": "level_prefix_inventory_box_0004",
       "x": 752.9614,
       "y": -43.877644,
@@ -12259,6 +12452,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "radar_inventory_box_0005",
       "spawnName": "level_prefix_inventory_box_0005",
       "x": 584.93805,
       "y": -1.0238669,
@@ -12495,6 +12689,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "pripyat_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 606.6518,
       "y": -2.2207828,
@@ -12526,6 +12721,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "pripyat_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": 614.5527,
       "y": 2.5824041,
@@ -12557,6 +12753,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "pripyat_inventory_box_0001",
       "spawnName": "level_prefix_inventory_box_0001",
       "x": 662.9352,
       "y": 3.939577,
@@ -12584,6 +12781,7 @@
       "communities": [
         "stalker"
       ],
+      "fakeSpawnName": "pripyat_inventory_box_0002",
       "spawnName": "level_prefix_inventory_box_0002",
       "x": 623.4484,
       "y": -2.2926683,
@@ -12614,6 +12812,7 @@
       ],
       "condlist": "{=npc_rank(master)} 5",
       "communities": [],
+      "fakeSpawnName": "pripyat_inventory_box_0003",
       "spawnName": "level_prefix_inventory_box_0003",
       "x": 589.65247,
       "y": -2.5130274,
@@ -13123,6 +13322,7 @@
       ],
       "condlist": null,
       "communities": null,
+      "fakeSpawnName": "sarcofag_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 13.178866,
       "y": -4.519499,
@@ -13168,6 +13368,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "brainlab_inventory_box",
       "spawnName": "level_prefix_inventory_box",
       "x": 110.96995,
       "y": 24.5388,
@@ -13194,6 +13395,7 @@
         "freedom",
         "zombied"
       ],
+      "fakeSpawnName": "brainlab_inventory_box_0000",
       "spawnName": "level_prefix_inventory_box_0000",
       "x": -111.22672,
       "y": 20.80512,

@@ -33,24 +33,28 @@ export class ShareLinkService {
     public static readonly undergroundTolerance = 1;
     public static readonly hiddenLayerName = 'hidden-markers';
 
-    /** How many map entities use each spawn name. Empty until a map indexes its data. */
+    /** How many map entities use each spawn-name alias. Empty until a map indexes its data. */
     private spawnNameCounts = new Map<string, number>();
 
     constructor(private readonly locale: LocaleService) {}
 
     /** Rebuild the uniqueness index from every entity list on the loaded map. */
-    public indexSpawnNames(groups: Array<Iterable<{ spawnName?: string | null }> | null | undefined>): void {
+    public indexSpawnNames(groups: Array<Iterable<{ spawnName?: string | null; fakeSpawnName?: string | null }> | null | undefined>): void {
         this.spawnNameCounts.clear();
         for (const group of groups) {
             if (!group) {
                 continue;
             }
             for (const entity of group) {
-                const name = this.toSpawnName(entity?.spawnName);
-                if (!name) {
-                    continue;
+                const names = new Set([
+                    this.toSpawnName(entity?.spawnName),
+                    this.toSpawnName(entity?.fakeSpawnName),
+                ]);
+                for (const name of names) {
+                    if (name) {
+                        this.spawnNameCounts.set(name, (this.spawnNameCounts.get(name) ?? 0) + 1);
+                    }
                 }
-                this.spawnNameCounts.set(name, (this.spawnNameCounts.get(name) ?? 0) + 1);
             }
         }
     }
@@ -165,7 +169,8 @@ export class ShareLinkService {
         }
 
         if (link.name) {
-            return this.findMarker(layers, (candidate) => this.markerSpawnName(candidate) === link.name, link.type, includeHidden);
+            const name = link.name;
+            return this.findMarker(layers, (candidate) => this.markerHasSpawnName(candidate, name), link.type, includeHidden);
         }
 
         if (link.sid) {
@@ -228,7 +233,7 @@ export class ShareLinkService {
             const matched = this.findMarker(
                 layers,
                 (candidate) =>
-                    (!!link.name && this.markerSpawnName(candidate) === link.name) ||
+                    (!!link.name && this.markerHasSpawnName(candidate, link.name)) ||
                     (!link.name && !!link.sid && this.markerSid(candidate) === link.sid),
                 link.type,
                 true
@@ -273,7 +278,7 @@ export class ShareLinkService {
 
     public markerMatchesLink(marker: any, link: MapDeepLink): boolean {
         if (link.name) {
-            return this.markerSpawnName(marker) === link.name;
+            return this.markerHasSpawnName(marker, link.name);
         }
 
         if (link.sid) {
@@ -356,7 +361,7 @@ export class ShareLinkService {
         return null;
     }
 
-    private markerSpawnName(marker: any): string | undefined {
+    private markerHasSpawnName(marker: any, name: string): boolean {
         const candidates = [
             marker?.properties?.spawnName,
             marker?.data?.spawnName,
@@ -366,16 +371,23 @@ export class ShareLinkService {
             marker?.properties?.mechanic?.spawnName,
             marker?.properties?.zoneModel?.spawnName,
             marker?.properties?.lootBox?.spawnName,
+            marker?.properties?.fakeSpawnName,
+            marker?.data?.fakeSpawnName,
+            marker?.properties?.stuff?.fakeSpawnName,
+            marker?.properties?.stalker?.fakeSpawnName,
+            marker?.properties?.traderConfig?.fakeSpawnName,
+            marker?.properties?.mechanic?.fakeSpawnName,
+            marker?.properties?.zoneModel?.fakeSpawnName,
+            marker?.properties?.lootBox?.fakeSpawnName,
         ];
 
         for (const value of candidates) {
-            const name = this.toSpawnName(value);
-            if (name) {
-                return name;
+            if (this.toSpawnName(value) === name) {
+                return true;
             }
         }
 
-        return undefined;
+        return false;
     }
 
     /** A repeated spawn name cannot address a link on its own. */
